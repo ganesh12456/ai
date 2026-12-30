@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Engineer Roadmap v2 · From Basics to Deployed AI</title>
+<style>
+  :root{
+    --bg:#0f1117; --panel:#171a23; --panel2:#1e2230; --line:#2b3042; --text:#e8eaf0; --mute:#9aa0b4;
+    --p0:#6c8cff; --p1:#2fbf9b; --p2:#f0a43a; --p3:#e5607a; --ok:#3ccf7a; --warn:#f0a43a; --bad:#e5607a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 "Segoe UI",system-ui,sans-serif}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 20px 80px}
+  h1{font-size:34px;margin:0 0 6px;letter-spacing:-.5px}
+  h2{font-size:22px;margin:48px 0 6px}
+  h2 small{display:block;font-size:14px;color:var(--mute);font-weight:400;margin-top:2px}
+  .sub{color:var(--mute);margin:0 0 18px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .grid{display:grid;gap:14px}
+  .g2{grid-template-columns:1fr 1fr} .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)}
+  @media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}}
+  .chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;border:1px solid var(--line);color:var(--mute);margin:2px 4px 2px 0}
+  .hero-stats .panel{text-align:center}
+  .hero-stats b{display:block;font-size:30px}
+  .hero-stats span{color:var(--mute);font-size:13px}
+
+  /* scorecard */
+  .score-row{display:grid;grid-template-columns:220px 1fr 40px;gap:10px;align-items:center;margin:7px 0}
+  .bar{height:10px;background:var(--panel2);border-radius:6px;overflow:hidden}
+  .bar i{display:block;height:100%;border-radius:6px}
+  .score-row em{font-style:normal;color:var(--mute);font-size:13px;grid-column:2/4;margin-top:-6px}
+  @media(max-width:860px){.score-row{grid-template-columns:1fr 40px}.score-row .bar{grid-column:1/3;order:3}}
+
+  /* loop */
+  .loop{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+  .loop .step{flex:1;min-width:180px;background:var(--panel2);border-radius:12px;padding:14px;border-top:4px solid}
+  .loop .step b{font-size:18px}
+  .arrow{align-self:center;color:var(--mute);font-size:22px}
+
+  /* metro */
+  .metro{position:relative;overflow-x:auto;padding:10px 0 4px}
+  .metro-inner{position:relative;min-width:1040px;height:150px}
+  .metro-line{position:absolute;top:52px;left:50px;right:50px;height:6px;border-radius:3px;
+    background:linear-gradient(90deg,var(--p0) 0 11%,var(--p1) 11% 55%,var(--p2) 55% 91%,var(--p3) 91%)}
+  .station{position:absolute;top:36px;width:90px;margin-left:-45px;text-align:center;cursor:pointer;background:none;border:0;color:inherit;font:inherit;padding:0}
+  .station .dot{width:38px;height:38px;margin:0 auto;border-radius:50%;background:var(--bg);border:5px solid;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;transition:.15s}
+  .station.done .dot{background:currentColor}
+  .station.done .dot span{color:var(--bg)}
+  .station.active .dot{transform:scale(1.25);box-shadow:0 0 0 6px rgba(255,255,255,.08)}
+  .station .lbl{font-size:12px;margin-top:8px;color:var(--text);line-height:1.25}
+  .station .wk{font-size:11px;color:var(--mute)}
+
+  /* architecture */
+  svg text{font-family:"Segoe UI",system-ui,sans-serif}
+  .node rect{fill:var(--panel2);stroke:var(--line);stroke-width:1.5;transition:.2s}
+  .node text{fill:var(--mute);font-size:13px;transition:.2s}
+  .node text.s{font-size:10.5px}
+  .node.lit rect{stroke:#7d86a3;fill:#232839}
+  .node.lit text{fill:var(--text)}
+  .node.now rect{stroke:#ffd25e;stroke-width:3;fill:#2c2a1f}
+  .node.now text{fill:#ffd25e}
+  .edge{stroke:#3a405a;stroke-width:2;fill:none;marker-end:url(#ah)}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:8px}
+  .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+  /* gantt */
+  .gantt{overflow-x:auto}
+  .g-row{display:grid;grid-template-columns:200px 1fr;align-items:center;min-width:760px;height:30px}
+  .g-row .nm{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:8px}
+  .g-track{position:relative;height:100%;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/26 - 1px),#222737 calc(100%/26 - 1px),#222737 calc(100%/26))}
+  .g-bar{position:absolute;top:6px;height:18px;border-radius:5px;font-size:11px;color:#0f1117;font-weight:600;padding-left:6px;line-height:18px;white-space:nowrap}
+  .g-axis{display:grid;grid-template-columns:200px 1fr;min-width:760px;font-size:11px;color:var(--mute)}
+  .g-axis div:last-child{display:flex;justify-content:space-between}
+
+  /* stage card */
+  .card{background:var(--panel);border:1px solid var(--line);border-left:6px solid;border-radius:14px;padding:18px 20px;margin:14px 0;scroll-margin-top:16px}
+  .card.active{box-shadow:0 0 0 2px #ffd25e55}
+  .card-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+  .card h3{margin:0;font-size:20px}
+  .card h3 .n{color:var(--mute);font-weight:400;margin-right:6px}
+  .new{font-size:11px;background:#ffd25e;color:#111;border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:3px;font-weight:700}
+  .why{color:var(--mute);margin:6px 0 12px}
+  .lbps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  @media(max-width:960px){.lbps{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.lbps{grid-template-columns:1fr}}
+  .box{background:var(--panel2);border-radius:10px;padding:10px 12px}
+  .box h4{margin:0 0 6px;font-size:12px;letter-spacing:1px;text-transform:uppercase}
+  .box ul{margin:0;padding-left:0;list-style:none}
+  .box li{font-size:13.5px;margin:5px 0;display:flex;gap:7px;align-items:flex-start}
+  .box li input{margin-top:3px;accent-color:#3ccf7a;flex:none}
+  .box li.ck label{color:var(--mute);text-decoration:line-through}
+  .meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--mute)}
+  .meta b{color:var(--text);font-weight:600}
+  .meta a{color:#8fb0ff}
+  .pbar{height:6px;background:var(--panel2);border-radius:4px;overflow:hidden;margin-top:10px}
+  .pbar i{display:block;height:100%;background:var(--ok);width:0;transition:.3s}
+
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--mute);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.8px}
+  pre{background:var(--panel2);border-radius:10px;padding:14px;margin:0;font:13px/1.5 Consolas,monospace;color:#cfd5e6;overflow-x:auto}
+  .week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+  .day{background:var(--panel2);border-radius:10px;padding:10px 8px;text-align:center;font-size:12.5px;border-top:4px solid}
+  .day b{display:block;font-size:13px}
+  .day span{color:var(--mute)}
+  @media(max-width:700px){.week{grid-template-columns:repeat(4,1fr)}}
+  .topbar{position:sticky;top:0;z-index:5;background:#0f1117ee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin:0 -20px;padding:10px 20px;display:flex;gap:14px;align-items:center}
+  .topbar .bar{flex:1;height:8px}
+  .topbar .bar i{background:var(--ok)}
+  .topbar span{font-size:13px;color:var(--mute);white-space:nowrap}
+  .reset{background:none;border:1px solid var(--line);color:var(--mute);border-radius:8px;padding:3px 10px;cursor:pointer;font:inherit;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="topbar"><span>My progress</span><div class="bar"><i id="totalBar" style="width:0"></i></div><span id="totalTxt">0 / 0</span><button class="reset" id="resetBtn" title="Clear all ticks">reset</button></div>
+
+<h1 style="margin-top:22px">AI Engineer Roadmap v2</h1>
+<p class="sub">You start with the basics. You finish with a deployed AI support assistant, numbers that prove it works, and a portfolio video.
+Every stage follows the same pattern: <b>Learn → Build → Prove → Share</b>.</p>
+
+<div class="grid g4 hero-stats">
+  <div class="panel"><b>11</b><span>stages, one project</span></div>
+  <div class="panel"><b>~26</b><span>weeks at ~10 h/week</span></div>
+  <div class="panel"><b>6</b><span>metrics you must prove</span></div>
+  <div class="panel"><b>11 + 1</b><span>short reels + one 10-min video</span></div>
+</div>
+
+<!-- ============ VERDICT ============ -->
+<h2>1 · Review of your current plan<small>Your plan is good. It is better than most plans online. Here is where it is strong and where it needed changes.</small></h2>
+<div class="grid g2">
+  <div class="panel" id="scorecard"></div>
+  <div class="panel">
+    <h4 style="margin:0 0 8px;color:var(--ok)">Keep these (already strong)</h4>
+    <ul style="margin:0 0 14px;padding-left:18px;font-size:14px">
+      <li>One real project from start to finish, not 20 small tutorials</li>
+      <li>Every step has a clear "Move on when" rule</li>
+      <li>It checks data leakage, abstention, citations and prompt injection, which most courses skip</li>
+      <li>You always compare against a simple baseline</li>
+    </ul>
+    <h4 style="margin:0 0 8px;color:var(--warn)">What I changed in v2</h4>
+    <ul style="margin:0;padding-left:18px;font-size:14px">
+      <li><b>Added Stage 0 (Tool belt).</b> The old plan starts at intermediate level. You said you know the basics.</li>
+      <li><b>Added Stage 4 (LLM fundamentals).</b> Tokens, structured JSON output, cost, streaming and local models. This is daily work for an AI engineer.</li>
+      <li><b>Made the neural-network stage lighter.</b> An AI engineer needs to understand it, not research it.</li>
+      <li><b>Added a time plan:</b> weeks per stage and a fixed weekly routine.</li>
+      <li><b>Every stage uses one card format:</b> Learn / Build / Prove / Share, plus an artifact and a reel.</li>
+      <li><b>Added modern tools:</b> MCP tools, LLM-as-judge evals, tracing, CI evaluation gates.</li>
+      <li><b>Added Stage 10 (Job ready):</b> resume bullets with numbers and system-design interview practice.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ LOOP ============ -->
+<h2>2 · The standard loop (same for every stage)<small>Do not move to the next stage until the "Prove" box is fully ticked.</small></h2>
+<div class="loop">
+  <div class="step" style="border-color:var(--p0)"><b>① Learn</b><br><span style="color:var(--mute);font-size:13.5px">Read or watch only the concepts listed. Write a 5-line note in your own words.</span></div>
+  <div class="arrow">→</div>
+  <div class="step" style="border-color:var(--p1)"><b>② Build</b><br><span style="color:var(--mute);font-size:13.5px">Add the feature to the same project repo. Commit every day.</span></div>
+  <div class="arrow">→</div>
+  <div class="step" style="border-color:var(--p2)"><b>③ Prove</b><br><span style="color:var(--mute);font-size:13.5px">Run the exit test. Save the numbers in <code>reports/</code>. No number means not done.</span></div>
+  <div class="arrow">→</div>
+  <div class="step" style="border-color:var(--p3)"><b>④ Share</b><br><span style="color:var(--mute);font-size:13.5px">Make a 60-second reel explaining one idea. Teaching it shows whether you understood it.</span></div>
+</div>
+
+<!-- ============ METRO MAP ============ -->
+<h2>3 · Roadmap map<small>Click a station to open its card and see which part of the system you build.</small></h2>
+<div class="panel metro"><div class="metro-inner" id="metro"><div class="metro-line"></div></div>
+  <div class="legend" style="padding:0 10px">
+    <span><i style="background:var(--p0)"></i>Foundations</span>
+    <span><i style="background:var(--p1)"></i>Part I · Intermediate</span>
+    <span><i style="background:var(--p2)"></i>Part II · Advanced</span>
+    <span><i style="background:var(--p3)"></i>Launch</span>
+  </div>
+</div>
+
+<!-- ============ ARCHITECTURE ============ -->
+<h2>4 · What you are building, piece by piece<small>Gold = built in the selected stage. White = already built. Grey = not built yet.</small></h2>
+<div class="panel">
+  <div style="margin-bottom:8px;font-size:14px">Selected: <b id="archStage">Stage 0</b></div>
+  <svg viewBox="0 0 920 380" width="100%" id="arch">
+    <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#4a5170"/></marker></defs>
+    <!-- edges -->
+    <path class="edge" d="M120,85 H140"/><path class="edge" d="M240,85 H262"/><path class="edge" d="M362,85 H384"/>
+    <path class="edge" d="M484,85 H506"/><path class="edge" d="M606,85 H628"/><path class="edge" d="M728,85 H750"/>
+    <path class="edge" d="M312,190 V112"/><path class="edge" d="M434,190 V112"/>
+    <path class="edge" d="M556,112 V190"/><path class="edge" d="M656,215 H678"/>
+    <!-- nodes: data-s = stage that creates it -->
+    <g class="node" data-s="1"><rect x="20" y="60" width="100" height="50" rx="9"/><text x="70" y="82" text-anchor="middle">Ticket</text><text class="s" x="70" y="98" text-anchor="middle">synthetic data</text></g>
+    <g class="node" data-s="0"><rect x="140" y="60" width="100" height="50" rx="9"/><text x="190" y="82" text-anchor="middle">API</text><text class="s" x="190" y="98" text-anchor="middle">FastAPI</text></g>
+    <g class="node" data-s="2"><rect x="262" y="60" width="100" height="50" rx="9"/><text x="312" y="82" text-anchor="middle">Router</text><text class="s" x="312" y="98" text-anchor="middle">TF-IDF · embed · LLM</text></g>
+    <g class="node" data-s="5"><rect x="384" y="60" width="100" height="50" rx="9"/><text x="434" y="82" text-anchor="middle">Retriever</text><text class="s" x="434" y="98" text-anchor="middle">keyword + vector</text></g>
+    <g class="node" data-s="4"><rect x="506" y="60" width="100" height="50" rx="9"/><text x="556" y="82" text-anchor="middle">LLM drafter</text><text class="s" x="556" y="98" text-anchor="middle">JSON output</text></g>
+    <g class="node" data-s="5"><rect x="628" y="60" width="100" height="50" rx="9"/><text x="678" y="82" text-anchor="middle">Citation check</text><text class="s" x="678" y="98" text-anchor="middle">reject fake IDs</text></g>
+    <g class="node" data-s="5"><rect x="750" y="60" width="150" height="50" rx="9"/><text x="825" y="82" text-anchor="middle">Human review</text><text class="s" x="825" y="98" text-anchor="middle">approve / escalate</text></g>
+    <g class="node" data-s="1"><rect x="262" y="190" width="100" height="50" rx="9"/><text x="312" y="212" text-anchor="middle">Labels + splits</text><text class="s" x="312" y="228" text-anchor="middle">no leakage</text></g>
+    <g class="node" data-s="3"><rect x="384" y="190" width="100" height="50" rx="9"/><text x="434" y="212" text-anchor="middle">Doc index</text><text class="s" x="434" y="228" text-anchor="middle">embeddings</text></g>
+    <g class="node" data-s="7"><rect x="506" y="190" width="150" height="50" rx="9"/><text x="581" y="212" text-anchor="middle">Agent + tools</text><text class="s" x="581" y="228" text-anchor="middle">MCP · limits · approval</text></g>
+    <g class="node" data-s="7"><rect x="678" y="190" width="110" height="50" rx="9"/><text x="733" y="212" text-anchor="middle">Mock order DB</text><text class="s" x="733" y="228" text-anchor="middle">read-only</text></g>
+    <g class="node" data-s="6"><rect x="20" y="290" width="430" height="44" rx="9"/><text x="235" y="310" text-anchor="middle">Evaluation suite</text><text class="s" x="235" y="325" text-anchor="middle">F1 · hit@3 · citation support · abstention · LLM-as-judge · CI gate</text></g>
+    <g class="node" data-s="8"><rect x="470" y="290" width="430" height="44" rx="9"/><text x="685" y="310" text-anchor="middle">Deploy + observe</text><text class="s" x="685" y="325" text-anchor="middle">Docker · Postgres · cloud · tracing · cost · rollback</text></g>
+    <g class="node" data-s="9"><rect x="20" y="346" width="880" height="28" rx="8"/><text x="460" y="365" text-anchor="middle">Stage 9: one improvement backed by evidence (fine-tune / cache / rerank)</text></g>
+  </svg>
+</div>
+
+<!-- ============ TIMELINE ============ -->
+<h2>5 · Timeline (about 26 weeks)<small>Based on about 10 hours a week. With 20 hours a week it takes about 3.5 months. Keep the order, change only the speed.</small></h2>
+<div class="panel gantt"><div id="gantt"></div>
+  <div class="g-axis"><div></div><div><span>wk 1</span><span>wk 5</span><span>wk 9</span><span>wk 13</span><span>wk 17</span><span>wk 21</span><span>wk 26</span></div></div>
+</div>
+
+<h3 style="margin:22px 0 8px;font-size:16px">Standard week (10 h)</h3>
+<div class="week">
+  <div class="day" style="border-color:var(--p0)"><b>Mon</b>Learn<br><span>1.5 h</span></div>
+  <div class="day" style="border-color:var(--p0)"><b>Tue</b>Learn + notes<br><span>1.5 h</span></div>
+  <div class="day" style="border-color:var(--p1)"><b>Wed</b>Build<br><span>2 h</span></div>
+  <div class="day" style="border-color:var(--p1)"><b>Thu</b>Build<br><span>2 h</span></div>
+  <div class="day" style="border-color:var(--p2)"><b>Fri</b>Prove: run tests, write report<br><span>1.5 h</span></div>
+  <div class="day" style="border-color:var(--p3)"><b>Sat</b>Share: reel or post<br><span>1.5 h</span></div>
+  <div class="day" style="border-color:var(--line)"><b>Sun</b>Rest + plan next week<br><span>0 h</span></div>
+</div>
+
+<!-- ============ STAGE CARDS ============ -->
+<h2>6 · Stage cards (tick as you go)<small>Ticks are saved in this browser. The Prove box is your exit test for each stage.</small></h2>
+<div id="cards"></div>
+
+<!-- ============ METRICS ============ -->
+<h2>7 · Final scoreboard (release thresholds)<small>These are starting targets. Measure your baseline in Stage 6, then fix your own thresholds and write them down.</small></h2>
+<div class="panel"><table>
+  <tr><th>Metric</th><th>How to calculate</th><th>Starting target</th><th>First measured</th></tr>
+  <tr><td>Routing macro F1</td><td>Average of the F1 score for each category</td><td>≥ 0.80</td><td>Stage 2</td></tr>
+  <tr><td>Retrieval hit@3</td><td>Share of answerable questions with a correct article in the top 3</td><td>≥ 0.85</td><td>Stage 5</td></tr>
+  <tr><td>Citation support</td><td>Share of claims that the cited passage actually supports</td><td>≥ 0.90</td><td>Stage 5–6</td></tr>
+  <tr><td>Correct abstention</td><td>Share of unanswerable questions sent to a human, with no made-up answer</td><td>≥ 0.90</td><td>Stage 5–6</td></tr>
+  <tr><td>Blocked unsafe actions</td><td>Share of unauthorized or injected tool calls that were blocked</td><td>100%</td><td>Stage 7</td></tr>
+  <tr><td>Latency p50 / p95</td><td>Median and 95th percentile time per ticket under a stated load</td><td>p95 &lt; 6 s</td><td>Stage 4 / 8</td></tr>
+  <tr><td>Cost per ticket</td><td>(LLM + embedding + hosting cost) ÷ number of tickets</td><td>Set a budget</td><td>Stage 4 / 8</td></tr>
+</table></div>
+
+<!-- ============ STACK + REPO ============ -->
+<h2>8 · Standard tools and repo layout<small>Use the same tools for the whole plan. Changing tools wastes weeks.</small></h2>
+<div class="grid g2">
+  <div class="panel"><table>
+    <tr><th>Job</th><th>Tool</th></tr>
+    <tr><td>Language / env</td><td>Python 3.12 · <code>uv</code> · VS Code</td></tr>
+    <tr><td>Code history</td><td>Git + GitHub (one repo)</td></tr>
+    <tr><td>Data</td><td>pandas · SQLite → PostgreSQL</td></tr>
+    <tr><td>Classic ML</td><td>scikit-learn</td></tr>
+    <tr><td>Deep learning</td><td>PyTorch · sentence-transformers</td></tr>
+    <tr><td>LLM</td><td>One hosted API + one local model (Ollama)</td></tr>
+    <tr><td>Validation</td><td>Pydantic (JSON schemas)</td></tr>
+    <tr><td>Search</td><td>BM25 · FAISS → pgvector</td></tr>
+    <tr><td>Agent tools</td><td>Plain function calling, then MCP</td></tr>
+    <tr><td>API / ship</td><td>FastAPI · Docker · one cloud</td></tr>
+    <tr><td>Tests / CI</td><td>pytest · GitHub Actions</td></tr>
+    <tr><td>Observe</td><td>Structured logs + tracing (e.g. Langfuse / OpenTelemetry)</td></tr>
+  </table></div>
+  <div class="panel"><pre>support-ai/
+├── README.md          # run in 3 commands
+├── Makefile           # make data / train / eval / serve
+├── data/
+│   ├── articles/      # 15-20 public help docs
+│   ├── tickets.csv    # 100+ synthetic tickets
+│   └── data_card.md
+├── src/
+│   ├── router/        # stage 2-4
+│   ├── retrieval/     # stage 5
+│   ├── llm/           # stage 4 client wrapper
+│   ├── agent/         # stage 7 tools + MCP
+│   └── api/           # FastAPI app
+├── evals/
+│   ├── cases_v1.jsonl # normal/ambiguous/unanswerable/attack
+│   └── run_eval.py
+├── reports/           # every stage saves numbers here
+├── tests/
+├── notes/             # your 5-line learning notes
+└── .github/workflows/ci.yml</pre></div>
+</div>
+
+<!-- ============ VIDEO ============ -->
+<h2>9 · Final video: "From Python to Production AI" (10 min)<small>Each section of the video comes from one stage, so you collect the footage as you go.</small></h2>
+<div class="panel"><table>
+  <tr><th>Time</th><th>What to show</th><th>From stage</th></tr>
+  <tr><td>0:00–0:45</td><td>One ticket comes in and the final cited answer comes out</td><td>5</td></tr>
+  <tr><td>0:45–2:00</td><td>Skills check, dataset, baseline score</td><td>0–2</td></tr>
+  <tr><td>2:00–3:30</td><td>Embedding map of tickets; routing errors compared</td><td>3–4</td></tr>
+  <tr><td>3:30–5:00</td><td>One question traced through retrieval, the LLM and citations</td><td>5</td></tr>
+  <tr><td>5:00–6:30</td><td>A wrong answer diagnosed with the eval report</td><td>6</td></tr>
+  <tr><td>6:30–8:00</td><td>A tool call, an approval and a blocked attack</td><td>7</td></tr>
+  <tr><td>8:00–9:15</td><td>Deploy, dashboard, simulated outage, rollback</td><td>8</td></tr>
+  <tr><td>9:15–10:00</td><td>One trade-off decision and the portfolio</td><td>9–10</td></tr>
+</table></div>
+
+<div class="panel" style="margin-top:26px;border-color:#ffd25e66">
+  <b style="color:#ffd25e">Today's first task (30 min):</b> Create the GitHub repo <code>support-ai</code>. Pick a product you use every day. Save 3 of its public help articles into <code>data/articles/</code> and write 10 tickets in <code>tickets.csv</code> with columns <code>id, text, category, article_id</code>. Then tick the first box in Stage 0.
+</div>
+
+</div>
+
+<script>
+const PH = {F:'var(--p0)', I:'var(--p1)', A:'var(--p2)', L:'var(--p3)'};
+const S = [
+ {n:0,ph:'F',t:'Tool belt',short:'Tool belt',w:3,isNew:true,
+  why:'Close the gap from basic to intermediate. Every later stage uses these skills.',
+  learn:['Python functions, classes, virtual env (uv)','Git: commit, branch, pull request','SQL: SELECT, JOIN, GROUP BY','HTTP + JSON, status codes','Terminal basics'],
+  build:['Create repo support-ai with README','Script: read tickets.csv, clean it with pandas, save to SQLite','FastAPI: GET /health and POST /tickets with validation','2 pytest tests (valid and invalid request)'],
+  prove:['Do all 4 skill checks from the old plan in under 2 h without a tutorial','Explain overfitting in 3 sentences'],
+  art:'src/api/ · tests/ · notes/stage0.md',reel:'"4 tests to see if you are ready for AI engineering"',
+  links:[['CS50P','https://cs50.harvard.edu/python/'],['MIT Missing Semester','https://missing.csail.mit.edu/'],['SQLBolt','https://sqlbolt.com/']]},
+ {n:1,ph:'I',t:'Define the problem and prepare the data',short:'Data',w:1,
+  why:'Bad data splits give fake accuracy. This is the most common hidden mistake.',
+  learn:['Train / validation / test split','Group leakage (paraphrases)','Class balance'],
+  build:['15–20 help articles in data/articles/','100 tickets, 5 categories, including ambiguous ones and paraphrases','A separate set of questions the articles cannot answer','scripts/split.py grouped by paraphrase'],
+  prove:['One command recreates the same split','A check shows that no group appears in two sets','data_card.md lists class counts and limits'],
+  art:'data/ · scripts/split.py · data/data_card.md',reel:'"Why 99% accuracy can be a lie: data leakage"',
+  links:[['scikit-learn: pitfalls','https://scikit-learn.org/stable/common_pitfalls.html']]},
+ {n:2,ph:'I',t:'Baseline ticket classifier',short:'Baseline',w:2,
+  why:'Always beat a simple baseline first. Use a complex model only if it does clearly better.',
+  learn:['Precision, recall, macro F1','Confusion matrix','TF-IDF + logistic regression'],
+  build:['Majority-class baseline','TF-IDF + logistic regression','Confusion matrix image','Review 5 errors, make 1 change'],
+  prove:['make train reproduces both scores','reports/routing_baseline.md explains the main error pattern'],
+  art:'src/router/ · reports/routing_baseline.md',reel:'"Confusion matrix explained in 60 s"',
+  links:[["Google's Rules of ML",'https://developers.google.com/machine-learning/guides/rules-of-ml']]},
+ {n:3,ph:'I',t:'Neural nets and embeddings (light)',short:'Embeddings',w:2,
+  why:'Understand what happens inside an LLM and an embedding. You do not need to become a researcher.',
+  learn:['Forward pass → loss → gradient → update','Embeddings and cosine similarity','Transformer at a high level (attention)'],
+  build:['One small PyTorch training loop with a loss plot','Encode tickets with a sentence encoder','2D plot of the ticket embeddings (PCA/UMAP)','Classifier on embeddings using the same split'],
+  prove:['Table: TF-IDF vs embeddings (F1 + ms per ticket)','Explain one prediction that changed'],
+  art:'notebooks/embeddings.ipynb · reports/embed_vs_tfidf.md',reel:'"How AI turns words into numbers" (show your 2D plot)',
+  links:[['PyTorch Basics','https://docs.pytorch.org/tutorials/beginner/basics/intro.html'],['HF LLM Course','https://huggingface.co/learn/llm-course/chapter1/1']]},
+ {n:4,ph:'I',t:'LLM fundamentals',short:'LLM basics',w:2,isNew:true,
+  why:'This is the daily work of an AI engineer: calling models reliably, cheaply and with valid output.',
+  learn:['Tokens, context window, temperature','System prompt vs user prompt','Structured output (JSON schema / Pydantic)','Streaming, retries, rate limits','Hosted API vs local model (Ollama)'],
+  build:['src/llm/client.py: one wrapper, provider can be swapped','Log tokens, cost and latency for every call','LLM zero-shot router as a third router option','The same prompt run on a local model'],
+  prove:['100 calls → 100% valid JSON (after retries)','Router table: TF-IDF vs embeddings vs LLM, with F1, cost and latency','A written decision on which router to ship, and why'],
+  art:'src/llm/ · reports/router_compare.md',reel:'"What is a token, and why it costs money"',
+  links:[['HF LLM Course','https://huggingface.co/learn/llm-course/chapter1/1']]},
+ {n:5,ph:'I',t:'Document-grounded assistant (RAG)',short:'RAG',w:3,
+  why:'The assistant must answer from your documents, with citations, and say "I don\'t know" when it should.',
+  learn:['Chunking by heading','BM25 vs vector search','Hallucination and grounding'],
+  build:['Keyword search first, then FAISS vector search','Top 3 passages, with article IDs kept','LLM returns {draft, cited_ids, needs_review}','Reject unknown citation IDs'],
+  prove:['hit@3 measured on answerable questions','Demo: a correctly routed ticket, a cited answer, an unanswerable question sent to review','Retrieval results shown separately from the answer'],
+  art:'src/retrieval/ · reports/rag_v1.md',reel:'"RAG: how ChatGPT-style bots read your documents"',
+  links:[]},
+ {n:6,ph:'A',t:'Evaluation suite',short:'Evals',w:2,
+  why:'Without evals you are only guessing. With evals you can show a hiring manager that the system works.',
+  learn:['Versioned test cases','LLM-as-judge and checking it against human labels','Change one variable per experiment'],
+  build:['evals/cases_v1.jsonl: normal, ambiguous, conflicting, unanswerable, attack','make eval prints the full metric table','Compare keyword vs vector vs hybrid search','LLM judge vs your own labels on 30 cases'],
+  prove:['Reproducible comparison table (counts and percentages)','Release thresholds written down','At least 1 regression caught by the suite'],
+  art:'evals/ · reports/eval_v1.md',reel:'"How do you test an AI? Not with vibes"',
+  links:[['OpenAI eval best practices','https://developers.openai.com/api/docs/guides/evaluation-best-practices/']]},
+ {n:7,ph:'A',t:'Controlled automation (agents + tools)',short:'Agents',w:3,
+  why:'Agents are powerful but risky. Build a safe one first, then decide whether you need it at all.',
+  learn:['Fixed workflow vs agent','Function calling, MCP servers','Prompt injection, idempotency','Timeouts, retries, max tool calls'],
+  build:['Fixed pipeline: classify → retrieve → draft → approve','Tool-calling agent with read-only order lookup (as an MCP tool)','Approval required before a simulated update','Tests: duplicate requests, a down tool, unauthorized records, injected docs'],
+  prove:['Logs show every decision','Retries never duplicate an update','100% of unsafe actions in the tests are blocked','Keep or drop the agent, decided from task completion vs cost'],
+  art:'src/agent/ · reports/agent_vs_pipeline.md',reel:'"AI agent tried to hack itself. Here is how I blocked it"',
+  links:[['Model Context Protocol','https://modelcontextprotocol.io/']]},
+ {n:8,ph:'A',t:'Deploy and operate',short:'Deploy',w:3,
+  why:'"It works on my laptop" does not count. Companies hire people who can run AI in production.',
+  learn:['Docker, env vars, secrets','Auth, log redaction','Tracing and dashboards','Versioning prompt + model + index together'],
+  build:['FastAPI + Docker + PostgreSQL (pgvector)','Deploy to one cloud','GitHub Actions: tests + eval gate','Tracing for latency, errors, cost and escalation rate'],
+  prove:['A fresh machine runs the app from the README','A failed eval blocks the release','Simulated model outage → fallback → rollback demo'],
+  art:'Dockerfile · .github/workflows/ · docs/runbook.md',reel:'"I broke my AI on purpose. Here is how it recovered"',
+  links:[]},
+ {n:9,ph:'A',t:'One advanced improvement',short:'Improve',w:2,
+  why:'Fix the biggest measured problem and decide with evidence whether to ship the fix.',
+  learn:['Hypothesis → baseline → success criteria → budget','Fine-tuning vs frozen embeddings','Caching, batching, reranking'],
+  build:['Pick the biggest problem from the eval report','Run one experiment on fresh held-out data','Write up the result and how uncertain it is'],
+  prove:['A ship / don\'t-ship decision with numbers','Advanced checkpoint: architecture, benchmarks, failures, recovery'],
+  art:'reports/experiment_01.md',reel:'"I tried fine-tuning. Here is whether it was worth it"',
+  links:[]},
+ {n:10,ph:'L',t:'Portfolio and job ready',short:'Job ready',w:3,isNew:true,
+  why:'Turn the project into interviews. Show proof, not certificates.',
+  learn:['RAG / agent system-design interview questions','Explaining trade-offs out loud'],
+  build:['Polish the repo: architecture diagram, eval report, demo GIF','Record the 10-min video','Write a blog post or LinkedIn post about the project','3 resume bullets, each with a metric'],
+  prove:['Video published','2 mock system-design interviews done','First 10 applications or outreach messages sent'],
+  art:'README · video link · resume.pdf',reel:'"6 months from basics to deployed AI: my roadmap"',
+  links:[]},
+];
+
+// ---- scorecard
+const SC=[['Real project-based',9,'One assistant built end to end'],['Clear exit rules',9,'"Move on when" in each step'],['Eval & safety depth',8,'Leakage, abstention, injection'],
+['Fit for a beginner',4,'Assumes intermediate level → Stage 0 added'],['Time plan',2,'No weeks or hours → timeline added'],
+['Modern LLM skills',5,'Missing tokens, JSON output, cost, MCP, tracing → Stage 4 added'],['Standard format',5,'Sections had different shapes → one card format'],['Job readiness',4,'No resume or interview step → Stage 10 added']];
+document.getElementById('scorecard').innerHTML='<h4 style="margin:0 0 10px">Old plan score (out of 10)</h4>'+SC.map(([k,v,e])=>{
+  const c=v>=8?'var(--ok)':v>=5?'var(--warn)':'var(--bad)';
+  return `<div class="score-row"><span>${k}</span><div class="bar"><i style="width:${v*10}%;background:${c}"></i></div><b style="color:${c}">${v}</b><em>${e}</em></div>`}).join('')+
+  '<p style="margin:12px 0 0;font-size:13px;color:var(--mute)">Overall: <b style="color:var(--text)">strong structure, weak start and finish.</b> v2 keeps all of the good parts and fills the gaps.</p>';
+
+// ---- metro
+const metro=document.getElementById('metro');
+S.forEach((s,i)=>{
+  const b=document.createElement('button');b.className='station';b.dataset.n=s.n;
+  b.style.left=`calc(50px + ${i/(S.length-1)} * (100% - 100px))`;b.style.color=PH[s.ph];
+  b.innerHTML=`<div class="dot" style="border-color:${PH[s.ph]}"><span>${s.n}</span></div><div class="lbl">${s.short}</div><div class="wk">${s.w} wk</div>`;
+  b.onclick=()=>{select(s.n);document.getElementById('card'+s.n).scrollIntoView({behavior:'smooth'})};
+  metro.appendChild(b);
+});
+
+// ---- gantt
+const TOTAL=S.reduce((a,s)=>a+s.w,0);let acc=0;
+document.getElementById('gantt').innerHTML=S.map(s=>{const l=acc/TOTAL*100,w=s.w/TOTAL*100;acc+=s.w;
+  return `<div class="g-row"><div class="nm">${s.n} · ${s.short}</div><div class="g-track"><div class="g-bar" style="left:${l}%;width:${w}%;background:${PH[s.ph]}">${s.w}w</div></div></div>`}).join('');
+
+// ---- cards
+const KEY='aiRoadmapV2';let state=JSON.parse(localStorage.getItem(KEY)||'{}');
+const list=(arr,sec,n,checkable)=>'<ul>'+arr.map((x,j)=>{const id=`s${n}-${sec}-${j}`;
+  return checkable?`<li class="${state[id]?'ck':''}"><input type="checkbox" id="${id}" ${state[id]?'checked':''}><label for="${id}">${x}</label></li>`:`<li>•&nbsp;${x}</li>`}).join('')+'</ul>';
+document.getElementById('cards').innerHTML=S.map(s=>`
+<div class="card" id="card${s.n}" style="border-left-color:${PH[s.ph]}">
+  <div class="card-head"><h3><span class="n">Stage ${s.n}</span>${s.t}${s.isNew?'<span class="new">NEW</span>':''}</h3>
+  <span class="chip">${s.w} weeks · ~${s.w*10} h</span></div>
+  <p class="why">${s.why}</p>
+  <div class="lbps">
+    <div class="box"><h4 style="color:var(--p0)">① Learn</h4>${list(s.learn,'l',s.n,true)}</div>
+    <div class="box"><h4 style="color:var(--p1)">② Build</h4>${list(s.build,'b',s.n,true)}</div>
+    <div class="box"><h4 style="color:var(--p2)">③ Prove (exit test)</h4>${list(s.prove,'p',s.n,true)}</div>
+    <div class="box"><h4 style="color:var(--p3)">④ Share</h4>${list(['Reel: '+s.reel,'Post the repo link + 1 number'],'s',s.n,true)}</div>
+  </div>
+  <div class="meta"><span>Artifact: <b>${s.art}</b></span>${s.links.length?'<span>Resources: '+s.links.map(([t,u])=>`<a href="${u}" target="_blank">${t}</a>`).join(' · ')+'</span>':''}</div>
+  <div class="pbar"><i id="pb${s.n}"></i></div>
+</div>`).join('');
+
+function refresh(){
+  let tot=0,done=0;
+  S.forEach(s=>{const boxes=[...document.querySelectorAll(`#card${s.n} input`)];const d=boxes.filter(b=>b.checked).length;
+    tot+=boxes.length;done+=d;document.getElementById('pb'+s.n).style.width=(d/boxes.length*100)+'%';
+    const proveOk=[...document.querySelectorAll(`#card${s.n} input[id^="s${s.n}-p-"]`)].every(b=>b.checked);
+    document.querySelector(`.station[data-n="${s.n}"]`).classList.toggle('done',proveOk);});
+  document.getElementById('totalBar').style.width=(done/tot*100)+'%';
+  document.getElementById('totalTxt').textContent=`${done} / ${tot}`;
+}
+document.getElementById('cards').addEventListener('change',e=>{if(e.target.type!=='checkbox')return;
+  state[e.target.id]=e.target.checked;localStorage.setItem(KEY,JSON.stringify(state));
+  e.target.parentElement.classList.toggle('ck',e.target.checked);refresh();});
+document.getElementById('resetBtn').onclick=()=>{if(confirm('Clear all ticks?')){state={};localStorage.removeItem(KEY);
+  document.querySelectorAll('#cards input').forEach(b=>{b.checked=false;b.parentElement.classList.remove('ck')});refresh();}};
+
+// ---- select stage → architecture + highlights
+function select(n){
+  document.querySelectorAll('.station').forEach(b=>b.classList.toggle('active',+b.dataset.n===n));
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('active',c.id==='card'+n));
+  document.querySelectorAll('#arch .node').forEach(g=>{const s=+g.dataset.s;g.classList.toggle('now',s===n);g.classList.toggle('lit',s<n);});
+  document.getElementById('archStage').textContent=`Stage ${n} · ${S[n].t}`;
+}
+// first stage whose Prove box is not fully ticked = current stage
+const cur=S.find(s=>!s.prove.every((_,j)=>state[`s${s.n}-p-${j}`]))||S[S.length-1];
+select(cur.n);refresh();
+</script>
+</body>
+</html>

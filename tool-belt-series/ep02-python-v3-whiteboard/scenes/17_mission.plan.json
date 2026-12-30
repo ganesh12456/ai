@@ -1,0 +1,71 @@
+{
+  "scene_id": "mission",
+  "duration": 55.99,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 5.818
+    },
+    {
+      "label": "col_1",
+      "boxes": [
+        {
+          "ymin": 144,
+          "xmin": 22,
+          "ymax": 786,
+          "xmax": 338
+        }
+      ],
+      "start": 5.918,
+      "end": 16.561
+    },
+    {
+      "label": "col_2",
+      "boxes": [
+        {
+          "ymin": 144,
+          "xmin": 342,
+          "ymax": 786,
+          "xmax": 658
+        }
+      ],
+      "start": 16.661,
+      "end": 26.773
+    },
+    {
+      "label": "col_3",
+      "boxes": [
+        {
+          "ymin": 144,
+          "xmin": 662,
+          "ymax": 786,
+          "xmax": 978
+        }
+      ],
+      "start": 26.873,
+      "end": 39.116
+    },
+    {
+      "label": "next_ep",
+      "boxes": [
+        {
+          "ymin": 808,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 39.216,
+      "end": 53.99
+    }
+  ]
+}

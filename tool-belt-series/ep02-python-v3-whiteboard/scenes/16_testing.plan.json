@@ -1,0 +1,71 @@
+{
+  "scene_id": "testing",
+  "duration": 41.796,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "test_code",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 575
+        }
+      ],
+      "start": 2.2,
+      "end": 21.587
+    },
+    {
+      "label": "smoke_card",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 586,
+          "ymax": 450,
+          "xmax": 978
+        }
+      ],
+      "start": 21.687,
+      "end": 29.543
+    },
+    {
+      "label": "exit_codes",
+      "boxes": [
+        {
+          "ymin": 464,
+          "xmin": 586,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 29.643,
+      "end": 38.196
+    },
+    {
+      "label": "banner",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 38.196,
+      "end": 40.196
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+1
+00:00:00,300 --> 00:00:05,800
+Every great software idea starts simply, with a programmer and a problem to solve.
+
+2
+00:00:06,200 --> 00:00:12,500
+Python turns those ideas into clean, readable logic that flows step by step like plain English.
+
+3
+00:00:12,900 --> 00:00:19,500
+Its massive toolbox of libraries lets you automate tasks, analyze data, and build apps fast.
+
+4
+00:00:19,900 --> 00:00:25,800
+That is why Python powers modern AI and helps turn simple scripts into real-world launches.

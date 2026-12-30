@@ -1,0 +1,122 @@
+## intro
+[[a]]Welcome to the Tool Belt series. Episode two. Python for AI engineering.
+[[b]]In episode one, you learned how to control your computer with the terminal. Now, we learn the language we will write every day.
+[[c]]Just like episode one, we start from zero. Simple English, clear pictures, and no rush.
+[[d]]For every idea, we answer four questions. Why do I need it? What does it look like in real life? How does it work? And what mistakes do beginners make?
+[[e]]Everything we build today goes directly into our support dash ai project from the roadmap. Let's begin.
+
+## why
+[[w1]]First question. Why is Python the number one language for AI engineering?
+[[w2]]Think about a movie director. [[w3]]The director does not build the cameras or wire the lights by hand. The director gives clear instructions, and a fast crew does the heavy work.
+[[w4]]Python is the director. It is easy to read, almost like plain English. [[w5]]Under the hood, tools like NumPy, pandas, and PyTorch run super fast C, C plus plus, and G P U code.
+[[w6]]For our AI roadmap, Python matters for three reasons.
+[[w7]]One. Every major AI library speaks Python first. Pandas for data, scikit learn for baselines, PyTorch for neural networks, and Fast A P I for web servers.
+[[w8]]Two. You can test an idea in ten lines of Python, instead of two hundred lines in another language.
+[[w9]]Three. The same language takes you all the way from Stage zero scripts to Stage eight deployed systems.
+[[w10]]Remember this sentence. Python is not fast because Python itself is fast. Python is fast because it commands fast engines.
+
+## values
+[[v1]]Every Python program works with data. Let's start with variables and types.
+[[v2]]Think of a variable as a labeled box on a shelf. [[v3]]You write a name on the outside, and put a value inside.
+[[v4]]In Python, you do not have to declare the box type first. Just write ticket underscore id equals one zero one.
+[[v5]]Five basic types cover almost everything you will touch.
+[[v6]]A string is text inside quotes, like refund request. [[v7]]An int is a whole number, like one zero one. [[v8]]A float is a decimal number, like zero point nine two for a model confidence score. [[v9]]A bool is either True or False. [[v10]]And None means empty, or no value yet.
+[[v11]]Now, how do we group many values together? Two containers do ninety percent of the job.
+[[v12]]A list holds items in order, inside square brackets. Like a list of five ticket categories.
+[[v13]]A dictionary, or dict, holds key and value pairs, inside curly braces. [[v14]]Think of a real dictionary, or a contact card. You look up a key like category, and immediately get the value, billing.
+[[v15]]In our support dash ai project, one support ticket is a dictionary, and a whole dataset is a list of dictionaries.
+[[v16]]Beginner mistake. Mixing up a string number and a real number. Quotes around five is text, not the number five. Adding quotes five plus quotes five gives five five, not ten. Check types with the type function when something looks strange.
+
+## control
+[[c1]]Once you have data, your program needs to make decisions and repeat work. That is control flow.
+[[c2]]An if statement is a fork in the road. [[c3]]If the confidence score is below zero point seven, send the ticket to a human. Else, draft an answer automatically.
+[[c4]]Notice Python has no curly braces for code blocks. Instead, Python uses indentation. Four spaces show which lines belong inside the if block.
+[[c5]]Now, what if you have one hundred tickets to check? You do not write one hundred if statements. You use a for loop.
+[[c6]]A for loop walks through a list, one item at a time. [[c7]]For ticket in tickets, check the category, and add one to the count.
+[[c8]]Python also gives you a neat shortcut called a list comprehension. [[c9]]In one clean line, you can filter all tickets where category equals billing.
+[[c10]]Beginner mistake. Using one equals sign inside an if condition. [[c11]]One equals sign assigns a value to a box. Two equals signs compare two values. [[c12]]Also, never mix tabs and spaces for indentation. Stick to four spaces everywhere.
+
+## functions
+[[f1]]As your script grows, you will notice yourself copying and pasting the same five lines. That is when you need a function.
+[[f2]]Think of a blender in a kitchen. [[f3]]You put ingredients in the top, press the button, and get a smoothie out the bottom. You do not rebuild the blender every morning.
+[[f4]]In Python, you build a function with the keyword def, followed by a clear name and inputs called parameters.
+[[f5]]Here is a real function for our project. Def clean underscore text, takes text colon str, and returns arrow str. [[f6]]Inside, it strips extra spaces and converts the text to lower case, then hands the result back with return.
+[[f7]]Those little colons and arrows, like text colon str, are called type hints. [[f8]]They tell both humans and editors what goes in and what comes out. Fast A P I and Pydantic rely on them heavily.
+[[f9]]You can also give parameters default values, like max underscore words equals fifty. If the caller leaves it out, Python uses fifty automatically.
+[[f10]]Big beginner mistake. Confusing print and return. [[f11]]Print only shows text on your screen for human eyes. Return actually hands the value back to the rest of your program. [[f12]]If you forget return, your function quietly returns None, and the next line crashes.
+
+## classes
+[[l1]]Now let's talk about classes and objects. Beginners often fear this topic, so let's make it concrete.
+[[l2]]Think of a cookie cutter and the cookies. [[l3]]The class is the blueprint, or the cookie cutter. The objects are the actual cookies you stamp out from it.
+[[l4]]Each cookie has its own data, called attributes, and its own actions, called methods.
+[[l5]]In our project, every support ticket has an id, text, category, and whether it needs human review. [[l6]]We write class Ticket, and define a special method called dunder init.
+[[l7]]Dunder init runs automatically whenever you create a new ticket. [[l8]]Its first parameter is always self. Self simply means, this specific ticket right here.
+[[l9]]When you write self dot category equals category, you are storing that value inside this exact object.
+[[l10]]Then you can add methods, like def is underscore urgent, which checks the ticket's own text and returns True or False.
+[[l11]]Python also has a modern shortcut called dataclass. [[l12]]Put at dataclass above your class, list the field names and types, and Python writes dunder init and nice printing for you automatically.
+[[l13]]Why does this matter for AI engineering? Because every tool in our roadmap uses classes. Pydantic schemas, scikit learn models, PyTorch neural networks, and Fast A P I requests are all classes.
+[[l14]]Beginner mistake. Forgetting self as the first parameter of a method, or forgetting to write self dot when saving an attribute. Without self dot, the variable disappears as soon as init finishes.
+
+## modules
+[[m1]]Putting a whole AI system into one thousand line file turns into a mess fast. That is why we split code into modules.
+[[m2]]Think of a workshop with labeled drawers. [[m3]]Screwdrivers in one drawer, wrenches in another. You do not dump everything into one giant bucket.
+[[m4]]In Python, every dot py file is a module, and a folder of modules is a package.
+[[m5]]Look at our roadmap repo layout. Src slash router holds the classifier. Src slash retrieval holds search. Src slash api holds Fast A P I.
+[[m6]]To use code from another file, you import it. [[m7]]Import json loads Python's built in json module. From src dot cleaner import clean underscore text brings in just one function.
+[[m8]]There is one special line you will see at the bottom of almost every Python script. If dunder name equals equals quotes dunder main.
+[[m9]]What does it do? When you run a file directly from the terminal, Python runs the code inside that block. [[m10]]When another file imports it, Python skips that block. That way, importing a helper function does not accidentally run your whole pipeline.
+[[m11]]Beginner mistake. Naming your own script json dot py or pandas dot py. Python will import your own file instead of the real library, causing baffling attribute errors. Never name a file after a library.
+
+## files
+[[e1]]Real AI systems read files, talk to APIs in JSON, and deal with messy real world data that fails unexpectedly.
+[[e2]]First, file paths. Use pathlib dot Path instead of gluing strings with slashes. [[e3]]Path works cleanly on Windows, Mac, and Linux without backslash headaches.
+[[e4]]To read or write a file, always use the with open pattern. [[e5]]The with block automatically closes the file when you are done, even if an error happens halfway through.
+[[e6]]Next, JSON. JSON looks almost identical to Python dictionaries and lists. [[e7]]Json dot loads turns a JSON text string into a Python dict. Json dot dumps turns a Python dict back into a JSON string.
+[[e8]]Now, what happens when a file is missing, or a ticket row is broken? Normally, Python crashes and stops the whole program.
+[[e9]]To handle problems gracefully, wrap risky code in try and except. [[e10]]Put the normal code under try, and catch the specific error, like FileNotFoundError or ValueError, under except.
+[[e11]]Beginner mistake. Writing a bare except with no error type and just pass. [[e12]]That hides real bugs silently. Always catch specific errors and log what went wrong.
+
+## venv
+[[n1]]Now for one of the most important Stage zero skills in our roadmap. Virtual environments, and U V.
+[[n2]]Imagine you are cooking two dishes in the same pot at the same time. One needs sugar, the other needs salt. Everything gets ruined.
+[[n3]]Python packages work the same way. Project A might need pandas version two point zero. Project B might need pandas version one point five.
+[[n4]]If you install everything globally into one system Python, projects break each other.
+[[n5]]The solution is a virtual environment. It is a private folder, usually named dot V E N V, inside your project, with its own Python and its own packages.
+[[n6]]In our roadmap, we use U V, a modern, super fast Python project manager.
+[[n7]]Three commands handle almost everything.
+[[n8]]U V init creates a new project with a pie project dot toml file. That file lists your project's dependencies, like a recipe card.
+[[n9]]U V add pandas fastapi pytest installs those packages into your local dot V E N V, and writes exact versions into U V dot lock. [[n10]]Because of the lock file, your teammate, or your cloud server in Stage eight, gets the exact same versions you tested.
+[[n11]]U V run python script dot py runs your code inside the project's virtual environment automatically. No manual activation needed.
+[[n12]]Beginner mistake. Committing the huge dot V E N V folder to Git. Never do that. Put dot V E N V in dot gitignore, and commit only pie project dot toml and U V dot lock.
+
+## pandas
+[[p1]]Let's put Python to work on our first real Stage zero build task. Cleaning tickets dot csv with pandas.
+[[p2]]Think of pandas as programmable Excel inside Python. It loads a table into an object called a DataFrame, with rows and named columns.
+[[p3]]Step one. Load the file with P D dot read underscore csv.
+[[p4]]Step two. Always inspect before touching anything. [[p5]]D F dot head prints the first five rows. D F dot info shows column types. D F dot isna dot sum counts missing values in every column.
+[[p6]]Step three. Clean the mess. [[p7]]D F dot drop underscore duplicates removes repeated tickets so they do not pollute your dataset. [[p8]]D F dot dropna removes rows missing essential text, or fillna fills optional gaps with a safe default.
+[[p9]]Step four. Clean the text column using D F bracket text dot str dot strip.
+[[p10]]Step five. Count tickets by category with value underscore counts, and save the clean table to SQLite or a new clean csv file.
+[[p11]]Beginner mistake. Forgetting that most pandas operations return a new DataFrame instead of changing the old one in place. If you write D F dot drop underscore duplicates without assigning D F equals, your duplicates are still there.
+
+## testing
+[[t1]]Our Stage zero roadmap asks for two pytest tests. Why write tests when you can just run the script and look at it?
+[[t2]]Think of a smoke detector. You do not want to check every room in your house every hour. You want an alarm that rings automatically the second something breaks.
+[[t3]]With pytest, a test is just a normal Python function whose name starts with test underscore.
+[[t4]]Inside, you call your function with a known input, and check the result using the assert keyword. [[t5]]Assert clean underscore text of messy spaces equals clean lower case.
+[[t6]]You write at least two kinds of tests. One for a valid input, to prove the happy path works. And one for an invalid input, to prove your code handles bad data without crashing.
+[[t7]]Run U V run pytest in your terminal. Green dots mean every check passed, and pytest returns exit code zero. [[t8]]A red F shows the exact line that failed, and returns exit code one. Remember exit codes from episode one? That is how GitHub Actions blocks broken code later in Stage eight.
+[[t9]]Beginner mistake. Only testing the happy path. Real users send empty strings, wrong types, and missing fields. Always test the broken case too.
+
+## mission
+[[q1]]Time to practise. Here is your Stage zero Python mission from the roadmap. Do it without looking back at this video.
+[[q2]]One. Inside your support dash ai folder, run U V init to set up pie project dot toml.
+[[q3]]Two. Run U V add pandas and U V add dash dash dev pytest.
+[[q4]]Three. Create a Ticket dataclass with id, text, and category fields, plus a clean underscore text function with type hints.
+[[q5]]Four. Write a script that reads data slash tickets dot csv with pandas, prints missing value counts, removes duplicates, and saves the clean rows into a SQLite database.
+[[q6]]Five. Wrap the file loading in try and except so a missing file prints a clear, friendly error message.
+[[q7]]Six. Put your script entry point inside if dunder name equals equals dunder main.
+[[q8]]Seven. Write two pytest tests in tests slash test underscore cleaner dot py. One for a valid ticket, and one for an empty or invalid ticket.
+[[q9]]Eight. Run U V run pytest and see both tests turn green.
+[[q10]]If you can complete all eight steps cleanly, you have passed the Python part of Stage zero.
+[[q11]]In the next episode, we master Git. Commits, branches, and pull requests, so you never lose a single line of work. See you there.

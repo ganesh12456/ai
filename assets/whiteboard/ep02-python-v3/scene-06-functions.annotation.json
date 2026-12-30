@@ -1,0 +1,139 @@
+{
+  "sceneId": "scene-06-functions",
+  "canvas": {
+    "width": 1344,
+    "height": 756
+  },
+  "storyBasis": "Ep02 Python v3 — functions (242.2s–300.9s)",
+  "sceneDurationMs": 61249,
+  "elements": [
+    {
+      "id": "blender",
+      "label": "Function Blender",
+      "sequence": 1,
+      "narrativeRole": "Wrap repeated code inside a function: inputs go in, result comes out.",
+      "subtitle": "Wrap repeated code inside a function: inputs go in, result comes out.",
+      "type": "diagram",
+      "region": {
+        "x": 122,
+        "y": 237,
+        "width": 196,
+        "height": 280
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 1600,
+        "durationMs": 14424,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          122,
+          377
+        ],
+        "end": [
+          318,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "args_kwargs",
+      "label": "*args & **kwargs",
+      "sequence": 2,
+      "narrativeRole": "*args collects extra positional values; **kwargs collects extra named values.",
+      "subtitle": "*args collects extra positional values; **kwargs collects extra named values.",
+      "type": "diagram",
+      "region": {
+        "x": 442,
+        "y": 237,
+        "width": 140,
+        "height": 282
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 16274,
+        "durationMs": 14424,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          442,
+          378
+        ],
+        "end": [
+          582,
+          378
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "legb_scope",
+      "label": "LEGB Scope",
+      "sequence": 3,
+      "narrativeRole": "Python looks up variable names in four scopes: Local, Enclosing, Global, and Built-in.",
+      "subtitle": "Python looks up variable names in four scopes: Local, Enclosing, Global, and Built-in.",
+      "type": "diagram",
+      "region": {
+        "x": 682,
+        "y": 249,
+        "width": 259,
+        "height": 257
+      },
+      "reveal": {
+        "direction": "bottom_to_top",
+        "startMs": 30948,
+        "durationMs": 14424,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          682,
+          377
+        ],
+        "end": [
+          941,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "print_return",
+      "label": "Print vs Return",
+      "sequence": 4,
+      "narrativeRole": "Print shows text on screen; return sends the value back to your program.",
+      "subtitle": "Print shows text on screen; return sends the value back to your program.",
+      "type": "diagram",
+      "region": {
+        "x": 995,
+        "y": 303,
+        "width": 246,
+        "height": 151
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 45622,
+        "durationMs": 14424,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          995,
+          378
+        ],
+        "end": [
+          1241,
+          378
+        ],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

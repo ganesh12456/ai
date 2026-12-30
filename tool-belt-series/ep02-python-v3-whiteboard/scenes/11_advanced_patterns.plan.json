@@ -1,0 +1,58 @@
+{
+  "scene_id": "advanced_patterns",
+  "duration": 59.698,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "generators",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 492
+        }
+      ],
+      "start": 2.2,
+      "end": 28.419
+    },
+    {
+      "label": "decorators",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 503,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 28.519,
+      "end": 49.936
+    },
+    {
+      "label": "banner",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 50.036,
+      "end": 58.098
+    }
+  ]
+}

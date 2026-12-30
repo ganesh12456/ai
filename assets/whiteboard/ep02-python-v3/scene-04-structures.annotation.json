@@ -1,0 +1,139 @@
+{
+  "sceneId": "scene-04-structures",
+  "canvas": {
+    "width": 1344,
+    "height": 756
+  },
+  "storyBasis": "Ep02 Python v3 — structures (131.5s–185.6s)",
+  "sceneDurationMs": 55738,
+  "elements": [
+    {
+      "id": "list_seq",
+      "label": "List (Mutable)",
+      "sequence": 1,
+      "narrativeRole": "A list is an ordered, changeable sequence inside square brackets.",
+      "subtitle": "A list is an ordered, changeable sequence inside square brackets.",
+      "type": "diagram",
+      "region": {
+        "x": 89,
+        "y": 332,
+        "width": 284,
+        "height": 91
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 1600,
+        "durationMs": 13047,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          89,
+          377
+        ],
+        "end": [
+          373,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "tuple_locked",
+      "label": "Tuple (Locked)",
+      "sequence": 2,
+      "narrativeRole": "A tuple is ordered, locked, and unchangeable inside round brackets.",
+      "subtitle": "A tuple is ordered, locked, and unchangeable inside round brackets.",
+      "type": "diagram",
+      "region": {
+        "x": 429,
+        "y": 302,
+        "width": 257,
+        "height": 150
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 14897,
+        "durationMs": 13047,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          429,
+          377
+        ],
+        "end": [
+          686,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "dict_cabinet",
+      "label": "Dictionary (Key-Value)",
+      "sequence": 3,
+      "narrativeRole": "A dictionary stores key and value pairs like a labeled filing cabinet with instant lookup.",
+      "subtitle": "A dictionary stores key and value pairs like a labeled filing cabinet with instant lookup.",
+      "type": "diagram",
+      "region": {
+        "x": 749,
+        "y": 283,
+        "width": 233,
+        "height": 190
+      },
+      "reveal": {
+        "direction": "bottom_to_top",
+        "startMs": 28194,
+        "durationMs": 13047,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          749,
+          378
+        ],
+        "end": [
+          982,
+          378
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "set_unique",
+      "label": "Set (Unique)",
+      "sequence": 4,
+      "narrativeRole": "A set keeps only unique items for fast deduplication and checks.",
+      "subtitle": "A set keeps only unique items for fast deduplication and checks.",
+      "type": "diagram",
+      "region": {
+        "x": 1027,
+        "y": 305,
+        "width": 229,
+        "height": 147
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 41491,
+        "durationMs": 13047,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          1027,
+          378
+        ],
+        "end": [
+          1256,
+          378
+        ],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

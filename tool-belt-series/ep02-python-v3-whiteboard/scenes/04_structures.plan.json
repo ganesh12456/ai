@@ -1,0 +1,84 @@
+{
+  "scene_id": "structures",
+  "duration": 55.738,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "list_card",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 461,
+          "xmax": 488
+        }
+      ],
+      "start": 2.2,
+      "end": 15.582
+    },
+    {
+      "label": "tuple_card",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 509,
+          "ymax": 461,
+          "xmax": 978
+        }
+      ],
+      "start": 15.682,
+      "end": 25.097
+    },
+    {
+      "label": "dict_card",
+      "boxes": [
+        {
+          "ymin": 475,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 488
+        }
+      ],
+      "start": 25.197,
+      "end": 38.541
+    },
+    {
+      "label": "set_card",
+      "boxes": [
+        {
+          "ymin": 475,
+          "xmin": 509,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 38.641,
+      "end": 46.803
+    },
+    {
+      "label": "banner",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 46.903,
+      "end": 54.138
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "sceneId": "scene-01-intro",
+  "canvas": {
+    "width": 1344,
+    "height": 756
+  },
+  "storyBasis": "Ep02 Python v3 — intro (0.5s–33.4s)",
+  "sceneDurationMs": 33416,
+  "elements": [
+    {
+      "id": "python_idea",
+      "label": "Python & Idea",
+      "sequence": 1,
+      "narrativeRole": "Welcome to the complete Python guide for AI engineering. Zero to advanced.",
+      "subtitle": "Welcome to the complete Python guide for AI engineering. Zero to advanced.",
+      "type": "diagram",
+      "region": {
+        "x": 97,
+        "y": 282,
+        "width": 212,
+        "height": 191
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 500,
+        "durationMs": 7741,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          97,
+          377
+        ],
+        "end": [
+          309,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "climb_steps",
+      "label": "Zero to Advanced",
+      "sequence": 2,
+      "narrativeRole": "We start from the very first line of code and climb all the way to production Python.",
+      "subtitle": "We start from the very first line of code and climb all the way to production Python.",
+      "type": "diagram",
+      "region": {
+        "x": 408,
+        "y": 292,
+        "width": 180,
+        "height": 172
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 8491,
+        "durationMs": 7741,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          408,
+          378
+        ],
+        "end": [
+          588,
+          378
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "visual_guide",
+      "label": "Diagrams & Real Code",
+      "sequence": 3,
+      "narrativeRole": "Simple English, visual diagrams, and real code from our support-ai project.",
+      "subtitle": "Simple English, visual diagrams, and real code from our support-ai project.",
+      "type": "diagram",
+      "region": {
+        "x": 680,
+        "y": 287,
+        "width": 266,
+        "height": 181
+      },
+      "reveal": {
+        "direction": "bottom_to_top",
+        "startMs": 16482,
+        "durationMs": 7741,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          680,
+          377
+        ],
+        "end": [
+          946,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "three_levels",
+      "label": "Three Levels",
+      "sequence": 4,
+      "narrativeRole": "We cover three levels: Basics, Intermediate, and Advanced.",
+      "subtitle": "We cover three levels: Basics, Intermediate, and Advanced.",
+      "type": "diagram",
+      "region": {
+        "x": 1022,
+        "y": 303,
+        "width": 233,
+        "height": 148
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 24473,
+        "durationMs": 7741,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          1022,
+          377
+        ],
+        "end": [
+          1255,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

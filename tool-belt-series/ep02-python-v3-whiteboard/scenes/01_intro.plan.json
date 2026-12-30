@@ -1,0 +1,71 @@
+{
+  "scene_id": "intro",
+  "duration": 35.016,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "staircase",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 500
+        }
+      ],
+      "start": 2.2,
+      "end": 15.776
+    },
+    {
+      "label": "code_preview",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 514,
+          "ymax": 522,
+          "xmax": 978
+        }
+      ],
+      "start": 15.876,
+      "end": 26.226
+    },
+    {
+      "label": "pillars",
+      "boxes": [
+        {
+          "ymin": 533,
+          "xmin": 514,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 26.326,
+      "end": 31.416
+    },
+    {
+      "label": "banner",
+      "boxes": [
+        {
+          "ymin": 814,
+          "xmin": 22,
+          "ymax": 969,
+          "xmax": 978
+        }
+      ],
+      "start": 31.416,
+      "end": 33.416
+    }
+  ]
+}

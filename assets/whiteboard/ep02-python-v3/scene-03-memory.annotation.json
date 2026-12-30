@@ -1,0 +1,139 @@
+{
+  "sceneId": "scene-03-memory",
+  "canvas": {
+    "width": 1344,
+    "height": 756
+  },
+  "storyBasis": "Ep02 Python v3 — memory (68.4s–129.9s)",
+  "sceneDurationMs": 63078,
+  "elements": [
+    {
+      "id": "name_tag",
+      "label": "Variable Name Tag",
+      "sequence": 1,
+      "narrativeRole": "Think of a variable as a name tag pointing to an object in memory.",
+      "subtitle": "Think of a variable as a name tag pointing to an object in memory.",
+      "type": "diagram",
+      "region": {
+        "x": 72,
+        "y": 313,
+        "width": 279,
+        "height": 140
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 1600,
+        "durationMs": 14882,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          72,
+          383
+        ],
+        "end": [
+          351,
+          383
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "core_types",
+      "label": "Five Core Types",
+      "sequence": 2,
+      "narrativeRole": "String, int, float, bool, and None cover almost everything.",
+      "subtitle": "String, int, float, bool, and None cover almost everything.",
+      "type": "diagram",
+      "region": {
+        "x": 418,
+        "y": 271,
+        "width": 217,
+        "height": 213
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 16732,
+        "durationMs": 14882,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          418,
+          377
+        ],
+        "end": [
+          635,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "immutable",
+      "label": "Immutable Objects",
+      "sequence": 3,
+      "narrativeRole": "Immutable objects like strings, ints, and tuples cannot be changed in place.",
+      "subtitle": "Immutable objects like strings, ints, and tuples cannot be changed in place.",
+      "type": "diagram",
+      "region": {
+        "x": 695,
+        "y": 289,
+        "width": 279,
+        "height": 177
+      },
+      "reveal": {
+        "direction": "bottom_to_top",
+        "startMs": 31864,
+        "durationMs": 14882,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          695,
+          377
+        ],
+        "end": [
+          974,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "mutable",
+      "label": "Mutable Shared Refs",
+      "sequence": 4,
+      "narrativeRole": "Mutable objects like lists and dicts can change in place when two names share one object.",
+      "subtitle": "Mutable objects like lists and dicts can change in place when two names share one object.",
+      "type": "diagram",
+      "region": {
+        "x": 1027,
+        "y": 270,
+        "width": 247,
+        "height": 216
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 46996,
+        "durationMs": 14882,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          1027,
+          378
+        ],
+        "end": [
+          1274,
+          378
+        ],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

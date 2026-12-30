@@ -1,0 +1,10 @@
+directories:
+  output: "./renders"
+camera:
+  background_color: "#0f1117"
+  fps: 30
+  resolution: [1920, 1080]
+window:
+  position_string: "UR"
+  monitor_index: 0
+  full_screen: false

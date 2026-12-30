@@ -1,0 +1,22 @@
+# Large video files
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# Large audio mixes / intermediate wav files (exceeds GitHub 100MB limit)
+*.wav
+
+# Python virtual environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / OS / Editor junk
+node_modules/
+.DS_Store
+Thumbs.db

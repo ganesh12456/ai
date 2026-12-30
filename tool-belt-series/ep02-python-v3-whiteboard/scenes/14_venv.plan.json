@@ -1,0 +1,71 @@
+{
+  "scene_id": "venv",
+  "duration": 55.017,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "global_conflict",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 456,
+          "xmax": 488
+        }
+      ],
+      "start": 2.2,
+      "end": 18.248
+    },
+    {
+      "label": "venv_isolated",
+      "boxes": [
+        {
+          "ymin": 469,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 488
+        }
+      ],
+      "start": 18.348,
+      "end": 25.221
+    },
+    {
+      "label": "uv_cmds",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 498,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 25.321,
+      "end": 42.292
+    },
+    {
+      "label": "mistake",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 42.392,
+      "end": 53.417
+    }
+  ]
+}

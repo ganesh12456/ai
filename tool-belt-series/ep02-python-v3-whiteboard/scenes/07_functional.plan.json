@@ -1,0 +1,71 @@
+{
+  "scene_id": "functional",
+  "duration": 41.649,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "lambda_box",
+      "boxes": [
+        {
+          "ymin": 144,
+          "xmin": 22,
+          "ymax": 475,
+          "xmax": 495
+        }
+      ],
+      "start": 2.2,
+      "end": 20.639
+    },
+    {
+      "label": "map_filter",
+      "boxes": [
+        {
+          "ymin": 489,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 495
+        }
+      ],
+      "start": 20.739,
+      "end": 28.249
+    },
+    {
+      "label": "closure",
+      "boxes": [
+        {
+          "ymin": 144,
+          "xmin": 506,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 28.349,
+      "end": 37.549
+    },
+    {
+      "label": "banner",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 37.549,
+      "end": 40.049
+    }
+  ]
+}

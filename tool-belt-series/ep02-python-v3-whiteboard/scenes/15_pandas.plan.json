@@ -1,0 +1,110 @@
+{
+  "scene_id": "pandas",
+  "duration": 57.038,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "step_1",
+      "boxes": [
+        {
+          "ymin": 142,
+          "xmin": 22,
+          "ymax": 278,
+          "xmax": 503
+        }
+      ],
+      "start": 2.2,
+      "end": 12.859
+    },
+    {
+      "label": "step_2",
+      "boxes": [
+        {
+          "ymin": 272,
+          "xmin": 22,
+          "ymax": 408,
+          "xmax": 503
+        }
+      ],
+      "start": 12.959,
+      "end": 22.559
+    },
+    {
+      "label": "step_3",
+      "boxes": [
+        {
+          "ymin": 403,
+          "xmin": 22,
+          "ymax": 539,
+          "xmax": 503
+        }
+      ],
+      "start": 22.659,
+      "end": 30.352
+    },
+    {
+      "label": "step_4",
+      "boxes": [
+        {
+          "ymin": 533,
+          "xmin": 22,
+          "ymax": 669,
+          "xmax": 503
+        }
+      ],
+      "start": 30.452,
+      "end": 37.181
+    },
+    {
+      "label": "step_5",
+      "boxes": [
+        {
+          "ymin": 664,
+          "xmin": 22,
+          "ymax": 800,
+          "xmax": 503
+        }
+      ],
+      "start": 37.281,
+      "end": 46.56
+    },
+    {
+      "label": "pandas_code",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 516,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 22.659,
+      "end": 46.56
+    },
+    {
+      "label": "mistake",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 46.66,
+      "end": 55.438
+    }
+  ]
+}

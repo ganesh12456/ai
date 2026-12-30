@@ -1,0 +1,71 @@
+{
+  "scene_id": "files",
+  "duration": 54.732,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "pathlib",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 450,
+          "xmax": 488
+        }
+      ],
+      "start": 2.2,
+      "end": 23.745
+    },
+    {
+      "label": "json_bridge",
+      "boxes": [
+        {
+          "ymin": 467,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 488
+        }
+      ],
+      "start": 23.845,
+      "end": 33.267
+    },
+    {
+      "label": "try_except",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 498,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 33.367,
+      "end": 44.073
+    },
+    {
+      "label": "mistake",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 44.173,
+      "end": 53.132
+    }
+  ]
+}

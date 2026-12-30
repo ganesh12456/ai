@@ -1,0 +1,139 @@
+{
+  "sceneId": "scene-05-control",
+  "canvas": {
+    "width": 1344,
+    "height": 756
+  },
+  "storyBasis": "Ep02 Python v3 — control (187.2s–240.6s)",
+  "sceneDurationMs": 54958,
+  "elements": [
+    {
+      "id": "if_fork",
+      "label": "If / Elif / Else",
+      "sequence": 1,
+      "narrativeRole": "An if, elif, and else statement acts like a fork in the road.",
+      "subtitle": "An if, elif, and else statement acts like a fork in the road.",
+      "type": "diagram",
+      "region": {
+        "x": 97,
+        "y": 252,
+        "width": 239,
+        "height": 251
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 1600,
+        "durationMs": 12852,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          97,
+          377
+        ],
+        "end": [
+          336,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "for_loop",
+      "label": "Loops",
+      "sequence": 2,
+      "narrativeRole": "A for loop walks through every ticket; a while loop runs until a condition turns False.",
+      "subtitle": "A for loop walks through every ticket; a while loop runs until a condition turns False.",
+      "type": "diagram",
+      "region": {
+        "x": 400,
+        "y": 260,
+        "width": 237,
+        "height": 236
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 14702,
+        "durationMs": 12852,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          400,
+          378
+        ],
+        "end": [
+          637,
+          378
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "zip_enumerate",
+      "label": "Enumerate & Zip",
+      "sequence": 3,
+      "narrativeRole": "Enumerate gives index and item; zip walks through two lists side by side.",
+      "subtitle": "Enumerate gives index and item; zip walks through two lists side by side.",
+      "type": "diagram",
+      "region": {
+        "x": 704,
+        "y": 325,
+        "width": 242,
+        "height": 105
+      },
+      "reveal": {
+        "direction": "bottom_to_top",
+        "startMs": 27804,
+        "durationMs": 12852,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          704,
+          377
+        ],
+        "end": [
+          946,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "comprehension",
+      "label": "Comprehensions",
+      "sequence": 4,
+      "narrativeRole": "A list comprehension shrinks a four-line loop into one readable line.",
+      "subtitle": "A list comprehension shrinks a four-line loop into one readable line.",
+      "type": "diagram",
+      "region": {
+        "x": 1004,
+        "y": 298,
+        "width": 250,
+        "height": 159
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 40906,
+        "durationMs": 12852,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          1004,
+          377
+        ],
+        "end": [
+          1254,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

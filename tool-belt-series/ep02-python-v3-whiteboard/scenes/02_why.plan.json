@@ -1,0 +1,84 @@
+{
+  "scene_id": "why",
+  "duration": 33.361,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 4.43
+    },
+    {
+      "label": "director",
+      "boxes": [
+        {
+          "ymin": 147,
+          "xmin": 22,
+          "ymax": 789,
+          "xmax": 342
+        }
+      ],
+      "start": 4.53,
+      "end": 10.998
+    },
+    {
+      "label": "crew_cpp",
+      "boxes": [
+        {
+          "ymin": 147,
+          "xmin": 339,
+          "ymax": 350,
+          "xmax": 978
+        }
+      ],
+      "start": 11.098,
+      "end": 16.098
+    },
+    {
+      "label": "crew_gpu",
+      "boxes": [
+        {
+          "ymin": 364,
+          "xmin": 339,
+          "ymax": 567,
+          "xmax": 978
+        }
+      ],
+      "start": 16.198,
+      "end": 21.098
+    },
+    {
+      "label": "crew_rust",
+      "boxes": [
+        {
+          "ymin": 581,
+          "xmin": 339,
+          "ymax": 786,
+          "xmax": 978
+        }
+      ],
+      "start": 21.198,
+      "end": 25.628
+    },
+    {
+      "label": "rule",
+      "boxes": [
+        {
+          "ymin": 808,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 25.728,
+      "end": 31.761
+    }
+  ]
+}

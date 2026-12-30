@@ -1,0 +1,1567 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Segoe UI,40,&H00F0EAE8,&H003AA4F0,&H00121520,&HC810131C,-1,0,0,0,100,100,0,0,3,12,0,2,120,120,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:01.00,Cap,,0,0,0,,{\c&H3AA4F0&}Welcome{\c&HF0EAE8&} to the complete Python guide for AI
+Dialogue: 0,0:00:01.00,0:00:01.11,Cap,,0,0,0,,Welcome {\c&H3AA4F0&}to{\c&HF0EAE8&} the complete Python guide for AI
+Dialogue: 0,0:00:01.11,0:00:01.22,Cap,,0,0,0,,Welcome to {\c&H3AA4F0&}the{\c&HF0EAE8&} complete Python guide for AI
+Dialogue: 0,0:00:01.22,0:00:01.80,Cap,,0,0,0,,Welcome to the {\c&H3AA4F0&}complete{\c&HF0EAE8&} Python guide for AI
+Dialogue: 0,0:00:01.80,0:00:02.37,Cap,,0,0,0,,Welcome to the complete {\c&H3AA4F0&}Python{\c&HF0EAE8&} guide for AI
+Dialogue: 0,0:00:02.37,0:00:02.72,Cap,,0,0,0,,Welcome to the complete Python {\c&H3AA4F0&}guide{\c&HF0EAE8&} for AI
+Dialogue: 0,0:00:02.72,0:00:03.06,Cap,,0,0,0,,Welcome to the complete Python guide {\c&H3AA4F0&}for{\c&HF0EAE8&} AI
+Dialogue: 0,0:00:03.06,0:00:03.76,Cap,,0,0,0,,Welcome to the complete Python guide for {\c&H3AA4F0&}AI{\c&HF0EAE8&}
+Dialogue: 0,0:00:03.53,0:00:04.77,Cap,,0,0,0,,{\c&H3AA4F0&}engineering.{\c&HF0EAE8&} Zero to advanced.
+Dialogue: 0,0:00:04.77,0:00:05.33,Cap,,0,0,0,,engineering. {\c&H3AA4F0&}Zero{\c&HF0EAE8&} to advanced.
+Dialogue: 0,0:00:05.33,0:00:05.61,Cap,,0,0,0,,engineering. Zero {\c&H3AA4F0&}to{\c&HF0EAE8&} advanced.
+Dialogue: 0,0:00:05.61,0:00:06.66,Cap,,0,0,0,,engineering. Zero to {\c&H3AA4F0&}advanced.{\c&HF0EAE8&}
+Dialogue: 0,0:00:07.26,0:00:07.51,Cap,,0,0,0,,{\c&H3AA4F0&}In{\c&HF0EAE8&} this video, we start from the very
+Dialogue: 0,0:00:07.51,0:00:07.80,Cap,,0,0,0,,In {\c&H3AA4F0&}this{\c&HF0EAE8&} video, we start from the very
+Dialogue: 0,0:00:07.80,0:00:08.51,Cap,,0,0,0,,In this {\c&H3AA4F0&}video,{\c&HF0EAE8&} we start from the very
+Dialogue: 0,0:00:08.51,0:00:08.80,Cap,,0,0,0,,In this video, {\c&H3AA4F0&}we{\c&HF0EAE8&} start from the very
+Dialogue: 0,0:00:08.80,0:00:09.27,Cap,,0,0,0,,In this video, we {\c&H3AA4F0&}start{\c&HF0EAE8&} from the very
+Dialogue: 0,0:00:09.27,0:00:09.52,Cap,,0,0,0,,In this video, we start {\c&H3AA4F0&}from{\c&HF0EAE8&} the very
+Dialogue: 0,0:00:09.52,0:00:09.63,Cap,,0,0,0,,In this video, we start from {\c&H3AA4F0&}the{\c&HF0EAE8&} very
+Dialogue: 0,0:00:09.63,0:00:10.26,Cap,,0,0,0,,In this video, we start from the {\c&H3AA4F0&}very{\c&HF0EAE8&}
+Dialogue: 0,0:00:10.02,0:00:10.51,Cap,,0,0,0,,{\c&H3AA4F0&}first{\c&HF0EAE8&} line of code,
+Dialogue: 0,0:00:10.51,0:00:10.81,Cap,,0,0,0,,first {\c&H3AA4F0&}line{\c&HF0EAE8&} of code,
+Dialogue: 0,0:00:10.81,0:00:10.99,Cap,,0,0,0,,first line {\c&H3AA4F0&}of{\c&HF0EAE8&} code,
+Dialogue: 0,0:00:10.99,0:00:11.70,Cap,,0,0,0,,first line of {\c&H3AA4F0&}code,{\c&HF0EAE8&}
+Dialogue: 0,0:00:11.73,0:00:12.04,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} climb all the way to advanced production
+Dialogue: 0,0:00:12.04,0:00:12.47,Cap,,0,0,0,,and {\c&H3AA4F0&}climb{\c&HF0EAE8&} all the way to advanced production
+Dialogue: 0,0:00:12.47,0:00:12.76,Cap,,0,0,0,,and climb {\c&H3AA4F0&}all{\c&HF0EAE8&} the way to advanced production
+Dialogue: 0,0:00:12.76,0:00:12.91,Cap,,0,0,0,,and climb all {\c&H3AA4F0&}the{\c&HF0EAE8&} way to advanced production
+Dialogue: 0,0:00:12.91,0:00:13.16,Cap,,0,0,0,,and climb all the {\c&H3AA4F0&}way{\c&HF0EAE8&} to advanced production
+Dialogue: 0,0:00:13.16,0:00:13.37,Cap,,0,0,0,,and climb all the way {\c&H3AA4F0&}to{\c&HF0EAE8&} advanced production
+Dialogue: 0,0:00:13.37,0:00:13.98,Cap,,0,0,0,,and climb all the way to {\c&H3AA4F0&}advanced{\c&HF0EAE8&} production
+Dialogue: 0,0:00:13.98,0:00:14.90,Cap,,0,0,0,,and climb all the way to advanced {\c&H3AA4F0&}production{\c&HF0EAE8&}
+Dialogue: 0,0:00:14.66,0:00:15.51,Cap,,0,0,0,,{\c&H3AA4F0&}Python.{\c&HF0EAE8&}
+Dialogue: 0,0:00:16.12,0:00:16.75,Cap,,0,0,0,,{\c&H3AA4F0&}Simple{\c&HF0EAE8&} English, visual diagrams,
+Dialogue: 0,0:00:16.75,0:00:17.46,Cap,,0,0,0,,Simple {\c&H3AA4F0&}English,{\c&HF0EAE8&} visual diagrams,
+Dialogue: 0,0:00:17.46,0:00:18.00,Cap,,0,0,0,,Simple English, {\c&H3AA4F0&}visual{\c&HF0EAE8&} diagrams,
+Dialogue: 0,0:00:18.00,0:00:19.06,Cap,,0,0,0,,Simple English, visual {\c&H3AA4F0&}diagrams,{\c&HF0EAE8&}
+Dialogue: 0,0:00:18.95,0:00:19.27,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} real code from our support-ai project.
+Dialogue: 0,0:00:19.27,0:00:19.62,Cap,,0,0,0,,and {\c&H3AA4F0&}real{\c&HF0EAE8&} code from our support-ai project.
+Dialogue: 0,0:00:19.62,0:00:19.93,Cap,,0,0,0,,and real {\c&H3AA4F0&}code{\c&HF0EAE8&} from our support-ai project.
+Dialogue: 0,0:00:19.93,0:00:20.24,Cap,,0,0,0,,and real code {\c&H3AA4F0&}from{\c&HF0EAE8&} our support-ai project.
+Dialogue: 0,0:00:20.24,0:00:20.43,Cap,,0,0,0,,and real code from {\c&H3AA4F0&}our{\c&HF0EAE8&} support-ai project.
+Dialogue: 0,0:00:20.43,0:00:21.81,Cap,,0,0,0,,and real code from our {\c&H3AA4F0&}support-ai{\c&HF0EAE8&} project.
+Dialogue: 0,0:00:21.81,0:00:22.70,Cap,,0,0,0,,and real code from our support-ai {\c&H3AA4F0&}project.{\c&HF0EAE8&}
+Dialogue: 0,0:00:22.93,0:00:23.32,Cap,,0,0,0,,{\c&H3AA4F0&}No{\c&HF0EAE8&} blank screens, and no rush.
+Dialogue: 0,0:00:23.32,0:00:23.76,Cap,,0,0,0,,No {\c&H3AA4F0&}blank{\c&HF0EAE8&} screens, and no rush.
+Dialogue: 0,0:00:23.76,0:00:24.55,Cap,,0,0,0,,No blank {\c&H3AA4F0&}screens,{\c&HF0EAE8&} and no rush.
+Dialogue: 0,0:00:24.55,0:00:24.87,Cap,,0,0,0,,No blank screens, {\c&H3AA4F0&}and{\c&HF0EAE8&} no rush.
+Dialogue: 0,0:00:24.87,0:00:25.14,Cap,,0,0,0,,No blank screens, and {\c&H3AA4F0&}no{\c&HF0EAE8&} rush.
+Dialogue: 0,0:00:25.14,0:00:25.96,Cap,,0,0,0,,No blank screens, and no {\c&H3AA4F0&}rush.{\c&HF0EAE8&}
+Dialogue: 0,0:00:26.57,0:00:26.84,Cap,,0,0,0,,{\c&H3AA4F0&}We{\c&HF0EAE8&} cover three levels.
+Dialogue: 0,0:00:26.84,0:00:27.29,Cap,,0,0,0,,We {\c&H3AA4F0&}cover{\c&HF0EAE8&} three levels.
+Dialogue: 0,0:00:27.29,0:00:27.64,Cap,,0,0,0,,We cover {\c&H3AA4F0&}three{\c&HF0EAE8&} levels.
+Dialogue: 0,0:00:27.64,0:00:28.51,Cap,,0,0,0,,We cover three {\c&H3AA4F0&}levels.{\c&HF0EAE8&}
+Dialogue: 0,0:00:28.74,0:00:29.69,Cap,,0,0,0,,{\c&H3AA4F0&}Basics,{\c&HF0EAE8&} Intermediate, and Advanced.
+Dialogue: 0,0:00:29.69,0:00:30.73,Cap,,0,0,0,,Basics, {\c&H3AA4F0&}Intermediate,{\c&HF0EAE8&} and Advanced.
+Dialogue: 0,0:00:30.73,0:00:31.01,Cap,,0,0,0,,Basics, Intermediate, {\c&H3AA4F0&}and{\c&HF0EAE8&} Advanced.
+Dialogue: 0,0:00:31.01,0:00:32.04,Cap,,0,0,0,,Basics, Intermediate, and {\c&H3AA4F0&}Advanced.{\c&HF0EAE8&}
+Dialogue: 0,0:00:32.26,0:00:32.72,Cap,,0,0,0,,{\c&H3AA4F0&}Let's{\c&HF0EAE8&} begin.
+Dialogue: 0,0:00:32.72,0:00:33.51,Cap,,0,0,0,,Let's {\c&H3AA4F0&}begin.{\c&HF0EAE8&}
+Dialogue: 0,0:00:34.86,0:00:35.31,Cap,,0,0,0,,{\c&H3AA4F0&}Why{\c&HF0EAE8&} is Python the number one language for
+Dialogue: 0,0:00:35.31,0:00:35.52,Cap,,0,0,0,,Why {\c&H3AA4F0&}is{\c&HF0EAE8&} Python the number one language for
+Dialogue: 0,0:00:35.52,0:00:36.04,Cap,,0,0,0,,Why is {\c&H3AA4F0&}Python{\c&HF0EAE8&} the number one language for
+Dialogue: 0,0:00:36.04,0:00:36.14,Cap,,0,0,0,,Why is Python {\c&H3AA4F0&}the{\c&HF0EAE8&} number one language for
+Dialogue: 0,0:00:36.14,0:00:36.60,Cap,,0,0,0,,Why is Python the {\c&H3AA4F0&}number{\c&HF0EAE8&} one language for
+Dialogue: 0,0:00:36.60,0:00:36.89,Cap,,0,0,0,,Why is Python the number {\c&H3AA4F0&}one{\c&HF0EAE8&} language for
+Dialogue: 0,0:00:36.89,0:00:37.42,Cap,,0,0,0,,Why is Python the number one {\c&H3AA4F0&}language{\c&HF0EAE8&} for
+Dialogue: 0,0:00:37.42,0:00:37.99,Cap,,0,0,0,,Why is Python the number one language {\c&H3AA4F0&}for{\c&HF0EAE8&}
+Dialogue: 0,0:00:37.75,0:00:38.21,Cap,,0,0,0,,{\c&H3AA4F0&}AI{\c&HF0EAE8&} engineering?
+Dialogue: 0,0:00:38.21,0:00:39.21,Cap,,0,0,0,,AI {\c&H3AA4F0&}engineering?{\c&HF0EAE8&}
+Dialogue: 0,0:00:39.79,0:00:40.16,Cap,,0,0,0,,{\c&H3AA4F0&}Think{\c&HF0EAE8&} of a movie director.
+Dialogue: 0,0:00:40.16,0:00:40.34,Cap,,0,0,0,,Think {\c&H3AA4F0&}of{\c&HF0EAE8&} a movie director.
+Dialogue: 0,0:00:40.34,0:00:40.40,Cap,,0,0,0,,Think of {\c&H3AA4F0&}a{\c&HF0EAE8&} movie director.
+Dialogue: 0,0:00:40.40,0:00:40.81,Cap,,0,0,0,,Think of a {\c&H3AA4F0&}movie{\c&HF0EAE8&} director.
+Dialogue: 0,0:00:40.81,0:00:41.80,Cap,,0,0,0,,Think of a movie {\c&H3AA4F0&}director.{\c&HF0EAE8&}
+Dialogue: 0,0:00:42.01,0:00:42.59,Cap,,0,0,0,,{\c&H3AA4F0&}Python{\c&HF0EAE8&} gives clear, readable instructions.
+Dialogue: 0,0:00:42.59,0:00:42.94,Cap,,0,0,0,,Python {\c&H3AA4F0&}gives{\c&HF0EAE8&} clear, readable instructions.
+Dialogue: 0,0:00:42.94,0:00:43.71,Cap,,0,0,0,,Python gives {\c&H3AA4F0&}clear,{\c&HF0EAE8&} readable instructions.
+Dialogue: 0,0:00:43.71,0:00:44.44,Cap,,0,0,0,,Python gives clear, {\c&H3AA4F0&}readable{\c&HF0EAE8&} instructions.
+Dialogue: 0,0:00:44.44,0:00:45.75,Cap,,0,0,0,,Python gives clear, readable {\c&H3AA4F0&}instructions.{\c&HF0EAE8&}
+Dialogue: 0,0:00:46.35,0:00:46.78,Cap,,0,0,0,,{\c&H3AA4F0&}Under{\c&HF0EAE8&} the hood, fast crews do the heavy
+Dialogue: 0,0:00:46.78,0:00:46.90,Cap,,0,0,0,,Under {\c&H3AA4F0&}the{\c&HF0EAE8&} hood, fast crews do the heavy
+Dialogue: 0,0:00:46.90,0:00:47.41,Cap,,0,0,0,,Under the {\c&H3AA4F0&}hood,{\c&HF0EAE8&} fast crews do the heavy
+Dialogue: 0,0:00:47.41,0:00:47.88,Cap,,0,0,0,,Under the hood, {\c&H3AA4F0&}fast{\c&HF0EAE8&} crews do the heavy
+Dialogue: 0,0:00:47.88,0:00:48.30,Cap,,0,0,0,,Under the hood, fast {\c&H3AA4F0&}crews{\c&HF0EAE8&} do the heavy
+Dialogue: 0,0:00:48.30,0:00:48.45,Cap,,0,0,0,,Under the hood, fast crews {\c&H3AA4F0&}do{\c&HF0EAE8&} the heavy
+Dialogue: 0,0:00:48.45,0:00:48.59,Cap,,0,0,0,,Under the hood, fast crews do {\c&H3AA4F0&}the{\c&HF0EAE8&} heavy
+Dialogue: 0,0:00:48.59,0:00:49.20,Cap,,0,0,0,,Under the hood, fast crews do the {\c&H3AA4F0&}heavy{\c&HF0EAE8&}
+Dialogue: 0,0:00:48.97,0:00:49.91,Cap,,0,0,0,,{\c&H3AA4F0&}work.{\c&HF0EAE8&} C and C++ inside NumPy and pandas,
+Dialogue: 0,0:00:49.91,0:00:50.43,Cap,,0,0,0,,work. {\c&H3AA4F0&}C{\c&HF0EAE8&} and C++ inside NumPy and pandas,
+Dialogue: 0,0:00:50.43,0:00:50.74,Cap,,0,0,0,,work. C {\c&H3AA4F0&}and{\c&HF0EAE8&} C++ inside NumPy and pandas,
+Dialogue: 0,0:00:50.74,0:00:51.87,Cap,,0,0,0,,work. C and {\c&H3AA4F0&}C++{\c&HF0EAE8&} inside NumPy and pandas,
+Dialogue: 0,0:00:51.87,0:00:52.39,Cap,,0,0,0,,work. C and C++ {\c&H3AA4F0&}inside{\c&HF0EAE8&} NumPy and pandas,
+Dialogue: 0,0:00:52.39,0:00:53.14,Cap,,0,0,0,,work. C and C++ inside {\c&H3AA4F0&}NumPy{\c&HF0EAE8&} and pandas,
+Dialogue: 0,0:00:53.14,0:00:53.43,Cap,,0,0,0,,work. C and C++ inside NumPy {\c&H3AA4F0&}and{\c&HF0EAE8&} pandas,
+Dialogue: 0,0:00:53.43,0:00:54.42,Cap,,0,0,0,,work. C and C++ inside NumPy and {\c&H3AA4F0&}pandas,{\c&HF0EAE8&}
+Dialogue: 0,0:00:54.42,0:00:55.05,Cap,,0,0,0,,{\c&H3AA4F0&}GPU{\c&HF0EAE8&} kernels inside PyTorch,
+Dialogue: 0,0:00:55.05,0:00:55.56,Cap,,0,0,0,,GPU {\c&H3AA4F0&}kernels{\c&HF0EAE8&} inside PyTorch,
+Dialogue: 0,0:00:55.56,0:00:56.14,Cap,,0,0,0,,GPU kernels {\c&H3AA4F0&}inside{\c&HF0EAE8&} PyTorch,
+Dialogue: 0,0:00:56.14,0:00:57.31,Cap,,0,0,0,,GPU kernels inside {\c&H3AA4F0&}PyTorch,{\c&HF0EAE8&}
+Dialogue: 0,0:00:57.24,0:00:57.57,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} Rust inside uv and Pydantic.
+Dialogue: 0,0:00:57.57,0:00:57.91,Cap,,0,0,0,,and {\c&H3AA4F0&}Rust{\c&HF0EAE8&} inside uv and Pydantic.
+Dialogue: 0,0:00:57.91,0:00:58.45,Cap,,0,0,0,,and Rust {\c&H3AA4F0&}inside{\c&HF0EAE8&} uv and Pydantic.
+Dialogue: 0,0:00:58.45,0:00:58.88,Cap,,0,0,0,,and Rust inside {\c&H3AA4F0&}uv{\c&HF0EAE8&} and Pydantic.
+Dialogue: 0,0:00:58.88,0:00:59.17,Cap,,0,0,0,,and Rust inside uv {\c&H3AA4F0&}and{\c&HF0EAE8&} Pydantic.
+Dialogue: 0,0:00:59.17,0:01:00.30,Cap,,0,0,0,,and Rust inside uv and {\c&H3AA4F0&}Pydantic.{\c&HF0EAE8&}
+Dialogue: 0,0:01:00.88,0:01:01.26,Cap,,0,0,0,,{\c&H3AA4F0&}So{\c&HF0EAE8&} remember this rule.
+Dialogue: 0,0:01:01.26,0:01:01.84,Cap,,0,0,0,,So {\c&H3AA4F0&}remember{\c&HF0EAE8&} this rule.
+Dialogue: 0,0:01:01.84,0:01:02.12,Cap,,0,0,0,,So remember {\c&H3AA4F0&}this{\c&HF0EAE8&} rule.
+Dialogue: 0,0:01:02.12,0:01:02.77,Cap,,0,0,0,,So remember this {\c&H3AA4F0&}rule.{\c&HF0EAE8&}
+Dialogue: 0,0:01:03.00,0:01:03.60,Cap,,0,0,0,,{\c&H3AA4F0&}Python{\c&HF0EAE8&} is fast because it commands fast engines.
+Dialogue: 0,0:01:03.60,0:01:03.79,Cap,,0,0,0,,Python {\c&H3AA4F0&}is{\c&HF0EAE8&} fast because it commands fast engines.
+Dialogue: 0,0:01:03.79,0:01:04.22,Cap,,0,0,0,,Python is {\c&H3AA4F0&}fast{\c&HF0EAE8&} because it commands fast engines.
+Dialogue: 0,0:01:04.22,0:01:04.72,Cap,,0,0,0,,Python is fast {\c&H3AA4F0&}because{\c&HF0EAE8&} it commands fast engines.
+Dialogue: 0,0:01:04.72,0:01:04.89,Cap,,0,0,0,,Python is fast because {\c&H3AA4F0&}it{\c&HF0EAE8&} commands fast engines.
+Dialogue: 0,0:01:04.89,0:01:05.46,Cap,,0,0,0,,Python is fast because it {\c&H3AA4F0&}commands{\c&HF0EAE8&} fast engines.
+Dialogue: 0,0:01:05.46,0:01:05.94,Cap,,0,0,0,,Python is fast because it commands {\c&H3AA4F0&}fast{\c&HF0EAE8&} engines.
+Dialogue: 0,0:01:05.94,0:01:06.87,Cap,,0,0,0,,Python is fast because it commands fast {\c&H3AA4F0&}engines.{\c&HF0EAE8&}
+Dialogue: 0,0:01:08.22,0:01:08.75,Cap,,0,0,0,,{\c&H3AA4F0&}Every{\c&HF0EAE8&} Python program works with data.
+Dialogue: 0,0:01:08.75,0:01:09.30,Cap,,0,0,0,,Every {\c&H3AA4F0&}Python{\c&HF0EAE8&} program works with data.
+Dialogue: 0,0:01:09.30,0:01:09.85,Cap,,0,0,0,,Every Python {\c&H3AA4F0&}program{\c&HF0EAE8&} works with data.
+Dialogue: 0,0:01:09.85,0:01:10.30,Cap,,0,0,0,,Every Python program {\c&H3AA4F0&}works{\c&HF0EAE8&} with data.
+Dialogue: 0,0:01:10.30,0:01:10.52,Cap,,0,0,0,,Every Python program works {\c&H3AA4F0&}with{\c&HF0EAE8&} data.
+Dialogue: 0,0:01:10.52,0:01:11.30,Cap,,0,0,0,,Every Python program works with {\c&H3AA4F0&}data.{\c&HF0EAE8&}
+Dialogue: 0,0:01:11.52,0:01:11.89,Cap,,0,0,0,,{\c&H3AA4F0&}Think{\c&HF0EAE8&} of a variable as a name tag
+Dialogue: 0,0:01:11.89,0:01:12.06,Cap,,0,0,0,,Think {\c&H3AA4F0&}of{\c&HF0EAE8&} a variable as a name tag
+Dialogue: 0,0:01:12.06,0:01:12.13,Cap,,0,0,0,,Think of {\c&H3AA4F0&}a{\c&HF0EAE8&} variable as a name tag
+Dialogue: 0,0:01:12.13,0:01:12.87,Cap,,0,0,0,,Think of a {\c&H3AA4F0&}variable{\c&HF0EAE8&} as a name tag
+Dialogue: 0,0:01:12.87,0:01:13.13,Cap,,0,0,0,,Think of a variable {\c&H3AA4F0&}as{\c&HF0EAE8&} a name tag
+Dialogue: 0,0:01:13.13,0:01:13.20,Cap,,0,0,0,,Think of a variable as {\c&H3AA4F0&}a{\c&HF0EAE8&} name tag
+Dialogue: 0,0:01:13.20,0:01:13.55,Cap,,0,0,0,,Think of a variable as a {\c&H3AA4F0&}name{\c&HF0EAE8&} tag
+Dialogue: 0,0:01:13.55,0:01:14.10,Cap,,0,0,0,,Think of a variable as a name {\c&H3AA4F0&}tag{\c&HF0EAE8&}
+Dialogue: 0,0:01:13.87,0:01:14.44,Cap,,0,0,0,,{\c&H3AA4F0&}pointing{\c&HF0EAE8&} to an object in memory.
+Dialogue: 0,0:01:14.44,0:01:14.62,Cap,,0,0,0,,pointing {\c&H3AA4F0&}to{\c&HF0EAE8&} an object in memory.
+Dialogue: 0,0:01:14.62,0:01:14.77,Cap,,0,0,0,,pointing to {\c&H3AA4F0&}an{\c&HF0EAE8&} object in memory.
+Dialogue: 0,0:01:14.77,0:01:15.30,Cap,,0,0,0,,pointing to an {\c&H3AA4F0&}object{\c&HF0EAE8&} in memory.
+Dialogue: 0,0:01:15.30,0:01:15.48,Cap,,0,0,0,,pointing to an object {\c&H3AA4F0&}in{\c&HF0EAE8&} memory.
+Dialogue: 0,0:01:15.48,0:01:16.32,Cap,,0,0,0,,pointing to an object in {\c&H3AA4F0&}memory.{\c&HF0EAE8&}
+Dialogue: 0,0:01:16.94,0:01:17.51,Cap,,0,0,0,,{\c&H3AA4F0&}Five{\c&HF0EAE8&} core types cover almost everything.
+Dialogue: 0,0:01:17.51,0:01:17.77,Cap,,0,0,0,,Five {\c&H3AA4F0&}core{\c&HF0EAE8&} types cover almost everything.
+Dialogue: 0,0:01:17.77,0:01:18.22,Cap,,0,0,0,,Five core {\c&H3AA4F0&}types{\c&HF0EAE8&} cover almost everything.
+Dialogue: 0,0:01:18.22,0:01:18.69,Cap,,0,0,0,,Five core types {\c&H3AA4F0&}cover{\c&HF0EAE8&} almost everything.
+Dialogue: 0,0:01:18.69,0:01:19.33,Cap,,0,0,0,,Five core types cover {\c&H3AA4F0&}almost{\c&HF0EAE8&} everything.
+Dialogue: 0,0:01:19.33,0:01:20.36,Cap,,0,0,0,,Five core types cover almost {\c&H3AA4F0&}everything.{\c&HF0EAE8&}
+Dialogue: 0,0:01:20.59,0:01:21.14,Cap,,0,0,0,,{\c&H3AA4F0&}String{\c&HF0EAE8&} for text, int for whole numbers,
+Dialogue: 0,0:01:21.14,0:01:21.34,Cap,,0,0,0,,String {\c&H3AA4F0&}for{\c&HF0EAE8&} text, int for whole numbers,
+Dialogue: 0,0:01:21.34,0:01:22.02,Cap,,0,0,0,,String for {\c&H3AA4F0&}text,{\c&HF0EAE8&} int for whole numbers,
+Dialogue: 0,0:01:22.02,0:01:22.53,Cap,,0,0,0,,String for text, {\c&H3AA4F0&}int{\c&HF0EAE8&} for whole numbers,
+Dialogue: 0,0:01:22.53,0:01:22.74,Cap,,0,0,0,,String for text, int {\c&H3AA4F0&}for{\c&HF0EAE8&} whole numbers,
+Dialogue: 0,0:01:22.74,0:01:23.02,Cap,,0,0,0,,String for text, int for {\c&H3AA4F0&}whole{\c&HF0EAE8&} numbers,
+Dialogue: 0,0:01:23.02,0:01:23.93,Cap,,0,0,0,,String for text, int for whole {\c&H3AA4F0&}numbers,{\c&HF0EAE8&}
+Dialogue: 0,0:01:23.82,0:01:24.22,Cap,,0,0,0,,{\c&H3AA4F0&}float{\c&HF0EAE8&} for decimals like zero point nine two,
+Dialogue: 0,0:01:24.22,0:01:24.42,Cap,,0,0,0,,float {\c&H3AA4F0&}for{\c&HF0EAE8&} decimals like zero point nine two,
+Dialogue: 0,0:01:24.42,0:01:25.06,Cap,,0,0,0,,float for {\c&H3AA4F0&}decimals{\c&HF0EAE8&} like zero point nine two,
+Dialogue: 0,0:01:25.06,0:01:25.34,Cap,,0,0,0,,float for decimals {\c&H3AA4F0&}like{\c&HF0EAE8&} zero point nine two,
+Dialogue: 0,0:01:25.34,0:01:25.78,Cap,,0,0,0,,float for decimals like {\c&H3AA4F0&}zero{\c&HF0EAE8&} point nine two,
+Dialogue: 0,0:01:25.78,0:01:26.18,Cap,,0,0,0,,float for decimals like zero {\c&H3AA4F0&}point{\c&HF0EAE8&} nine two,
+Dialogue: 0,0:01:26.18,0:01:26.54,Cap,,0,0,0,,float for decimals like zero point {\c&H3AA4F0&}nine{\c&HF0EAE8&} two,
+Dialogue: 0,0:01:26.54,0:01:27.17,Cap,,0,0,0,,float for decimals like zero point nine {\c&H3AA4F0&}two,{\c&HF0EAE8&}
+Dialogue: 0,0:01:27.06,0:01:27.47,Cap,,0,0,0,,{\c&H3AA4F0&}bool{\c&HF0EAE8&} for True or False,
+Dialogue: 0,0:01:27.47,0:01:27.70,Cap,,0,0,0,,bool {\c&H3AA4F0&}for{\c&HF0EAE8&} True or False,
+Dialogue: 0,0:01:27.70,0:01:28.10,Cap,,0,0,0,,bool for {\c&H3AA4F0&}True{\c&HF0EAE8&} or False,
+Dialogue: 0,0:01:28.10,0:01:28.31,Cap,,0,0,0,,bool for True {\c&H3AA4F0&}or{\c&HF0EAE8&} False,
+Dialogue: 0,0:01:28.31,0:01:29.13,Cap,,0,0,0,,bool for True or {\c&H3AA4F0&}False,{\c&HF0EAE8&}
+Dialogue: 0,0:01:29.02,0:01:29.32,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} None for empty.
+Dialogue: 0,0:01:29.32,0:01:29.64,Cap,,0,0,0,,and {\c&H3AA4F0&}None{\c&HF0EAE8&} for empty.
+Dialogue: 0,0:01:29.64,0:01:29.96,Cap,,0,0,0,,and None {\c&H3AA4F0&}for{\c&HF0EAE8&} empty.
+Dialogue: 0,0:01:29.96,0:01:30.78,Cap,,0,0,0,,and None for {\c&H3AA4F0&}empty.{\c&HF0EAE8&}
+Dialogue: 0,0:01:31.38,0:01:31.86,Cap,,0,0,0,,{\c&H3AA4F0&}Now{\c&HF0EAE8&} an important intermediate idea.
+Dialogue: 0,0:01:31.86,0:01:32.08,Cap,,0,0,0,,Now {\c&H3AA4F0&}an{\c&HF0EAE8&} important intermediate idea.
+Dialogue: 0,0:01:32.08,0:01:32.76,Cap,,0,0,0,,Now an {\c&H3AA4F0&}important{\c&HF0EAE8&} intermediate idea.
+Dialogue: 0,0:01:32.76,0:01:33.49,Cap,,0,0,0,,Now an important {\c&H3AA4F0&}intermediate{\c&HF0EAE8&} idea.
+Dialogue: 0,0:01:33.49,0:01:34.35,Cap,,0,0,0,,Now an important intermediate {\c&H3AA4F0&}idea.{\c&HF0EAE8&}
+Dialogue: 0,0:01:34.55,0:01:35.26,Cap,,0,0,0,,{\c&H3AA4F0&}Mutable{\c&HF0EAE8&} versus immutable objects.
+Dialogue: 0,0:01:35.26,0:01:35.84,Cap,,0,0,0,,Mutable {\c&H3AA4F0&}versus{\c&HF0EAE8&} immutable objects.
+Dialogue: 0,0:01:35.84,0:01:36.57,Cap,,0,0,0,,Mutable versus {\c&H3AA4F0&}immutable{\c&HF0EAE8&} objects.
+Dialogue: 0,0:01:36.57,0:01:37.61,Cap,,0,0,0,,Mutable versus immutable {\c&H3AA4F0&}objects.{\c&HF0EAE8&}
+Dialogue: 0,0:01:38.21,0:01:39.05,Cap,,0,0,0,,{\c&H3AA4F0&}Immutable{\c&HF0EAE8&} objects, like strings,
+Dialogue: 0,0:01:39.05,0:01:39.87,Cap,,0,0,0,,Immutable {\c&H3AA4F0&}objects,{\c&HF0EAE8&} like strings,
+Dialogue: 0,0:01:39.87,0:01:40.17,Cap,,0,0,0,,Immutable objects, {\c&H3AA4F0&}like{\c&HF0EAE8&} strings,
+Dialogue: 0,0:01:40.17,0:01:41.02,Cap,,0,0,0,,Immutable objects, like {\c&H3AA4F0&}strings,{\c&HF0EAE8&}
+Dialogue: 0,0:01:40.92,0:01:41.48,Cap,,0,0,0,,{\c&H3AA4F0&}ints,{\c&HF0EAE8&} and tuples, cannot be changed in place.
+Dialogue: 0,0:01:41.48,0:01:41.77,Cap,,0,0,0,,ints, {\c&H3AA4F0&}and{\c&HF0EAE8&} tuples, cannot be changed in place.
+Dialogue: 0,0:01:41.77,0:01:42.59,Cap,,0,0,0,,ints, and {\c&H3AA4F0&}tuples,{\c&HF0EAE8&} cannot be changed in place.
+Dialogue: 0,0:01:42.59,0:01:43.03,Cap,,0,0,0,,ints, and tuples, {\c&H3AA4F0&}cannot{\c&HF0EAE8&} be changed in place.
+Dialogue: 0,0:01:43.03,0:01:43.20,Cap,,0,0,0,,ints, and tuples, cannot {\c&H3AA4F0&}be{\c&HF0EAE8&} changed in place.
+Dialogue: 0,0:01:43.20,0:01:43.74,Cap,,0,0,0,,ints, and tuples, cannot be {\c&H3AA4F0&}changed{\c&HF0EAE8&} in place.
+Dialogue: 0,0:01:43.74,0:01:43.95,Cap,,0,0,0,,ints, and tuples, cannot be changed {\c&H3AA4F0&}in{\c&HF0EAE8&} place.
+Dialogue: 0,0:01:43.95,0:01:44.77,Cap,,0,0,0,,ints, and tuples, cannot be changed in {\c&H3AA4F0&}place.{\c&HF0EAE8&}
+Dialogue: 0,0:01:45.00,0:01:45.72,Cap,,0,0,0,,{\c&H3AA4F0&}Updating{\c&HF0EAE8&} creates a new object.
+Dialogue: 0,0:01:45.72,0:01:46.29,Cap,,0,0,0,,Updating {\c&H3AA4F0&}creates{\c&HF0EAE8&} a new object.
+Dialogue: 0,0:01:46.29,0:01:46.39,Cap,,0,0,0,,Updating creates {\c&H3AA4F0&}a{\c&HF0EAE8&} new object.
+Dialogue: 0,0:01:46.39,0:01:46.75,Cap,,0,0,0,,Updating creates a {\c&H3AA4F0&}new{\c&HF0EAE8&} object.
+Dialogue: 0,0:01:46.75,0:01:47.68,Cap,,0,0,0,,Updating creates a new {\c&H3AA4F0&}object.{\c&HF0EAE8&}
+Dialogue: 0,0:01:48.29,0:01:49.03,Cap,,0,0,0,,{\c&H3AA4F0&}Mutable{\c&HF0EAE8&} objects, like lists and dictionaries,
+Dialogue: 0,0:01:49.03,0:01:49.89,Cap,,0,0,0,,Mutable {\c&H3AA4F0&}objects,{\c&HF0EAE8&} like lists and dictionaries,
+Dialogue: 0,0:01:49.89,0:01:50.22,Cap,,0,0,0,,Mutable objects, {\c&H3AA4F0&}like{\c&HF0EAE8&} lists and dictionaries,
+Dialogue: 0,0:01:50.22,0:01:50.75,Cap,,0,0,0,,Mutable objects, like {\c&H3AA4F0&}lists{\c&HF0EAE8&} and dictionaries,
+Dialogue: 0,0:01:50.75,0:01:50.95,Cap,,0,0,0,,Mutable objects, like lists {\c&H3AA4F0&}and{\c&HF0EAE8&} dictionaries,
+Dialogue: 0,0:01:50.95,0:01:52.03,Cap,,0,0,0,,Mutable objects, like lists and {\c&H3AA4F0&}dictionaries,{\c&HF0EAE8&}
+Dialogue: 0,0:01:52.04,0:01:52.29,Cap,,0,0,0,,{\c&H3AA4F0&}can{\c&HF0EAE8&} be changed in place.
+Dialogue: 0,0:01:52.29,0:01:52.45,Cap,,0,0,0,,can {\c&H3AA4F0&}be{\c&HF0EAE8&} changed in place.
+Dialogue: 0,0:01:52.45,0:01:52.99,Cap,,0,0,0,,can be {\c&H3AA4F0&}changed{\c&HF0EAE8&} in place.
+Dialogue: 0,0:01:52.99,0:01:53.18,Cap,,0,0,0,,can be changed {\c&H3AA4F0&}in{\c&HF0EAE8&} place.
+Dialogue: 0,0:01:53.18,0:01:54.00,Cap,,0,0,0,,can be changed in {\c&H3AA4F0&}place.{\c&HF0EAE8&}
+Dialogue: 0,0:01:54.26,0:01:54.55,Cap,,0,0,0,,{\c&H3AA4F0&}If{\c&HF0EAE8&} two variables point to the same list,
+Dialogue: 0,0:01:54.55,0:01:54.87,Cap,,0,0,0,,If {\c&H3AA4F0&}two{\c&HF0EAE8&} variables point to the same list,
+Dialogue: 0,0:01:54.87,0:01:55.61,Cap,,0,0,0,,If two {\c&H3AA4F0&}variables{\c&HF0EAE8&} point to the same list,
+Dialogue: 0,0:01:55.61,0:01:55.98,Cap,,0,0,0,,If two variables {\c&H3AA4F0&}point{\c&HF0EAE8&} to the same list,
+Dialogue: 0,0:01:55.98,0:01:56.08,Cap,,0,0,0,,If two variables point {\c&H3AA4F0&}to{\c&HF0EAE8&} the same list,
+Dialogue: 0,0:01:56.08,0:01:56.22,Cap,,0,0,0,,If two variables point to {\c&H3AA4F0&}the{\c&HF0EAE8&} same list,
+Dialogue: 0,0:01:56.22,0:01:56.62,Cap,,0,0,0,,If two variables point to the {\c&H3AA4F0&}same{\c&HF0EAE8&} list,
+Dialogue: 0,0:01:56.62,0:01:57.36,Cap,,0,0,0,,If two variables point to the same {\c&H3AA4F0&}list,{\c&HF0EAE8&}
+Dialogue: 0,0:01:57.26,0:01:57.89,Cap,,0,0,0,,{\c&H3AA4F0&}changing{\c&HF0EAE8&} one changes the other.
+Dialogue: 0,0:01:57.89,0:01:58.15,Cap,,0,0,0,,changing {\c&H3AA4F0&}one{\c&HF0EAE8&} changes the other.
+Dialogue: 0,0:01:58.15,0:01:58.78,Cap,,0,0,0,,changing one {\c&H3AA4F0&}changes{\c&HF0EAE8&} the other.
+Dialogue: 0,0:01:58.78,0:01:58.93,Cap,,0,0,0,,changing one changes {\c&H3AA4F0&}the{\c&HF0EAE8&} other.
+Dialogue: 0,0:01:58.93,0:01:59.61,Cap,,0,0,0,,changing one changes the {\c&H3AA4F0&}other.{\c&HF0EAE8&}
+Dialogue: 0,0:02:00.21,0:02:00.85,Cap,,0,0,0,,{\c&H3AA4F0&}Beginner{\c&HF0EAE8&} mistake. Mixing up text five and number
+Dialogue: 0,0:02:00.85,0:02:01.99,Cap,,0,0,0,,Beginner {\c&H3AA4F0&}mistake.{\c&HF0EAE8&} Mixing up text five and number
+Dialogue: 0,0:02:01.99,0:02:02.57,Cap,,0,0,0,,Beginner mistake. {\c&H3AA4F0&}Mixing{\c&HF0EAE8&} up text five and number
+Dialogue: 0,0:02:02.57,0:02:02.78,Cap,,0,0,0,,Beginner mistake. Mixing {\c&H3AA4F0&}up{\c&HF0EAE8&} text five and number
+Dialogue: 0,0:02:02.78,0:02:03.15,Cap,,0,0,0,,Beginner mistake. Mixing up {\c&H3AA4F0&}text{\c&HF0EAE8&} five and number
+Dialogue: 0,0:02:03.15,0:02:03.68,Cap,,0,0,0,,Beginner mistake. Mixing up text {\c&H3AA4F0&}five{\c&HF0EAE8&} and number
+Dialogue: 0,0:02:03.68,0:02:03.89,Cap,,0,0,0,,Beginner mistake. Mixing up text five {\c&H3AA4F0&}and{\c&HF0EAE8&} number
+Dialogue: 0,0:02:03.89,0:02:04.50,Cap,,0,0,0,,Beginner mistake. Mixing up text five and {\c&H3AA4F0&}number{\c&HF0EAE8&}
+Dialogue: 0,0:02:04.26,0:02:05.27,Cap,,0,0,0,,{\c&H3AA4F0&}five.{\c&HF0EAE8&} Use type of x to inspect,
+Dialogue: 0,0:02:05.27,0:02:05.69,Cap,,0,0,0,,five. {\c&H3AA4F0&}Use{\c&HF0EAE8&} type of x to inspect,
+Dialogue: 0,0:02:05.69,0:02:06.06,Cap,,0,0,0,,five. Use {\c&H3AA4F0&}type{\c&HF0EAE8&} of x to inspect,
+Dialogue: 0,0:02:06.06,0:02:06.29,Cap,,0,0,0,,five. Use type {\c&H3AA4F0&}of{\c&HF0EAE8&} x to inspect,
+Dialogue: 0,0:02:06.29,0:02:06.61,Cap,,0,0,0,,five. Use type of {\c&H3AA4F0&}x{\c&HF0EAE8&} to inspect,
+Dialogue: 0,0:02:06.61,0:02:06.77,Cap,,0,0,0,,five. Use type of x {\c&H3AA4F0&}to{\c&HF0EAE8&} inspect,
+Dialogue: 0,0:02:06.77,0:02:07.72,Cap,,0,0,0,,five. Use type of x to {\c&H3AA4F0&}inspect,{\c&HF0EAE8&}
+Dialogue: 0,0:02:07.63,0:02:07.91,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} int of x to convert.
+Dialogue: 0,0:02:07.91,0:02:08.43,Cap,,0,0,0,,and {\c&H3AA4F0&}int{\c&HF0EAE8&} of x to convert.
+Dialogue: 0,0:02:08.43,0:02:08.63,Cap,,0,0,0,,and int {\c&H3AA4F0&}of{\c&HF0EAE8&} x to convert.
+Dialogue: 0,0:02:08.63,0:02:08.95,Cap,,0,0,0,,and int of {\c&H3AA4F0&}x{\c&HF0EAE8&} to convert.
+Dialogue: 0,0:02:08.95,0:02:09.09,Cap,,0,0,0,,and int of x {\c&H3AA4F0&}to{\c&HF0EAE8&} convert.
+Dialogue: 0,0:02:09.09,0:02:09.95,Cap,,0,0,0,,and int of x to {\c&H3AA4F0&}convert.{\c&HF0EAE8&}
+Dialogue: 0,0:02:11.30,0:02:11.73,Cap,,0,0,0,,{\c&H3AA4F0&}Now{\c&HF0EAE8&} let's compare Python's four core containers.
+Dialogue: 0,0:02:11.73,0:02:12.12,Cap,,0,0,0,,Now {\c&H3AA4F0&}let's{\c&HF0EAE8&} compare Python's four core containers.
+Dialogue: 0,0:02:12.12,0:02:12.64,Cap,,0,0,0,,Now let's {\c&H3AA4F0&}compare{\c&HF0EAE8&} Python's four core containers.
+Dialogue: 0,0:02:12.64,0:02:13.22,Cap,,0,0,0,,Now let's compare {\c&H3AA4F0&}Python's{\c&HF0EAE8&} four core containers.
+Dialogue: 0,0:02:13.22,0:02:13.53,Cap,,0,0,0,,Now let's compare Python's {\c&H3AA4F0&}four{\c&HF0EAE8&} core containers.
+Dialogue: 0,0:02:13.53,0:02:13.82,Cap,,0,0,0,,Now let's compare Python's four {\c&H3AA4F0&}core{\c&HF0EAE8&} containers.
+Dialogue: 0,0:02:13.82,0:02:14.89,Cap,,0,0,0,,Now let's compare Python's four core {\c&H3AA4F0&}containers.{\c&HF0EAE8&}
+Dialogue: 0,0:02:15.13,0:02:15.86,Cap,,0,0,0,,{\c&H3AA4F0&}List,{\c&HF0EAE8&} tuple, dictionary, and set.
+Dialogue: 0,0:02:15.86,0:02:16.68,Cap,,0,0,0,,List, {\c&H3AA4F0&}tuple,{\c&HF0EAE8&} dictionary, and set.
+Dialogue: 0,0:02:16.68,0:02:17.67,Cap,,0,0,0,,List, tuple, {\c&H3AA4F0&}dictionary,{\c&HF0EAE8&} and set.
+Dialogue: 0,0:02:17.67,0:02:17.97,Cap,,0,0,0,,List, tuple, dictionary, {\c&H3AA4F0&}and{\c&HF0EAE8&} set.
+Dialogue: 0,0:02:17.97,0:02:18.74,Cap,,0,0,0,,List, tuple, dictionary, and {\c&H3AA4F0&}set.{\c&HF0EAE8&}
+Dialogue: 0,0:02:19.33,0:02:19.52,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} list is an ordered,
+Dialogue: 0,0:02:19.52,0:02:19.91,Cap,,0,0,0,,A {\c&H3AA4F0&}list{\c&HF0EAE8&} is an ordered,
+Dialogue: 0,0:02:19.91,0:02:20.06,Cap,,0,0,0,,A list {\c&H3AA4F0&}is{\c&HF0EAE8&} an ordered,
+Dialogue: 0,0:02:20.06,0:02:20.24,Cap,,0,0,0,,A list is {\c&H3AA4F0&}an{\c&HF0EAE8&} ordered,
+Dialogue: 0,0:02:20.24,0:02:21.03,Cap,,0,0,0,,A list is an {\c&H3AA4F0&}ordered,{\c&HF0EAE8&}
+Dialogue: 0,0:02:20.94,0:02:21.62,Cap,,0,0,0,,{\c&H3AA4F0&}changeable{\c&HF0EAE8&} sequence inside square brackets.
+Dialogue: 0,0:02:21.62,0:02:22.27,Cap,,0,0,0,,changeable {\c&H3AA4F0&}sequence{\c&HF0EAE8&} inside square brackets.
+Dialogue: 0,0:02:22.27,0:02:22.87,Cap,,0,0,0,,changeable sequence {\c&H3AA4F0&}inside{\c&HF0EAE8&} square brackets.
+Dialogue: 0,0:02:22.87,0:02:23.28,Cap,,0,0,0,,changeable sequence inside {\c&H3AA4F0&}square{\c&HF0EAE8&} brackets.
+Dialogue: 0,0:02:23.28,0:02:24.24,Cap,,0,0,0,,changeable sequence inside square {\c&H3AA4F0&}brackets.{\c&HF0EAE8&}
+Dialogue: 0,0:02:24.48,0:02:24.95,Cap,,0,0,0,,{\c&H3AA4F0&}Great{\c&HF0EAE8&} for a batch of tickets.
+Dialogue: 0,0:02:24.95,0:02:25.18,Cap,,0,0,0,,Great {\c&H3AA4F0&}for{\c&HF0EAE8&} a batch of tickets.
+Dialogue: 0,0:02:25.18,0:02:25.27,Cap,,0,0,0,,Great for {\c&H3AA4F0&}a{\c&HF0EAE8&} batch of tickets.
+Dialogue: 0,0:02:25.27,0:02:25.68,Cap,,0,0,0,,Great for a {\c&H3AA4F0&}batch{\c&HF0EAE8&} of tickets.
+Dialogue: 0,0:02:25.68,0:02:25.85,Cap,,0,0,0,,Great for a batch {\c&H3AA4F0&}of{\c&HF0EAE8&} tickets.
+Dialogue: 0,0:02:25.85,0:02:26.67,Cap,,0,0,0,,Great for a batch of {\c&H3AA4F0&}tickets.{\c&HF0EAE8&}
+Dialogue: 0,0:02:27.28,0:02:27.49,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} tuple is ordered,
+Dialogue: 0,0:02:27.49,0:02:28.00,Cap,,0,0,0,,A {\c&H3AA4F0&}tuple{\c&HF0EAE8&} is ordered,
+Dialogue: 0,0:02:28.00,0:02:28.21,Cap,,0,0,0,,A tuple {\c&H3AA4F0&}is{\c&HF0EAE8&} ordered,
+Dialogue: 0,0:02:28.21,0:02:28.99,Cap,,0,0,0,,A tuple is {\c&H3AA4F0&}ordered,{\c&HF0EAE8&}
+Dialogue: 0,0:02:28.89,0:02:29.12,Cap,,0,0,0,,{\c&H3AA4F0&}but{\c&HF0EAE8&} locked and unchangeable,
+Dialogue: 0,0:02:29.12,0:02:29.60,Cap,,0,0,0,,but {\c&H3AA4F0&}locked{\c&HF0EAE8&} and unchangeable,
+Dialogue: 0,0:02:29.60,0:02:29.82,Cap,,0,0,0,,but locked {\c&H3AA4F0&}and{\c&HF0EAE8&} unchangeable,
+Dialogue: 0,0:02:29.82,0:02:31.01,Cap,,0,0,0,,but locked and {\c&H3AA4F0&}unchangeable,{\c&HF0EAE8&}
+Dialogue: 0,0:02:30.94,0:02:31.56,Cap,,0,0,0,,{\c&H3AA4F0&}inside{\c&HF0EAE8&} round brackets. Great for fixed coordinates or
+Dialogue: 0,0:02:31.56,0:02:31.93,Cap,,0,0,0,,inside {\c&H3AA4F0&}round{\c&HF0EAE8&} brackets. Great for fixed coordinates or
+Dialogue: 0,0:02:31.93,0:02:33.18,Cap,,0,0,0,,inside round {\c&H3AA4F0&}brackets.{\c&HF0EAE8&} Great for fixed coordinates or
+Dialogue: 0,0:02:33.18,0:02:33.65,Cap,,0,0,0,,inside round brackets. {\c&H3AA4F0&}Great{\c&HF0EAE8&} for fixed coordinates or
+Dialogue: 0,0:02:33.65,0:02:33.86,Cap,,0,0,0,,inside round brackets. Great {\c&H3AA4F0&}for{\c&HF0EAE8&} fixed coordinates or
+Dialogue: 0,0:02:33.86,0:02:34.26,Cap,,0,0,0,,inside round brackets. Great for {\c&H3AA4F0&}fixed{\c&HF0EAE8&} coordinates or
+Dialogue: 0,0:02:34.26,0:02:35.11,Cap,,0,0,0,,inside round brackets. Great for fixed {\c&H3AA4F0&}coordinates{\c&HF0EAE8&} or
+Dialogue: 0,0:02:35.11,0:02:35.55,Cap,,0,0,0,,inside round brackets. Great for fixed coordinates {\c&H3AA4F0&}or{\c&HF0EAE8&}
+Dialogue: 0,0:02:35.31,0:02:36.18,Cap,,0,0,0,,{\c&H3AA4F0&}pairs.{\c&HF0EAE8&}
+Dialogue: 0,0:02:36.79,0:02:36.99,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} dictionary stores key and value pairs inside
+Dialogue: 0,0:02:36.99,0:02:37.67,Cap,,0,0,0,,A {\c&H3AA4F0&}dictionary{\c&HF0EAE8&} stores key and value pairs inside
+Dialogue: 0,0:02:37.67,0:02:38.19,Cap,,0,0,0,,A dictionary {\c&H3AA4F0&}stores{\c&HF0EAE8&} key and value pairs inside
+Dialogue: 0,0:02:38.19,0:02:38.57,Cap,,0,0,0,,A dictionary stores {\c&H3AA4F0&}key{\c&HF0EAE8&} and value pairs inside
+Dialogue: 0,0:02:38.57,0:02:38.88,Cap,,0,0,0,,A dictionary stores key {\c&H3AA4F0&}and{\c&HF0EAE8&} value pairs inside
+Dialogue: 0,0:02:38.88,0:02:39.33,Cap,,0,0,0,,A dictionary stores key and {\c&H3AA4F0&}value{\c&HF0EAE8&} pairs inside
+Dialogue: 0,0:02:39.33,0:02:39.75,Cap,,0,0,0,,A dictionary stores key and value {\c&H3AA4F0&}pairs{\c&HF0EAE8&} inside
+Dialogue: 0,0:02:39.75,0:02:40.61,Cap,,0,0,0,,A dictionary stores key and value pairs {\c&H3AA4F0&}inside{\c&HF0EAE8&}
+Dialogue: 0,0:02:40.38,0:02:40.81,Cap,,0,0,0,,{\c&H3AA4F0&}curly{\c&HF0EAE8&} braces. Think of a labeled filing cabinet.
+Dialogue: 0,0:02:40.81,0:02:42.02,Cap,,0,0,0,,curly {\c&H3AA4F0&}braces.{\c&HF0EAE8&} Think of a labeled filing cabinet.
+Dialogue: 0,0:02:42.02,0:02:42.39,Cap,,0,0,0,,curly braces. {\c&H3AA4F0&}Think{\c&HF0EAE8&} of a labeled filing cabinet.
+Dialogue: 0,0:02:42.39,0:02:42.56,Cap,,0,0,0,,curly braces. Think {\c&H3AA4F0&}of{\c&HF0EAE8&} a labeled filing cabinet.
+Dialogue: 0,0:02:42.56,0:02:42.62,Cap,,0,0,0,,curly braces. Think of {\c&H3AA4F0&}a{\c&HF0EAE8&} labeled filing cabinet.
+Dialogue: 0,0:02:42.62,0:02:43.10,Cap,,0,0,0,,curly braces. Think of a {\c&H3AA4F0&}labeled{\c&HF0EAE8&} filing cabinet.
+Dialogue: 0,0:02:43.10,0:02:43.67,Cap,,0,0,0,,curly braces. Think of a labeled {\c&H3AA4F0&}filing{\c&HF0EAE8&} cabinet.
+Dialogue: 0,0:02:43.67,0:02:44.56,Cap,,0,0,0,,curly braces. Think of a labeled filing {\c&H3AA4F0&}cabinet.{\c&HF0EAE8&}
+Dialogue: 0,0:02:44.79,0:02:45.33,Cap,,0,0,0,,{\c&H3AA4F0&}Lookup{\c&HF0EAE8&} takes one instant step,
+Dialogue: 0,0:02:45.33,0:02:45.75,Cap,,0,0,0,,Lookup {\c&H3AA4F0&}takes{\c&HF0EAE8&} one instant step,
+Dialogue: 0,0:02:45.75,0:02:46.09,Cap,,0,0,0,,Lookup takes {\c&H3AA4F0&}one{\c&HF0EAE8&} instant step,
+Dialogue: 0,0:02:46.09,0:02:46.65,Cap,,0,0,0,,Lookup takes one {\c&H3AA4F0&}instant{\c&HF0EAE8&} step,
+Dialogue: 0,0:02:46.65,0:02:47.32,Cap,,0,0,0,,Lookup takes one instant {\c&H3AA4F0&}step,{\c&HF0EAE8&}
+Dialogue: 0,0:02:47.44,0:02:47.87,Cap,,0,0,0,,{\c&H3AA4F0&}even{\c&HF0EAE8&} with a million items.
+Dialogue: 0,0:02:47.87,0:02:48.04,Cap,,0,0,0,,even {\c&H3AA4F0&}with{\c&HF0EAE8&} a million items.
+Dialogue: 0,0:02:48.04,0:02:48.11,Cap,,0,0,0,,even with {\c&H3AA4F0&}a{\c&HF0EAE8&} million items.
+Dialogue: 0,0:02:48.11,0:02:48.65,Cap,,0,0,0,,even with a {\c&H3AA4F0&}million{\c&HF0EAE8&} items.
+Dialogue: 0,0:02:48.65,0:02:49.62,Cap,,0,0,0,,even with a million {\c&H3AA4F0&}items.{\c&HF0EAE8&}
+Dialogue: 0,0:02:50.24,0:02:50.42,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} set keeps only unique items.
+Dialogue: 0,0:02:50.42,0:02:50.79,Cap,,0,0,0,,A {\c&H3AA4F0&}set{\c&HF0EAE8&} keeps only unique items.
+Dialogue: 0,0:02:50.79,0:02:51.24,Cap,,0,0,0,,A set {\c&H3AA4F0&}keeps{\c&HF0EAE8&} only unique items.
+Dialogue: 0,0:02:51.24,0:02:51.65,Cap,,0,0,0,,A set keeps {\c&H3AA4F0&}only{\c&HF0EAE8&} unique items.
+Dialogue: 0,0:02:51.65,0:02:52.10,Cap,,0,0,0,,A set keeps only {\c&H3AA4F0&}unique{\c&HF0EAE8&} items.
+Dialogue: 0,0:02:52.10,0:02:53.07,Cap,,0,0,0,,A set keeps only unique {\c&H3AA4F0&}items.{\c&HF0EAE8&}
+Dialogue: 0,0:02:53.32,0:02:53.88,Cap,,0,0,0,,{\c&H3AA4F0&}Fast{\c&HF0EAE8&} for removing duplicates and checking if a
+Dialogue: 0,0:02:53.88,0:02:54.04,Cap,,0,0,0,,Fast {\c&H3AA4F0&}for{\c&HF0EAE8&} removing duplicates and checking if a
+Dialogue: 0,0:02:54.04,0:02:54.60,Cap,,0,0,0,,Fast for {\c&H3AA4F0&}removing{\c&HF0EAE8&} duplicates and checking if a
+Dialogue: 0,0:02:54.60,0:02:55.38,Cap,,0,0,0,,Fast for removing {\c&H3AA4F0&}duplicates{\c&HF0EAE8&} and checking if a
+Dialogue: 0,0:02:55.38,0:02:55.58,Cap,,0,0,0,,Fast for removing duplicates {\c&H3AA4F0&}and{\c&HF0EAE8&} checking if a
+Dialogue: 0,0:02:55.58,0:02:56.04,Cap,,0,0,0,,Fast for removing duplicates and {\c&H3AA4F0&}checking{\c&HF0EAE8&} if a
+Dialogue: 0,0:02:56.04,0:02:56.19,Cap,,0,0,0,,Fast for removing duplicates and checking {\c&H3AA4F0&}if{\c&HF0EAE8&} a
+Dialogue: 0,0:02:56.19,0:02:56.51,Cap,,0,0,0,,Fast for removing duplicates and checking if {\c&H3AA4F0&}a{\c&HF0EAE8&}
+Dialogue: 0,0:02:56.28,0:02:56.85,Cap,,0,0,0,,{\c&H3AA4F0&}value{\c&HF0EAE8&} exists.
+Dialogue: 0,0:02:56.85,0:02:57.90,Cap,,0,0,0,,value {\c&H3AA4F0&}exists.{\c&HF0EAE8&}
+Dialogue: 0,0:02:58.50,0:02:58.76,Cap,,0,0,0,,{\c&H3AA4F0&}In{\c&HF0EAE8&} support-ai, one ticket is a dictionary,
+Dialogue: 0,0:02:58.76,0:03:00.47,Cap,,0,0,0,,In {\c&H3AA4F0&}support-ai,{\c&HF0EAE8&} one ticket is a dictionary,
+Dialogue: 0,0:03:00.47,0:03:00.82,Cap,,0,0,0,,In support-ai, {\c&H3AA4F0&}one{\c&HF0EAE8&} ticket is a dictionary,
+Dialogue: 0,0:03:00.82,0:03:01.21,Cap,,0,0,0,,In support-ai, one {\c&H3AA4F0&}ticket{\c&HF0EAE8&} is a dictionary,
+Dialogue: 0,0:03:01.21,0:03:01.37,Cap,,0,0,0,,In support-ai, one ticket {\c&H3AA4F0&}is{\c&HF0EAE8&} a dictionary,
+Dialogue: 0,0:03:01.37,0:03:01.44,Cap,,0,0,0,,In support-ai, one ticket is {\c&H3AA4F0&}a{\c&HF0EAE8&} dictionary,
+Dialogue: 0,0:03:01.44,0:03:02.47,Cap,,0,0,0,,In support-ai, one ticket is a {\c&H3AA4F0&}dictionary,{\c&HF0EAE8&}
+Dialogue: 0,0:03:02.37,0:03:02.64,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} the full dataset is a list of
+Dialogue: 0,0:03:02.64,0:03:02.73,Cap,,0,0,0,,and {\c&H3AA4F0&}the{\c&HF0EAE8&} full dataset is a list of
+Dialogue: 0,0:03:02.73,0:03:03.03,Cap,,0,0,0,,and the {\c&H3AA4F0&}full{\c&HF0EAE8&} dataset is a list of
+Dialogue: 0,0:03:03.03,0:03:03.73,Cap,,0,0,0,,and the full {\c&H3AA4F0&}dataset{\c&HF0EAE8&} is a list of
+Dialogue: 0,0:03:03.73,0:03:03.97,Cap,,0,0,0,,and the full dataset {\c&H3AA4F0&}is{\c&HF0EAE8&} a list of
+Dialogue: 0,0:03:03.97,0:03:04.04,Cap,,0,0,0,,and the full dataset is {\c&H3AA4F0&}a{\c&HF0EAE8&} list of
+Dialogue: 0,0:03:04.04,0:03:04.39,Cap,,0,0,0,,and the full dataset is a {\c&H3AA4F0&}list{\c&HF0EAE8&} of
+Dialogue: 0,0:03:04.39,0:03:04.79,Cap,,0,0,0,,and the full dataset is a list {\c&H3AA4F0&}of{\c&HF0EAE8&}
+Dialogue: 0,0:03:04.55,0:03:05.68,Cap,,0,0,0,,{\c&H3AA4F0&}dictionaries.{\c&HF0EAE8&}
+Dialogue: 0,0:03:07.04,0:03:07.58,Cap,,0,0,0,,{\c&H3AA4F0&}Once{\c&HF0EAE8&} you have data,
+Dialogue: 0,0:03:07.58,0:03:07.71,Cap,,0,0,0,,Once {\c&H3AA4F0&}you{\c&HF0EAE8&} have data,
+Dialogue: 0,0:03:07.71,0:03:07.91,Cap,,0,0,0,,Once you {\c&H3AA4F0&}have{\c&HF0EAE8&} data,
+Dialogue: 0,0:03:07.91,0:03:08.66,Cap,,0,0,0,,Once you have {\c&H3AA4F0&}data,{\c&HF0EAE8&}
+Dialogue: 0,0:03:08.64,0:03:08.86,Cap,,0,0,0,,{\c&H3AA4F0&}your{\c&HF0EAE8&} program makes decisions and repeats work.
+Dialogue: 0,0:03:08.86,0:03:09.40,Cap,,0,0,0,,your {\c&H3AA4F0&}program{\c&HF0EAE8&} makes decisions and repeats work.
+Dialogue: 0,0:03:09.40,0:03:09.76,Cap,,0,0,0,,your program {\c&H3AA4F0&}makes{\c&HF0EAE8&} decisions and repeats work.
+Dialogue: 0,0:03:09.76,0:03:10.46,Cap,,0,0,0,,your program makes {\c&H3AA4F0&}decisions{\c&HF0EAE8&} and repeats work.
+Dialogue: 0,0:03:10.46,0:03:10.66,Cap,,0,0,0,,your program makes decisions {\c&H3AA4F0&}and{\c&HF0EAE8&} repeats work.
+Dialogue: 0,0:03:10.66,0:03:11.18,Cap,,0,0,0,,your program makes decisions and {\c&H3AA4F0&}repeats{\c&HF0EAE8&} work.
+Dialogue: 0,0:03:11.18,0:03:11.87,Cap,,0,0,0,,your program makes decisions and repeats {\c&H3AA4F0&}work.{\c&HF0EAE8&}
+Dialogue: 0,0:03:12.45,0:03:12.71,Cap,,0,0,0,,{\c&H3AA4F0&}An{\c&HF0EAE8&} if, elif, and else statement acts like
+Dialogue: 0,0:03:12.71,0:03:13.23,Cap,,0,0,0,,An {\c&H3AA4F0&}if,{\c&HF0EAE8&} elif, and else statement acts like
+Dialogue: 0,0:03:13.23,0:03:13.94,Cap,,0,0,0,,An if, {\c&H3AA4F0&}elif,{\c&HF0EAE8&} and else statement acts like
+Dialogue: 0,0:03:13.94,0:03:14.24,Cap,,0,0,0,,An if, elif, {\c&H3AA4F0&}and{\c&HF0EAE8&} else statement acts like
+Dialogue: 0,0:03:14.24,0:03:14.56,Cap,,0,0,0,,An if, elif, and {\c&H3AA4F0&}else{\c&HF0EAE8&} statement acts like
+Dialogue: 0,0:03:14.56,0:03:15.23,Cap,,0,0,0,,An if, elif, and else {\c&H3AA4F0&}statement{\c&HF0EAE8&} acts like
+Dialogue: 0,0:03:15.23,0:03:15.63,Cap,,0,0,0,,An if, elif, and else statement {\c&H3AA4F0&}acts{\c&HF0EAE8&} like
+Dialogue: 0,0:03:15.63,0:03:16.12,Cap,,0,0,0,,An if, elif, and else statement acts {\c&H3AA4F0&}like{\c&HF0EAE8&}
+Dialogue: 0,0:03:15.88,0:03:15.95,Cap,,0,0,0,,{\c&H3AA4F0&}a{\c&HF0EAE8&} fork in the road.
+Dialogue: 0,0:03:15.95,0:03:16.34,Cap,,0,0,0,,a {\c&H3AA4F0&}fork{\c&HF0EAE8&} in the road.
+Dialogue: 0,0:03:16.34,0:03:16.48,Cap,,0,0,0,,a fork {\c&H3AA4F0&}in{\c&HF0EAE8&} the road.
+Dialogue: 0,0:03:16.48,0:03:16.57,Cap,,0,0,0,,a fork in {\c&H3AA4F0&}the{\c&HF0EAE8&} road.
+Dialogue: 0,0:03:16.57,0:03:17.28,Cap,,0,0,0,,a fork in the {\c&H3AA4F0&}road.{\c&HF0EAE8&}
+Dialogue: 0,0:03:17.51,0:03:18.37,Cap,,0,0,0,,{\c&H3AA4F0&}Indentation{\c&HF0EAE8&} of four spaces shows what runs inside
+Dialogue: 0,0:03:18.37,0:03:18.52,Cap,,0,0,0,,Indentation {\c&H3AA4F0&}of{\c&HF0EAE8&} four spaces shows what runs inside
+Dialogue: 0,0:03:18.52,0:03:18.84,Cap,,0,0,0,,Indentation of {\c&H3AA4F0&}four{\c&HF0EAE8&} spaces shows what runs inside
+Dialogue: 0,0:03:18.84,0:03:19.42,Cap,,0,0,0,,Indentation of four {\c&H3AA4F0&}spaces{\c&HF0EAE8&} shows what runs inside
+Dialogue: 0,0:03:19.42,0:03:19.90,Cap,,0,0,0,,Indentation of four spaces {\c&H3AA4F0&}shows{\c&HF0EAE8&} what runs inside
+Dialogue: 0,0:03:19.90,0:03:20.23,Cap,,0,0,0,,Indentation of four spaces shows {\c&H3AA4F0&}what{\c&HF0EAE8&} runs inside
+Dialogue: 0,0:03:20.23,0:03:20.65,Cap,,0,0,0,,Indentation of four spaces shows what {\c&H3AA4F0&}runs{\c&HF0EAE8&} inside
+Dialogue: 0,0:03:20.65,0:03:21.51,Cap,,0,0,0,,Indentation of four spaces shows what runs {\c&H3AA4F0&}inside{\c&HF0EAE8&}
+Dialogue: 0,0:03:21.27,0:03:21.56,Cap,,0,0,0,,{\c&H3AA4F0&}each{\c&HF0EAE8&} branch.
+Dialogue: 0,0:03:21.56,0:03:22.48,Cap,,0,0,0,,each {\c&H3AA4F0&}branch.{\c&HF0EAE8&}
+Dialogue: 0,0:03:23.09,0:03:23.35,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} for loop walks through every ticket in
+Dialogue: 0,0:03:23.35,0:03:23.54,Cap,,0,0,0,,A {\c&H3AA4F0&}for{\c&HF0EAE8&} loop walks through every ticket in
+Dialogue: 0,0:03:23.54,0:03:23.91,Cap,,0,0,0,,A for {\c&H3AA4F0&}loop{\c&HF0EAE8&} walks through every ticket in
+Dialogue: 0,0:03:23.91,0:03:24.32,Cap,,0,0,0,,A for loop {\c&H3AA4F0&}walks{\c&HF0EAE8&} through every ticket in
+Dialogue: 0,0:03:24.32,0:03:24.63,Cap,,0,0,0,,A for loop walks {\c&H3AA4F0&}through{\c&HF0EAE8&} every ticket in
+Dialogue: 0,0:03:24.63,0:03:25.07,Cap,,0,0,0,,A for loop walks through {\c&H3AA4F0&}every{\c&HF0EAE8&} ticket in
+Dialogue: 0,0:03:25.07,0:03:25.52,Cap,,0,0,0,,A for loop walks through every {\c&H3AA4F0&}ticket{\c&HF0EAE8&} in
+Dialogue: 0,0:03:25.52,0:03:25.95,Cap,,0,0,0,,A for loop walks through every ticket {\c&H3AA4F0&}in{\c&HF0EAE8&}
+Dialogue: 0,0:03:25.71,0:03:25.78,Cap,,0,0,0,,{\c&H3AA4F0&}a{\c&HF0EAE8&} list. A while loop keeps running until
+Dialogue: 0,0:03:25.78,0:03:26.77,Cap,,0,0,0,,a {\c&H3AA4F0&}list.{\c&HF0EAE8&} A while loop keeps running until
+Dialogue: 0,0:03:26.77,0:03:27.03,Cap,,0,0,0,,a list. {\c&H3AA4F0&}A{\c&HF0EAE8&} while loop keeps running until
+Dialogue: 0,0:03:27.03,0:03:27.35,Cap,,0,0,0,,a list. A {\c&H3AA4F0&}while{\c&HF0EAE8&} loop keeps running until
+Dialogue: 0,0:03:27.35,0:03:27.68,Cap,,0,0,0,,a list. A while {\c&H3AA4F0&}loop{\c&HF0EAE8&} keeps running until
+Dialogue: 0,0:03:27.68,0:03:28.13,Cap,,0,0,0,,a list. A while loop {\c&H3AA4F0&}keeps{\c&HF0EAE8&} running until
+Dialogue: 0,0:03:28.13,0:03:28.52,Cap,,0,0,0,,a list. A while loop keeps {\c&H3AA4F0&}running{\c&HF0EAE8&} until
+Dialogue: 0,0:03:28.52,0:03:29.14,Cap,,0,0,0,,a list. A while loop keeps running {\c&H3AA4F0&}until{\c&HF0EAE8&}
+Dialogue: 0,0:03:28.91,0:03:28.97,Cap,,0,0,0,,{\c&H3AA4F0&}a{\c&HF0EAE8&} condition turns False.
+Dialogue: 0,0:03:28.97,0:03:29.60,Cap,,0,0,0,,a {\c&H3AA4F0&}condition{\c&HF0EAE8&} turns False.
+Dialogue: 0,0:03:29.60,0:03:30.00,Cap,,0,0,0,,a condition {\c&H3AA4F0&}turns{\c&HF0EAE8&} False.
+Dialogue: 0,0:03:30.00,0:03:30.85,Cap,,0,0,0,,a condition turns {\c&H3AA4F0&}False.{\c&HF0EAE8&}
+Dialogue: 0,0:03:31.45,0:03:31.66,Cap,,0,0,0,,{\c&H3AA4F0&}Two{\c&HF0EAE8&} built in helpers make loops cleaner.
+Dialogue: 0,0:03:31.66,0:03:32.05,Cap,,0,0,0,,Two {\c&H3AA4F0&}built{\c&HF0EAE8&} in helpers make loops cleaner.
+Dialogue: 0,0:03:32.05,0:03:32.20,Cap,,0,0,0,,Two built {\c&H3AA4F0&}in{\c&HF0EAE8&} helpers make loops cleaner.
+Dialogue: 0,0:03:32.20,0:03:32.85,Cap,,0,0,0,,Two built in {\c&H3AA4F0&}helpers{\c&HF0EAE8&} make loops cleaner.
+Dialogue: 0,0:03:32.85,0:03:33.16,Cap,,0,0,0,,Two built in helpers {\c&H3AA4F0&}make{\c&HF0EAE8&} loops cleaner.
+Dialogue: 0,0:03:33.16,0:03:33.56,Cap,,0,0,0,,Two built in helpers make {\c&H3AA4F0&}loops{\c&HF0EAE8&} cleaner.
+Dialogue: 0,0:03:33.56,0:03:34.38,Cap,,0,0,0,,Two built in helpers make loops {\c&H3AA4F0&}cleaner.{\c&HF0EAE8&}
+Dialogue: 0,0:03:34.60,0:03:35.35,Cap,,0,0,0,,{\c&H3AA4F0&}Enumerate{\c&HF0EAE8&} gives you both the index and the
+Dialogue: 0,0:03:35.35,0:03:35.71,Cap,,0,0,0,,Enumerate {\c&H3AA4F0&}gives{\c&HF0EAE8&} you both the index and the
+Dialogue: 0,0:03:35.71,0:03:35.87,Cap,,0,0,0,,Enumerate gives {\c&H3AA4F0&}you{\c&HF0EAE8&} both the index and the
+Dialogue: 0,0:03:35.87,0:03:36.21,Cap,,0,0,0,,Enumerate gives you {\c&H3AA4F0&}both{\c&HF0EAE8&} the index and the
+Dialogue: 0,0:03:36.21,0:03:36.40,Cap,,0,0,0,,Enumerate gives you both {\c&H3AA4F0&}the{\c&HF0EAE8&} index and the
+Dialogue: 0,0:03:36.40,0:03:36.94,Cap,,0,0,0,,Enumerate gives you both the {\c&H3AA4F0&}index{\c&HF0EAE8&} and the
+Dialogue: 0,0:03:36.94,0:03:37.13,Cap,,0,0,0,,Enumerate gives you both the index {\c&H3AA4F0&}and{\c&HF0EAE8&} the
+Dialogue: 0,0:03:37.13,0:03:37.52,Cap,,0,0,0,,Enumerate gives you both the index and {\c&H3AA4F0&}the{\c&HF0EAE8&}
+Dialogue: 0,0:03:37.28,0:03:38.34,Cap,,0,0,0,,{\c&H3AA4F0&}item.{\c&HF0EAE8&} Zip walks through two lists side by
+Dialogue: 0,0:03:38.34,0:03:38.75,Cap,,0,0,0,,item. {\c&H3AA4F0&}Zip{\c&HF0EAE8&} walks through two lists side by
+Dialogue: 0,0:03:38.75,0:03:39.17,Cap,,0,0,0,,item. Zip {\c&H3AA4F0&}walks{\c&HF0EAE8&} through two lists side by
+Dialogue: 0,0:03:39.17,0:03:39.44,Cap,,0,0,0,,item. Zip walks {\c&H3AA4F0&}through{\c&HF0EAE8&} two lists side by
+Dialogue: 0,0:03:39.44,0:03:39.59,Cap,,0,0,0,,item. Zip walks through {\c&H3AA4F0&}two{\c&HF0EAE8&} lists side by
+Dialogue: 0,0:03:39.59,0:03:40.09,Cap,,0,0,0,,item. Zip walks through two {\c&H3AA4F0&}lists{\c&HF0EAE8&} side by
+Dialogue: 0,0:03:40.09,0:03:40.46,Cap,,0,0,0,,item. Zip walks through two lists {\c&H3AA4F0&}side{\c&HF0EAE8&} by
+Dialogue: 0,0:03:40.46,0:03:40.95,Cap,,0,0,0,,item. Zip walks through two lists side {\c&H3AA4F0&}by{\c&HF0EAE8&}
+Dialogue: 0,0:03:40.71,0:03:41.48,Cap,,0,0,0,,{\c&H3AA4F0&}side.{\c&HF0EAE8&}
+Dialogue: 0,0:03:42.06,0:03:42.38,Cap,,0,0,0,,{\c&H3AA4F0&}And{\c&HF0EAE8&} a list comprehension shrinks a four line
+Dialogue: 0,0:03:42.38,0:03:42.44,Cap,,0,0,0,,And {\c&H3AA4F0&}a{\c&HF0EAE8&} list comprehension shrinks a four line
+Dialogue: 0,0:03:42.44,0:03:42.80,Cap,,0,0,0,,And a {\c&H3AA4F0&}list{\c&HF0EAE8&} comprehension shrinks a four line
+Dialogue: 0,0:03:42.80,0:03:43.63,Cap,,0,0,0,,And a list {\c&H3AA4F0&}comprehension{\c&HF0EAE8&} shrinks a four line
+Dialogue: 0,0:03:43.63,0:03:44.05,Cap,,0,0,0,,And a list comprehension {\c&H3AA4F0&}shrinks{\c&HF0EAE8&} a four line
+Dialogue: 0,0:03:44.05,0:03:44.12,Cap,,0,0,0,,And a list comprehension shrinks {\c&H3AA4F0&}a{\c&HF0EAE8&} four line
+Dialogue: 0,0:03:44.12,0:03:44.49,Cap,,0,0,0,,And a list comprehension shrinks a {\c&H3AA4F0&}four{\c&HF0EAE8&} line
+Dialogue: 0,0:03:44.49,0:03:45.08,Cap,,0,0,0,,And a list comprehension shrinks a four {\c&H3AA4F0&}line{\c&HF0EAE8&}
+Dialogue: 0,0:03:44.84,0:03:45.17,Cap,,0,0,0,,{\c&H3AA4F0&}loop{\c&HF0EAE8&} into one readable line.
+Dialogue: 0,0:03:45.17,0:03:45.49,Cap,,0,0,0,,loop {\c&H3AA4F0&}into{\c&HF0EAE8&} one readable line.
+Dialogue: 0,0:03:45.49,0:03:45.87,Cap,,0,0,0,,loop into {\c&H3AA4F0&}one{\c&HF0EAE8&} readable line.
+Dialogue: 0,0:03:45.87,0:03:46.35,Cap,,0,0,0,,loop into one {\c&H3AA4F0&}readable{\c&HF0EAE8&} line.
+Dialogue: 0,0:03:46.35,0:03:47.06,Cap,,0,0,0,,loop into one readable {\c&H3AA4F0&}line.{\c&HF0EAE8&}
+Dialogue: 0,0:03:47.29,0:03:47.55,Cap,,0,0,0,,{\c&H3AA4F0&}You{\c&HF0EAE8&} can also write dictionary and set comprehensions
+Dialogue: 0,0:03:47.55,0:03:47.75,Cap,,0,0,0,,You {\c&H3AA4F0&}can{\c&HF0EAE8&} also write dictionary and set comprehensions
+Dialogue: 0,0:03:47.75,0:03:48.08,Cap,,0,0,0,,You can {\c&H3AA4F0&}also{\c&HF0EAE8&} write dictionary and set comprehensions
+Dialogue: 0,0:03:48.08,0:03:48.38,Cap,,0,0,0,,You can also {\c&H3AA4F0&}write{\c&HF0EAE8&} dictionary and set comprehensions
+Dialogue: 0,0:03:48.38,0:03:49.12,Cap,,0,0,0,,You can also write {\c&H3AA4F0&}dictionary{\c&HF0EAE8&} and set comprehensions
+Dialogue: 0,0:03:49.12,0:03:49.41,Cap,,0,0,0,,You can also write dictionary {\c&H3AA4F0&}and{\c&HF0EAE8&} set comprehensions
+Dialogue: 0,0:03:49.41,0:03:49.72,Cap,,0,0,0,,You can also write dictionary and {\c&H3AA4F0&}set{\c&HF0EAE8&} comprehensions
+Dialogue: 0,0:03:49.72,0:03:50.94,Cap,,0,0,0,,You can also write dictionary and set {\c&H3AA4F0&}comprehensions{\c&HF0EAE8&}
+Dialogue: 0,0:03:50.70,0:03:50.84,Cap,,0,0,0,,{\c&H3AA4F0&}the{\c&HF0EAE8&} same way.
+Dialogue: 0,0:03:50.84,0:03:51.26,Cap,,0,0,0,,the {\c&H3AA4F0&}same{\c&HF0EAE8&} way.
+Dialogue: 0,0:03:51.26,0:03:51.91,Cap,,0,0,0,,the same {\c&H3AA4F0&}way.{\c&HF0EAE8&}
+Dialogue: 0,0:03:52.50,0:03:53.14,Cap,,0,0,0,,{\c&H3AA4F0&}Beginner{\c&HF0EAE8&} mistake. One equals sign assigns a value.
+Dialogue: 0,0:03:53.14,0:03:54.28,Cap,,0,0,0,,Beginner {\c&H3AA4F0&}mistake.{\c&HF0EAE8&} One equals sign assigns a value.
+Dialogue: 0,0:03:54.28,0:03:54.78,Cap,,0,0,0,,Beginner mistake. {\c&H3AA4F0&}One{\c&HF0EAE8&} equals sign assigns a value.
+Dialogue: 0,0:03:54.78,0:03:55.29,Cap,,0,0,0,,Beginner mistake. One {\c&H3AA4F0&}equals{\c&HF0EAE8&} sign assigns a value.
+Dialogue: 0,0:03:55.29,0:03:55.71,Cap,,0,0,0,,Beginner mistake. One equals {\c&H3AA4F0&}sign{\c&HF0EAE8&} assigns a value.
+Dialogue: 0,0:03:55.71,0:03:56.29,Cap,,0,0,0,,Beginner mistake. One equals sign {\c&H3AA4F0&}assigns{\c&HF0EAE8&} a value.
+Dialogue: 0,0:03:56.29,0:03:56.37,Cap,,0,0,0,,Beginner mistake. One equals sign assigns {\c&H3AA4F0&}a{\c&HF0EAE8&} value.
+Dialogue: 0,0:03:56.37,0:03:57.21,Cap,,0,0,0,,Beginner mistake. One equals sign assigns a {\c&H3AA4F0&}value.{\c&HF0EAE8&}
+Dialogue: 0,0:03:57.45,0:03:57.77,Cap,,0,0,0,,{\c&H3AA4F0&}Two{\c&HF0EAE8&} equals signs compare two values.
+Dialogue: 0,0:03:57.77,0:03:58.35,Cap,,0,0,0,,Two {\c&H3AA4F0&}equals{\c&HF0EAE8&} signs compare two values.
+Dialogue: 0,0:03:58.35,0:03:58.88,Cap,,0,0,0,,Two equals {\c&H3AA4F0&}signs{\c&HF0EAE8&} compare two values.
+Dialogue: 0,0:03:58.88,0:03:59.45,Cap,,0,0,0,,Two equals signs {\c&H3AA4F0&}compare{\c&HF0EAE8&} two values.
+Dialogue: 0,0:03:59.45,0:03:59.64,Cap,,0,0,0,,Two equals signs compare {\c&H3AA4F0&}two{\c&HF0EAE8&} values.
+Dialogue: 0,0:03:59.64,0:04:00.64,Cap,,0,0,0,,Two equals signs compare two {\c&H3AA4F0&}values.{\c&HF0EAE8&}
+Dialogue: 0,0:04:02.00,0:04:02.27,Cap,,0,0,0,,{\c&H3AA4F0&}When{\c&HF0EAE8&} you repeat the same code,
+Dialogue: 0,0:04:02.27,0:04:02.41,Cap,,0,0,0,,When {\c&H3AA4F0&}you{\c&HF0EAE8&} repeat the same code,
+Dialogue: 0,0:04:02.41,0:04:02.93,Cap,,0,0,0,,When you {\c&H3AA4F0&}repeat{\c&HF0EAE8&} the same code,
+Dialogue: 0,0:04:02.93,0:04:03.08,Cap,,0,0,0,,When you repeat {\c&H3AA4F0&}the{\c&HF0EAE8&} same code,
+Dialogue: 0,0:04:03.08,0:04:03.47,Cap,,0,0,0,,When you repeat the {\c&H3AA4F0&}same{\c&HF0EAE8&} code,
+Dialogue: 0,0:04:03.47,0:04:04.16,Cap,,0,0,0,,When you repeat the same {\c&H3AA4F0&}code,{\c&HF0EAE8&}
+Dialogue: 0,0:04:04.19,0:04:04.58,Cap,,0,0,0,,{\c&H3AA4F0&}wrap{\c&HF0EAE8&} it inside a function.
+Dialogue: 0,0:04:04.58,0:04:04.75,Cap,,0,0,0,,wrap {\c&H3AA4F0&}it{\c&HF0EAE8&} inside a function.
+Dialogue: 0,0:04:04.75,0:04:05.30,Cap,,0,0,0,,wrap it {\c&H3AA4F0&}inside{\c&HF0EAE8&} a function.
+Dialogue: 0,0:04:05.30,0:04:05.37,Cap,,0,0,0,,wrap it inside {\c&H3AA4F0&}a{\c&HF0EAE8&} function.
+Dialogue: 0,0:04:05.37,0:04:06.31,Cap,,0,0,0,,wrap it inside a {\c&H3AA4F0&}function.{\c&HF0EAE8&}
+Dialogue: 0,0:04:06.55,0:04:06.91,Cap,,0,0,0,,{\c&H3AA4F0&}Think{\c&HF0EAE8&} of a blender.
+Dialogue: 0,0:04:06.91,0:04:07.07,Cap,,0,0,0,,Think {\c&H3AA4F0&}of{\c&HF0EAE8&} a blender.
+Dialogue: 0,0:04:07.07,0:04:07.15,Cap,,0,0,0,,Think of {\c&H3AA4F0&}a{\c&HF0EAE8&} blender.
+Dialogue: 0,0:04:07.15,0:04:07.99,Cap,,0,0,0,,Think of a {\c&H3AA4F0&}blender.{\c&HF0EAE8&}
+Dialogue: 0,0:04:08.20,0:04:08.78,Cap,,0,0,0,,{\c&H3AA4F0&}Inputs{\c&HF0EAE8&} go in, result comes out.
+Dialogue: 0,0:04:08.78,0:04:09.07,Cap,,0,0,0,,Inputs {\c&H3AA4F0&}go{\c&HF0EAE8&} in, result comes out.
+Dialogue: 0,0:04:09.07,0:04:09.63,Cap,,0,0,0,,Inputs go {\c&H3AA4F0&}in,{\c&HF0EAE8&} result comes out.
+Dialogue: 0,0:04:09.63,0:04:10.21,Cap,,0,0,0,,Inputs go in, {\c&H3AA4F0&}result{\c&HF0EAE8&} comes out.
+Dialogue: 0,0:04:10.21,0:04:10.56,Cap,,0,0,0,,Inputs go in, result {\c&H3AA4F0&}comes{\c&HF0EAE8&} out.
+Dialogue: 0,0:04:10.56,0:04:11.23,Cap,,0,0,0,,Inputs go in, result comes {\c&H3AA4F0&}out.{\c&HF0EAE8&}
+Dialogue: 0,0:04:11.82,0:04:12.28,Cap,,0,0,0,,{\c&H3AA4F0&}Use{\c&HF0EAE8&} def, a clear name,
+Dialogue: 0,0:04:12.28,0:04:13.16,Cap,,0,0,0,,Use {\c&H3AA4F0&}def,{\c&HF0EAE8&} a clear name,
+Dialogue: 0,0:04:13.16,0:04:13.31,Cap,,0,0,0,,Use def, {\c&H3AA4F0&}a{\c&HF0EAE8&} clear name,
+Dialogue: 0,0:04:13.31,0:04:13.74,Cap,,0,0,0,,Use def, a {\c&H3AA4F0&}clear{\c&HF0EAE8&} name,
+Dialogue: 0,0:04:13.74,0:04:14.42,Cap,,0,0,0,,Use def, a clear {\c&H3AA4F0&}name,{\c&HF0EAE8&}
+Dialogue: 0,0:04:14.34,0:04:15.43,Cap,,0,0,0,,{\c&H3AA4F0&}parameters,{\c&HF0EAE8&} default values, and return.
+Dialogue: 0,0:04:15.43,0:04:16.03,Cap,,0,0,0,,parameters, {\c&H3AA4F0&}default{\c&HF0EAE8&} values, and return.
+Dialogue: 0,0:04:16.03,0:04:16.84,Cap,,0,0,0,,parameters, default {\c&H3AA4F0&}values,{\c&HF0EAE8&} and return.
+Dialogue: 0,0:04:16.84,0:04:17.13,Cap,,0,0,0,,parameters, default values, {\c&H3AA4F0&}and{\c&HF0EAE8&} return.
+Dialogue: 0,0:04:17.13,0:04:17.96,Cap,,0,0,0,,parameters, default values, and {\c&H3AA4F0&}return.{\c&HF0EAE8&}
+Dialogue: 0,0:04:18.56,0:04:18.97,Cap,,0,0,0,,{\c&H3AA4F0&}Type{\c&HF0EAE8&} hints, like text : str -> str,
+Dialogue: 0,0:04:18.97,0:04:19.54,Cap,,0,0,0,,Type {\c&H3AA4F0&}hints,{\c&HF0EAE8&} like text : str -> str,
+Dialogue: 0,0:04:19.54,0:04:19.86,Cap,,0,0,0,,Type hints, {\c&H3AA4F0&}like{\c&HF0EAE8&} text : str -> str,
+Dialogue: 0,0:04:19.86,0:04:20.31,Cap,,0,0,0,,Type hints, like {\c&H3AA4F0&}text{\c&HF0EAE8&} : str -> str,
+Dialogue: 0,0:04:20.31,0:04:22.90,Cap,,0,0,0,,Type hints, like text {\c&H3AA4F0&}: str -> str,{\c&HF0EAE8&}
+Dialogue: 0,0:04:22.89,0:04:23.60,Cap,,0,0,0,,{\c&H3AA4F0&}document{\c&HF0EAE8&} inputs and outputs for humans,
+Dialogue: 0,0:04:23.60,0:04:24.11,Cap,,0,0,0,,document {\c&H3AA4F0&}inputs{\c&HF0EAE8&} and outputs for humans,
+Dialogue: 0,0:04:24.11,0:04:24.31,Cap,,0,0,0,,document inputs {\c&H3AA4F0&}and{\c&HF0EAE8&} outputs for humans,
+Dialogue: 0,0:04:24.31,0:04:24.85,Cap,,0,0,0,,document inputs and {\c&H3AA4F0&}outputs{\c&HF0EAE8&} for humans,
+Dialogue: 0,0:04:24.85,0:04:25.03,Cap,,0,0,0,,document inputs and outputs {\c&H3AA4F0&}for{\c&HF0EAE8&} humans,
+Dialogue: 0,0:04:25.03,0:04:25.88,Cap,,0,0,0,,document inputs and outputs for {\c&H3AA4F0&}humans,{\c&HF0EAE8&}
+Dialogue: 0,0:04:25.76,0:04:26.65,Cap,,0,0,0,,{\c&H3AA4F0&}editors,{\c&HF0EAE8&} and Pydantic.
+Dialogue: 0,0:04:26.65,0:04:26.94,Cap,,0,0,0,,editors, {\c&H3AA4F0&}and{\c&HF0EAE8&} Pydantic.
+Dialogue: 0,0:04:26.94,0:04:28.07,Cap,,0,0,0,,editors, and {\c&H3AA4F0&}Pydantic.{\c&HF0EAE8&}
+Dialogue: 0,0:04:28.66,0:04:28.96,Cap,,0,0,0,,{\c&H3AA4F0&}For{\c&HF0EAE8&} flexible functions, *args collects extra positional values
+Dialogue: 0,0:04:28.96,0:04:29.62,Cap,,0,0,0,,For {\c&H3AA4F0&}flexible{\c&HF0EAE8&} functions, *args collects extra positional values
+Dialogue: 0,0:04:29.62,0:04:30.59,Cap,,0,0,0,,For flexible {\c&H3AA4F0&}functions,{\c&HF0EAE8&} *args collects extra positional values
+Dialogue: 0,0:04:30.59,0:04:31.46,Cap,,0,0,0,,For flexible functions, {\c&H3AA4F0&}*args{\c&HF0EAE8&} collects extra positional values
+Dialogue: 0,0:04:31.46,0:04:32.03,Cap,,0,0,0,,For flexible functions, *args {\c&H3AA4F0&}collects{\c&HF0EAE8&} extra positional values
+Dialogue: 0,0:04:32.03,0:04:32.52,Cap,,0,0,0,,For flexible functions, *args collects {\c&H3AA4F0&}extra{\c&HF0EAE8&} positional values
+Dialogue: 0,0:04:32.52,0:04:33.20,Cap,,0,0,0,,For flexible functions, *args collects extra {\c&H3AA4F0&}positional{\c&HF0EAE8&} values
+Dialogue: 0,0:04:33.20,0:04:33.99,Cap,,0,0,0,,For flexible functions, *args collects extra positional {\c&H3AA4F0&}values{\c&HF0EAE8&}
+Dialogue: 0,0:04:33.75,0:04:34.07,Cap,,0,0,0,,{\c&H3AA4F0&}into{\c&HF0EAE8&} a tuple, and **kwargs collects extra named
+Dialogue: 0,0:04:34.07,0:04:34.14,Cap,,0,0,0,,into {\c&H3AA4F0&}a{\c&HF0EAE8&} tuple, and **kwargs collects extra named
+Dialogue: 0,0:04:34.14,0:04:34.96,Cap,,0,0,0,,into a {\c&H3AA4F0&}tuple,{\c&HF0EAE8&} and **kwargs collects extra named
+Dialogue: 0,0:04:34.96,0:04:35.30,Cap,,0,0,0,,into a tuple, {\c&H3AA4F0&}and{\c&HF0EAE8&} **kwargs collects extra named
+Dialogue: 0,0:04:35.30,0:04:36.56,Cap,,0,0,0,,into a tuple, and {\c&H3AA4F0&}**kwargs{\c&HF0EAE8&} collects extra named
+Dialogue: 0,0:04:36.56,0:04:37.13,Cap,,0,0,0,,into a tuple, and **kwargs {\c&H3AA4F0&}collects{\c&HF0EAE8&} extra named
+Dialogue: 0,0:04:37.13,0:04:37.66,Cap,,0,0,0,,into a tuple, and **kwargs collects {\c&H3AA4F0&}extra{\c&HF0EAE8&} named
+Dialogue: 0,0:04:37.66,0:04:38.30,Cap,,0,0,0,,into a tuple, and **kwargs collects extra {\c&H3AA4F0&}named{\c&HF0EAE8&}
+Dialogue: 0,0:04:38.06,0:04:38.67,Cap,,0,0,0,,{\c&H3AA4F0&}values{\c&HF0EAE8&} into a dictionary.
+Dialogue: 0,0:04:38.67,0:04:39.02,Cap,,0,0,0,,values {\c&H3AA4F0&}into{\c&HF0EAE8&} a dictionary.
+Dialogue: 0,0:04:39.02,0:04:39.09,Cap,,0,0,0,,values into {\c&H3AA4F0&}a{\c&HF0EAE8&} dictionary.
+Dialogue: 0,0:04:39.09,0:04:40.12,Cap,,0,0,0,,values into a {\c&H3AA4F0&}dictionary.{\c&HF0EAE8&}
+Dialogue: 0,0:04:40.71,0:04:41.32,Cap,,0,0,0,,{\c&H3AA4F0&}Python{\c&HF0EAE8&} looks up variable names in four scopes,
+Dialogue: 0,0:04:41.32,0:04:41.69,Cap,,0,0,0,,Python {\c&H3AA4F0&}looks{\c&HF0EAE8&} up variable names in four scopes,
+Dialogue: 0,0:04:41.69,0:04:41.89,Cap,,0,0,0,,Python looks {\c&H3AA4F0&}up{\c&HF0EAE8&} variable names in four scopes,
+Dialogue: 0,0:04:41.89,0:04:42.55,Cap,,0,0,0,,Python looks up {\c&H3AA4F0&}variable{\c&HF0EAE8&} names in four scopes,
+Dialogue: 0,0:04:42.55,0:04:42.95,Cap,,0,0,0,,Python looks up variable {\c&H3AA4F0&}names{\c&HF0EAE8&} in four scopes,
+Dialogue: 0,0:04:42.95,0:04:43.12,Cap,,0,0,0,,Python looks up variable names {\c&H3AA4F0&}in{\c&HF0EAE8&} four scopes,
+Dialogue: 0,0:04:43.12,0:04:43.46,Cap,,0,0,0,,Python looks up variable names in {\c&H3AA4F0&}four{\c&HF0EAE8&} scopes,
+Dialogue: 0,0:04:43.46,0:04:44.32,Cap,,0,0,0,,Python looks up variable names in four {\c&H3AA4F0&}scopes,{\c&HF0EAE8&}
+Dialogue: 0,0:04:44.21,0:04:44.67,Cap,,0,0,0,,{\c&H3AA4F0&}called{\c&HF0EAE8&} LEGB. Local, Enclosing,
+Dialogue: 0,0:04:44.67,0:04:46.24,Cap,,0,0,0,,called {\c&H3AA4F0&}LEGB.{\c&HF0EAE8&} Local, Enclosing,
+Dialogue: 0,0:04:46.24,0:04:47.14,Cap,,0,0,0,,called LEGB. {\c&H3AA4F0&}Local,{\c&HF0EAE8&} Enclosing,
+Dialogue: 0,0:04:47.14,0:04:48.30,Cap,,0,0,0,,called LEGB. Local, {\c&H3AA4F0&}Enclosing,{\c&HF0EAE8&}
+Dialogue: 0,0:04:48.16,0:04:48.92,Cap,,0,0,0,,{\c&H3AA4F0&}Global,{\c&HF0EAE8&} and Built in.
+Dialogue: 0,0:04:48.92,0:04:49.21,Cap,,0,0,0,,Global, {\c&H3AA4F0&}and{\c&HF0EAE8&} Built in.
+Dialogue: 0,0:04:49.21,0:04:49.57,Cap,,0,0,0,,Global, and {\c&H3AA4F0&}Built{\c&HF0EAE8&} in.
+Dialogue: 0,0:04:49.57,0:04:50.14,Cap,,0,0,0,,Global, and Built {\c&H3AA4F0&}in.{\c&HF0EAE8&}
+Dialogue: 0,0:04:50.74,0:04:51.38,Cap,,0,0,0,,{\c&H3AA4F0&}Beginner{\c&HF0EAE8&} mistake. Confusing print and return.
+Dialogue: 0,0:04:51.38,0:04:52.52,Cap,,0,0,0,,Beginner {\c&H3AA4F0&}mistake.{\c&HF0EAE8&} Confusing print and return.
+Dialogue: 0,0:04:52.52,0:04:53.38,Cap,,0,0,0,,Beginner mistake. {\c&H3AA4F0&}Confusing{\c&HF0EAE8&} print and return.
+Dialogue: 0,0:04:53.38,0:04:53.84,Cap,,0,0,0,,Beginner mistake. Confusing {\c&H3AA4F0&}print{\c&HF0EAE8&} and return.
+Dialogue: 0,0:04:53.84,0:04:54.06,Cap,,0,0,0,,Beginner mistake. Confusing print {\c&H3AA4F0&}and{\c&HF0EAE8&} return.
+Dialogue: 0,0:04:54.06,0:04:54.92,Cap,,0,0,0,,Beginner mistake. Confusing print and {\c&H3AA4F0&}return.{\c&HF0EAE8&}
+Dialogue: 0,0:04:55.14,0:04:55.55,Cap,,0,0,0,,{\c&H3AA4F0&}Print{\c&HF0EAE8&} shows text on screen.
+Dialogue: 0,0:04:55.55,0:04:56.02,Cap,,0,0,0,,Print {\c&H3AA4F0&}shows{\c&HF0EAE8&} text on screen.
+Dialogue: 0,0:04:56.02,0:04:56.47,Cap,,0,0,0,,Print shows {\c&H3AA4F0&}text{\c&HF0EAE8&} on screen.
+Dialogue: 0,0:04:56.47,0:04:56.66,Cap,,0,0,0,,Print shows text {\c&H3AA4F0&}on{\c&HF0EAE8&} screen.
+Dialogue: 0,0:04:56.66,0:04:57.51,Cap,,0,0,0,,Print shows text on {\c&H3AA4F0&}screen.{\c&HF0EAE8&}
+Dialogue: 0,0:04:57.74,0:04:58.35,Cap,,0,0,0,,{\c&H3AA4F0&}Return{\c&HF0EAE8&} sends the value back to your program.
+Dialogue: 0,0:04:58.35,0:04:58.81,Cap,,0,0,0,,Return {\c&H3AA4F0&}sends{\c&HF0EAE8&} the value back to your program.
+Dialogue: 0,0:04:58.81,0:04:58.94,Cap,,0,0,0,,Return sends {\c&H3AA4F0&}the{\c&HF0EAE8&} value back to your program.
+Dialogue: 0,0:04:58.94,0:04:59.42,Cap,,0,0,0,,Return sends the {\c&H3AA4F0&}value{\c&HF0EAE8&} back to your program.
+Dialogue: 0,0:04:59.42,0:04:59.76,Cap,,0,0,0,,Return sends the value {\c&H3AA4F0&}back{\c&HF0EAE8&} to your program.
+Dialogue: 0,0:04:59.76,0:04:59.90,Cap,,0,0,0,,Return sends the value back {\c&H3AA4F0&}to{\c&HF0EAE8&} your program.
+Dialogue: 0,0:04:59.90,0:05:00.10,Cap,,0,0,0,,Return sends the value back to {\c&H3AA4F0&}your{\c&HF0EAE8&} program.
+Dialogue: 0,0:05:00.10,0:05:01.07,Cap,,0,0,0,,Return sends the value back to your {\c&H3AA4F0&}program.{\c&HF0EAE8&}
+Dialogue: 0,0:05:02.37,0:05:02.80,Cap,,0,0,0,,{\c&H3AA4F0&}Now{\c&HF0EAE8&} a clean bridge from basics to intermediate.
+Dialogue: 0,0:05:02.80,0:05:02.88,Cap,,0,0,0,,Now {\c&H3AA4F0&}a{\c&HF0EAE8&} clean bridge from basics to intermediate.
+Dialogue: 0,0:05:02.88,0:05:03.31,Cap,,0,0,0,,Now a {\c&H3AA4F0&}clean{\c&HF0EAE8&} bridge from basics to intermediate.
+Dialogue: 0,0:05:03.31,0:05:03.63,Cap,,0,0,0,,Now a clean {\c&H3AA4F0&}bridge{\c&HF0EAE8&} from basics to intermediate.
+Dialogue: 0,0:05:03.63,0:05:03.90,Cap,,0,0,0,,Now a clean bridge {\c&H3AA4F0&}from{\c&HF0EAE8&} basics to intermediate.
+Dialogue: 0,0:05:03.90,0:05:04.47,Cap,,0,0,0,,Now a clean bridge from {\c&H3AA4F0&}basics{\c&HF0EAE8&} to intermediate.
+Dialogue: 0,0:05:04.47,0:05:04.66,Cap,,0,0,0,,Now a clean bridge from basics {\c&H3AA4F0&}to{\c&HF0EAE8&} intermediate.
+Dialogue: 0,0:05:04.66,0:05:05.81,Cap,,0,0,0,,Now a clean bridge from basics to {\c&H3AA4F0&}intermediate.{\c&HF0EAE8&}
+Dialogue: 0,0:05:06.07,0:05:06.83,Cap,,0,0,0,,{\c&H3AA4F0&}Functions{\c&HF0EAE8&} are objects too.
+Dialogue: 0,0:05:06.83,0:05:07.06,Cap,,0,0,0,,Functions {\c&H3AA4F0&}are{\c&HF0EAE8&} objects too.
+Dialogue: 0,0:05:07.06,0:05:07.65,Cap,,0,0,0,,Functions are {\c&H3AA4F0&}objects{\c&HF0EAE8&} too.
+Dialogue: 0,0:05:07.65,0:05:08.32,Cap,,0,0,0,,Functions are objects {\c&H3AA4F0&}too.{\c&HF0EAE8&}
+Dialogue: 0,0:05:08.54,0:05:08.83,Cap,,0,0,0,,{\c&H3AA4F0&}You{\c&HF0EAE8&} can pass them around like data.
+Dialogue: 0,0:05:08.83,0:05:09.06,Cap,,0,0,0,,You {\c&H3AA4F0&}can{\c&HF0EAE8&} pass them around like data.
+Dialogue: 0,0:05:09.06,0:05:09.46,Cap,,0,0,0,,You can {\c&H3AA4F0&}pass{\c&HF0EAE8&} them around like data.
+Dialogue: 0,0:05:09.46,0:05:09.75,Cap,,0,0,0,,You can pass {\c&H3AA4F0&}them{\c&HF0EAE8&} around like data.
+Dialogue: 0,0:05:09.75,0:05:10.24,Cap,,0,0,0,,You can pass them {\c&H3AA4F0&}around{\c&HF0EAE8&} like data.
+Dialogue: 0,0:05:10.24,0:05:10.52,Cap,,0,0,0,,You can pass them around {\c&H3AA4F0&}like{\c&HF0EAE8&} data.
+Dialogue: 0,0:05:10.52,0:05:11.24,Cap,,0,0,0,,You can pass them around like {\c&H3AA4F0&}data.{\c&HF0EAE8&}
+Dialogue: 0,0:05:11.83,0:05:12.01,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} lambda is a small,
+Dialogue: 0,0:05:12.01,0:05:12.58,Cap,,0,0,0,,A {\c&H3AA4F0&}lambda{\c&HF0EAE8&} is a small,
+Dialogue: 0,0:05:12.58,0:05:12.75,Cap,,0,0,0,,A lambda {\c&H3AA4F0&}is{\c&HF0EAE8&} a small,
+Dialogue: 0,0:05:12.75,0:05:12.83,Cap,,0,0,0,,A lambda is {\c&H3AA4F0&}a{\c&HF0EAE8&} small,
+Dialogue: 0,0:05:12.83,0:05:13.68,Cap,,0,0,0,,A lambda is a {\c&H3AA4F0&}small,{\c&HF0EAE8&}
+Dialogue: 0,0:05:13.67,0:05:14.21,Cap,,0,0,0,,{\c&H3AA4F0&}unnamed{\c&HF0EAE8&} one line function.
+Dialogue: 0,0:05:14.21,0:05:14.50,Cap,,0,0,0,,unnamed {\c&H3AA4F0&}one{\c&HF0EAE8&} line function.
+Dialogue: 0,0:05:14.50,0:05:14.80,Cap,,0,0,0,,unnamed one {\c&H3AA4F0&}line{\c&HF0EAE8&} function.
+Dialogue: 0,0:05:14.80,0:05:15.72,Cap,,0,0,0,,unnamed one line {\c&H3AA4F0&}function.{\c&HF0EAE8&}
+Dialogue: 0,0:05:15.95,0:05:16.56,Cap,,0,0,0,,{\c&H3AA4F0&}Perfect{\c&HF0EAE8&} for quick sorting,
+Dialogue: 0,0:05:16.56,0:05:16.74,Cap,,0,0,0,,Perfect {\c&H3AA4F0&}for{\c&HF0EAE8&} quick sorting,
+Dialogue: 0,0:05:16.74,0:05:17.02,Cap,,0,0,0,,Perfect for {\c&H3AA4F0&}quick{\c&HF0EAE8&} sorting,
+Dialogue: 0,0:05:17.02,0:05:17.88,Cap,,0,0,0,,Perfect for quick {\c&H3AA4F0&}sorting,{\c&HF0EAE8&}
+Dialogue: 0,0:05:17.81,0:05:18.12,Cap,,0,0,0,,{\c&H3AA4F0&}like{\c&HF0EAE8&} sorting tickets by confidence score with sorted
+Dialogue: 0,0:05:18.12,0:05:18.63,Cap,,0,0,0,,like {\c&H3AA4F0&}sorting{\c&HF0EAE8&} tickets by confidence score with sorted
+Dialogue: 0,0:05:18.63,0:05:19.07,Cap,,0,0,0,,like sorting {\c&H3AA4F0&}tickets{\c&HF0EAE8&} by confidence score with sorted
+Dialogue: 0,0:05:19.07,0:05:19.30,Cap,,0,0,0,,like sorting tickets {\c&H3AA4F0&}by{\c&HF0EAE8&} confidence score with sorted
+Dialogue: 0,0:05:19.30,0:05:20.12,Cap,,0,0,0,,like sorting tickets by {\c&H3AA4F0&}confidence{\c&HF0EAE8&} score with sorted
+Dialogue: 0,0:05:20.12,0:05:20.52,Cap,,0,0,0,,like sorting tickets by confidence {\c&H3AA4F0&}score{\c&HF0EAE8&} with sorted
+Dialogue: 0,0:05:20.52,0:05:20.69,Cap,,0,0,0,,like sorting tickets by confidence score {\c&H3AA4F0&}with{\c&HF0EAE8&} sorted
+Dialogue: 0,0:05:20.69,0:05:21.49,Cap,,0,0,0,,like sorting tickets by confidence score with {\c&H3AA4F0&}sorted{\c&HF0EAE8&}
+Dialogue: 0,0:05:21.25,0:05:21.49,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} a key function.
+Dialogue: 0,0:05:21.49,0:05:21.56,Cap,,0,0,0,,and {\c&H3AA4F0&}a{\c&HF0EAE8&} key function.
+Dialogue: 0,0:05:21.56,0:05:21.85,Cap,,0,0,0,,and a {\c&H3AA4F0&}key{\c&HF0EAE8&} function.
+Dialogue: 0,0:05:21.85,0:05:22.81,Cap,,0,0,0,,and a key {\c&H3AA4F0&}function.{\c&HF0EAE8&}
+Dialogue: 0,0:05:23.41,0:05:23.84,Cap,,0,0,0,,{\c&H3AA4F0&}Map{\c&HF0EAE8&} transforms every item in a list.
+Dialogue: 0,0:05:23.84,0:05:24.71,Cap,,0,0,0,,Map {\c&H3AA4F0&}transforms{\c&HF0EAE8&} every item in a list.
+Dialogue: 0,0:05:24.71,0:05:25.16,Cap,,0,0,0,,Map transforms {\c&H3AA4F0&}every{\c&HF0EAE8&} item in a list.
+Dialogue: 0,0:05:25.16,0:05:25.63,Cap,,0,0,0,,Map transforms every {\c&H3AA4F0&}item{\c&HF0EAE8&} in a list.
+Dialogue: 0,0:05:25.63,0:05:25.77,Cap,,0,0,0,,Map transforms every item {\c&H3AA4F0&}in{\c&HF0EAE8&} a list.
+Dialogue: 0,0:05:25.77,0:05:25.82,Cap,,0,0,0,,Map transforms every item in {\c&H3AA4F0&}a{\c&HF0EAE8&} list.
+Dialogue: 0,0:05:25.82,0:05:26.60,Cap,,0,0,0,,Map transforms every item in a {\c&H3AA4F0&}list.{\c&HF0EAE8&}
+Dialogue: 0,0:05:26.85,0:05:27.42,Cap,,0,0,0,,{\c&H3AA4F0&}Filter{\c&HF0EAE8&} keeps only items that match a test.
+Dialogue: 0,0:05:27.42,0:05:27.85,Cap,,0,0,0,,Filter {\c&H3AA4F0&}keeps{\c&HF0EAE8&} only items that match a test.
+Dialogue: 0,0:05:27.85,0:05:28.29,Cap,,0,0,0,,Filter keeps {\c&H3AA4F0&}only{\c&HF0EAE8&} items that match a test.
+Dialogue: 0,0:05:28.29,0:05:28.90,Cap,,0,0,0,,Filter keeps only {\c&H3AA4F0&}items{\c&HF0EAE8&} that match a test.
+Dialogue: 0,0:05:28.90,0:05:29.19,Cap,,0,0,0,,Filter keeps only items {\c&H3AA4F0&}that{\c&HF0EAE8&} match a test.
+Dialogue: 0,0:05:29.19,0:05:29.54,Cap,,0,0,0,,Filter keeps only items that {\c&H3AA4F0&}match{\c&HF0EAE8&} a test.
+Dialogue: 0,0:05:29.54,0:05:29.61,Cap,,0,0,0,,Filter keeps only items that match {\c&H3AA4F0&}a{\c&HF0EAE8&} test.
+Dialogue: 0,0:05:29.61,0:05:30.42,Cap,,0,0,0,,Filter keeps only items that match a {\c&H3AA4F0&}test.{\c&HF0EAE8&}
+Dialogue: 0,0:05:31.02,0:05:31.20,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} closure is an inner function that remembers
+Dialogue: 0,0:05:31.20,0:05:31.87,Cap,,0,0,0,,A {\c&H3AA4F0&}closure{\c&HF0EAE8&} is an inner function that remembers
+Dialogue: 0,0:05:31.87,0:05:32.02,Cap,,0,0,0,,A closure {\c&H3AA4F0&}is{\c&HF0EAE8&} an inner function that remembers
+Dialogue: 0,0:05:32.02,0:05:32.19,Cap,,0,0,0,,A closure is {\c&H3AA4F0&}an{\c&HF0EAE8&} inner function that remembers
+Dialogue: 0,0:05:32.19,0:05:32.45,Cap,,0,0,0,,A closure is an {\c&H3AA4F0&}inner{\c&HF0EAE8&} function that remembers
+Dialogue: 0,0:05:32.45,0:05:33.06,Cap,,0,0,0,,A closure is an inner {\c&H3AA4F0&}function{\c&HF0EAE8&} that remembers
+Dialogue: 0,0:05:33.06,0:05:33.31,Cap,,0,0,0,,A closure is an inner function {\c&H3AA4F0&}that{\c&HF0EAE8&} remembers
+Dialogue: 0,0:05:33.31,0:05:34.24,Cap,,0,0,0,,A closure is an inner function that {\c&H3AA4F0&}remembers{\c&HF0EAE8&}
+Dialogue: 0,0:05:34.00,0:05:34.73,Cap,,0,0,0,,{\c&H3AA4F0&}variables{\c&HF0EAE8&} from its outer function,
+Dialogue: 0,0:05:34.73,0:05:35.02,Cap,,0,0,0,,variables {\c&H3AA4F0&}from{\c&HF0EAE8&} its outer function,
+Dialogue: 0,0:05:35.02,0:05:35.23,Cap,,0,0,0,,variables from {\c&H3AA4F0&}its{\c&HF0EAE8&} outer function,
+Dialogue: 0,0:05:35.23,0:05:35.57,Cap,,0,0,0,,variables from its {\c&H3AA4F0&}outer{\c&HF0EAE8&} function,
+Dialogue: 0,0:05:35.57,0:05:36.52,Cap,,0,0,0,,variables from its outer {\c&H3AA4F0&}function,{\c&HF0EAE8&}
+Dialogue: 0,0:05:36.48,0:05:36.84,Cap,,0,0,0,,{\c&H3AA4F0&}even{\c&HF0EAE8&} after the outer function finishes.
+Dialogue: 0,0:05:36.84,0:05:37.23,Cap,,0,0,0,,even {\c&H3AA4F0&}after{\c&HF0EAE8&} the outer function finishes.
+Dialogue: 0,0:05:37.23,0:05:37.38,Cap,,0,0,0,,even after {\c&H3AA4F0&}the{\c&HF0EAE8&} outer function finishes.
+Dialogue: 0,0:05:37.38,0:05:37.80,Cap,,0,0,0,,even after the {\c&H3AA4F0&}outer{\c&HF0EAE8&} function finishes.
+Dialogue: 0,0:05:37.80,0:05:38.35,Cap,,0,0,0,,even after the outer {\c&H3AA4F0&}function{\c&HF0EAE8&} finishes.
+Dialogue: 0,0:05:38.35,0:05:39.37,Cap,,0,0,0,,even after the outer function {\c&H3AA4F0&}finishes.{\c&HF0EAE8&}
+Dialogue: 0,0:05:39.60,0:05:40.03,Cap,,0,0,0,,{\c&H3AA4F0&}That{\c&HF0EAE8&} idea powers decorators next.
+Dialogue: 0,0:05:40.03,0:05:40.47,Cap,,0,0,0,,That {\c&H3AA4F0&}idea{\c&HF0EAE8&} powers decorators next.
+Dialogue: 0,0:05:40.47,0:05:41.03,Cap,,0,0,0,,That idea {\c&H3AA4F0&}powers{\c&HF0EAE8&} decorators next.
+Dialogue: 0,0:05:41.03,0:05:41.86,Cap,,0,0,0,,That idea powers {\c&H3AA4F0&}decorators{\c&HF0EAE8&} next.
+Dialogue: 0,0:05:41.86,0:05:42.68,Cap,,0,0,0,,That idea powers decorators {\c&H3AA4F0&}next.{\c&HF0EAE8&}
+Dialogue: 0,0:05:44.02,0:05:44.40,Cap,,0,0,0,,{\c&H3AA4F0&}Now{\c&HF0EAE8&} classes and object oriented programming.
+Dialogue: 0,0:05:44.40,0:05:45.05,Cap,,0,0,0,,Now {\c&H3AA4F0&}classes{\c&HF0EAE8&} and object oriented programming.
+Dialogue: 0,0:05:45.05,0:05:45.22,Cap,,0,0,0,,Now classes {\c&H3AA4F0&}and{\c&HF0EAE8&} object oriented programming.
+Dialogue: 0,0:05:45.22,0:05:45.76,Cap,,0,0,0,,Now classes and {\c&H3AA4F0&}object{\c&HF0EAE8&} oriented programming.
+Dialogue: 0,0:05:45.76,0:05:46.36,Cap,,0,0,0,,Now classes and object {\c&H3AA4F0&}oriented{\c&HF0EAE8&} programming.
+Dialogue: 0,0:05:46.36,0:05:47.47,Cap,,0,0,0,,Now classes and object oriented {\c&H3AA4F0&}programming.{\c&HF0EAE8&}
+Dialogue: 0,0:05:47.70,0:05:48.05,Cap,,0,0,0,,{\c&H3AA4F0&}Think{\c&HF0EAE8&} of a cookie cutter and the cookies.
+Dialogue: 0,0:05:48.05,0:05:48.20,Cap,,0,0,0,,Think {\c&H3AA4F0&}of{\c&HF0EAE8&} a cookie cutter and the cookies.
+Dialogue: 0,0:05:48.20,0:05:48.26,Cap,,0,0,0,,Think of {\c&H3AA4F0&}a{\c&HF0EAE8&} cookie cutter and the cookies.
+Dialogue: 0,0:05:48.26,0:05:48.66,Cap,,0,0,0,,Think of a {\c&H3AA4F0&}cookie{\c&HF0EAE8&} cutter and the cookies.
+Dialogue: 0,0:05:48.66,0:05:49.18,Cap,,0,0,0,,Think of a cookie {\c&H3AA4F0&}cutter{\c&HF0EAE8&} and the cookies.
+Dialogue: 0,0:05:49.18,0:05:49.34,Cap,,0,0,0,,Think of a cookie cutter {\c&H3AA4F0&}and{\c&HF0EAE8&} the cookies.
+Dialogue: 0,0:05:49.34,0:05:49.44,Cap,,0,0,0,,Think of a cookie cutter and {\c&H3AA4F0&}the{\c&HF0EAE8&} cookies.
+Dialogue: 0,0:05:49.44,0:05:50.38,Cap,,0,0,0,,Think of a cookie cutter and the {\c&H3AA4F0&}cookies.{\c&HF0EAE8&}
+Dialogue: 0,0:05:50.99,0:05:51.21,Cap,,0,0,0,,{\c&H3AA4F0&}The{\c&HF0EAE8&} class is the blueprint.
+Dialogue: 0,0:05:51.21,0:05:51.69,Cap,,0,0,0,,The {\c&H3AA4F0&}class{\c&HF0EAE8&} is the blueprint.
+Dialogue: 0,0:05:51.69,0:05:51.87,Cap,,0,0,0,,The class {\c&H3AA4F0&}is{\c&HF0EAE8&} the blueprint.
+Dialogue: 0,0:05:51.87,0:05:51.99,Cap,,0,0,0,,The class is {\c&H3AA4F0&}the{\c&HF0EAE8&} blueprint.
+Dialogue: 0,0:05:51.99,0:05:53.00,Cap,,0,0,0,,The class is the {\c&H3AA4F0&}blueprint.{\c&HF0EAE8&}
+Dialogue: 0,0:05:53.25,0:05:53.65,Cap,,0,0,0,,{\c&H3AA4F0&}Each{\c&HF0EAE8&} object stamped from it has its own
+Dialogue: 0,0:05:53.65,0:05:54.22,Cap,,0,0,0,,Each {\c&H3AA4F0&}object{\c&HF0EAE8&} stamped from it has its own
+Dialogue: 0,0:05:54.22,0:05:54.70,Cap,,0,0,0,,Each object {\c&H3AA4F0&}stamped{\c&HF0EAE8&} from it has its own
+Dialogue: 0,0:05:54.70,0:05:55.00,Cap,,0,0,0,,Each object stamped {\c&H3AA4F0&}from{\c&HF0EAE8&} it has its own
+Dialogue: 0,0:05:55.00,0:05:55.15,Cap,,0,0,0,,Each object stamped from {\c&H3AA4F0&}it{\c&HF0EAE8&} has its own
+Dialogue: 0,0:05:55.15,0:05:55.45,Cap,,0,0,0,,Each object stamped from it {\c&H3AA4F0&}has{\c&HF0EAE8&} its own
+Dialogue: 0,0:05:55.45,0:05:55.67,Cap,,0,0,0,,Each object stamped from it has {\c&H3AA4F0&}its{\c&HF0EAE8&} own
+Dialogue: 0,0:05:55.67,0:05:56.17,Cap,,0,0,0,,Each object stamped from it has its {\c&H3AA4F0&}own{\c&HF0EAE8&}
+Dialogue: 0,0:05:55.93,0:05:56.71,Cap,,0,0,0,,{\c&H3AA4F0&}data,{\c&HF0EAE8&} called attributes, and its own actions,
+Dialogue: 0,0:05:56.71,0:05:57.13,Cap,,0,0,0,,data, {\c&H3AA4F0&}called{\c&HF0EAE8&} attributes, and its own actions,
+Dialogue: 0,0:05:57.13,0:05:58.08,Cap,,0,0,0,,data, called {\c&H3AA4F0&}attributes,{\c&HF0EAE8&} and its own actions,
+Dialogue: 0,0:05:58.08,0:05:58.35,Cap,,0,0,0,,data, called attributes, {\c&H3AA4F0&}and{\c&HF0EAE8&} its own actions,
+Dialogue: 0,0:05:58.35,0:05:58.60,Cap,,0,0,0,,data, called attributes, and {\c&H3AA4F0&}its{\c&HF0EAE8&} own actions,
+Dialogue: 0,0:05:58.60,0:05:58.88,Cap,,0,0,0,,data, called attributes, and its {\c&H3AA4F0&}own{\c&HF0EAE8&} actions,
+Dialogue: 0,0:05:58.88,0:05:59.79,Cap,,0,0,0,,data, called attributes, and its own {\c&H3AA4F0&}actions,{\c&HF0EAE8&}
+Dialogue: 0,0:05:59.72,0:06:00.13,Cap,,0,0,0,,{\c&H3AA4F0&}called{\c&HF0EAE8&} methods.
+Dialogue: 0,0:06:00.13,0:06:01.07,Cap,,0,0,0,,called {\c&H3AA4F0&}methods.{\c&HF0EAE8&}
+Dialogue: 0,0:06:01.68,0:06:03.07,Cap,,0,0,0,,{\c&H3AA4F0&}__init__{\c&HF0EAE8&} sets up each new object.
+Dialogue: 0,0:06:03.07,0:06:03.50,Cap,,0,0,0,,__init__ {\c&H3AA4F0&}sets{\c&HF0EAE8&} up each new object.
+Dialogue: 0,0:06:03.50,0:06:03.72,Cap,,0,0,0,,__init__ sets {\c&H3AA4F0&}up{\c&HF0EAE8&} each new object.
+Dialogue: 0,0:06:03.72,0:06:04.01,Cap,,0,0,0,,__init__ sets up {\c&H3AA4F0&}each{\c&HF0EAE8&} new object.
+Dialogue: 0,0:06:04.01,0:06:04.33,Cap,,0,0,0,,__init__ sets up each {\c&H3AA4F0&}new{\c&HF0EAE8&} object.
+Dialogue: 0,0:06:04.33,0:06:05.26,Cap,,0,0,0,,__init__ sets up each new {\c&H3AA4F0&}object.{\c&HF0EAE8&}
+Dialogue: 0,0:06:05.52,0:06:06.08,Cap,,0,0,0,,{\c&H3AA4F0&}Self{\c&HF0EAE8&} means this exact ticket right here.
+Dialogue: 0,0:06:06.08,0:06:06.49,Cap,,0,0,0,,Self {\c&H3AA4F0&}means{\c&HF0EAE8&} this exact ticket right here.
+Dialogue: 0,0:06:06.49,0:06:06.80,Cap,,0,0,0,,Self means {\c&H3AA4F0&}this{\c&HF0EAE8&} exact ticket right here.
+Dialogue: 0,0:06:06.80,0:06:07.34,Cap,,0,0,0,,Self means this {\c&H3AA4F0&}exact{\c&HF0EAE8&} ticket right here.
+Dialogue: 0,0:06:07.34,0:06:07.76,Cap,,0,0,0,,Self means this exact {\c&H3AA4F0&}ticket{\c&HF0EAE8&} right here.
+Dialogue: 0,0:06:07.76,0:06:08.12,Cap,,0,0,0,,Self means this exact ticket {\c&H3AA4F0&}right{\c&HF0EAE8&} here.
+Dialogue: 0,0:06:08.12,0:06:08.78,Cap,,0,0,0,,Self means this exact ticket right {\c&H3AA4F0&}here.{\c&HF0EAE8&}
+Dialogue: 0,0:06:09.36,0:06:09.67,Cap,,0,0,0,,{\c&H3AA4F0&}With{\c&HF0EAE8&} inheritance, a child class reuses and extends
+Dialogue: 0,0:06:09.67,0:06:10.78,Cap,,0,0,0,,With {\c&H3AA4F0&}inheritance,{\c&HF0EAE8&} a child class reuses and extends
+Dialogue: 0,0:06:10.78,0:06:10.93,Cap,,0,0,0,,With inheritance, {\c&H3AA4F0&}a{\c&HF0EAE8&} child class reuses and extends
+Dialogue: 0,0:06:10.93,0:06:11.43,Cap,,0,0,0,,With inheritance, a {\c&H3AA4F0&}child{\c&HF0EAE8&} class reuses and extends
+Dialogue: 0,0:06:11.43,0:06:11.90,Cap,,0,0,0,,With inheritance, a child {\c&H3AA4F0&}class{\c&HF0EAE8&} reuses and extends
+Dialogue: 0,0:06:11.90,0:06:12.62,Cap,,0,0,0,,With inheritance, a child class {\c&H3AA4F0&}reuses{\c&HF0EAE8&} and extends
+Dialogue: 0,0:06:12.62,0:06:12.82,Cap,,0,0,0,,With inheritance, a child class reuses {\c&H3AA4F0&}and{\c&HF0EAE8&} extends
+Dialogue: 0,0:06:12.82,0:06:13.74,Cap,,0,0,0,,With inheritance, a child class reuses and {\c&H3AA4F0&}extends{\c&HF0EAE8&}
+Dialogue: 0,0:06:13.50,0:06:13.61,Cap,,0,0,0,,{\c&H3AA4F0&}a{\c&HF0EAE8&} parent class. For example,
+Dialogue: 0,0:06:13.61,0:06:14.11,Cap,,0,0,0,,a {\c&H3AA4F0&}parent{\c&HF0EAE8&} class. For example,
+Dialogue: 0,0:06:14.11,0:06:15.24,Cap,,0,0,0,,a parent {\c&H3AA4F0&}class.{\c&HF0EAE8&} For example,
+Dialogue: 0,0:06:15.24,0:06:15.59,Cap,,0,0,0,,a parent class. {\c&H3AA4F0&}For{\c&HF0EAE8&} example,
+Dialogue: 0,0:06:15.59,0:06:16.66,Cap,,0,0,0,,a parent class. For {\c&H3AA4F0&}example,{\c&HF0EAE8&}
+Dialogue: 0,0:06:16.62,0:06:17.48,Cap,,0,0,0,,{\c&H3AA4F0&}UrgentTicket{\c&HF0EAE8&} inherits from Ticket.
+Dialogue: 0,0:06:17.48,0:06:18.21,Cap,,0,0,0,,UrgentTicket {\c&H3AA4F0&}inherits{\c&HF0EAE8&} from Ticket.
+Dialogue: 0,0:06:18.21,0:06:18.49,Cap,,0,0,0,,UrgentTicket inherits {\c&H3AA4F0&}from{\c&HF0EAE8&} Ticket.
+Dialogue: 0,0:06:18.49,0:06:19.27,Cap,,0,0,0,,UrgentTicket inherits from {\c&H3AA4F0&}Ticket.{\c&HF0EAE8&}
+Dialogue: 0,0:06:19.88,0:06:20.34,Cap,,0,0,0,,{\c&H3AA4F0&}Even{\c&HF0EAE8&} cleaner, use @dataclass.
+Dialogue: 0,0:06:20.34,0:06:21.16,Cap,,0,0,0,,Even {\c&H3AA4F0&}cleaner,{\c&HF0EAE8&} use @dataclass.
+Dialogue: 0,0:06:21.16,0:06:21.56,Cap,,0,0,0,,Even cleaner, {\c&H3AA4F0&}use{\c&HF0EAE8&} @dataclass.
+Dialogue: 0,0:06:21.56,0:06:23.04,Cap,,0,0,0,,Even cleaner, use {\c&H3AA4F0&}@dataclass.{\c&HF0EAE8&}
+Dialogue: 0,0:06:23.27,0:06:23.82,Cap,,0,0,0,,{\c&H3AA4F0&}Python{\c&HF0EAE8&} writes __init__ and nice printing for you
+Dialogue: 0,0:06:23.82,0:06:24.22,Cap,,0,0,0,,Python {\c&H3AA4F0&}writes{\c&HF0EAE8&} __init__ and nice printing for you
+Dialogue: 0,0:06:24.22,0:06:25.54,Cap,,0,0,0,,Python writes {\c&H3AA4F0&}__init__{\c&HF0EAE8&} and nice printing for you
+Dialogue: 0,0:06:25.54,0:06:25.81,Cap,,0,0,0,,Python writes __init__ {\c&H3AA4F0&}and{\c&HF0EAE8&} nice printing for you
+Dialogue: 0,0:06:25.81,0:06:26.17,Cap,,0,0,0,,Python writes __init__ and {\c&H3AA4F0&}nice{\c&HF0EAE8&} printing for you
+Dialogue: 0,0:06:26.17,0:06:26.72,Cap,,0,0,0,,Python writes __init__ and nice {\c&H3AA4F0&}printing{\c&HF0EAE8&} for you
+Dialogue: 0,0:06:26.72,0:06:26.90,Cap,,0,0,0,,Python writes __init__ and nice printing {\c&H3AA4F0&}for{\c&HF0EAE8&} you
+Dialogue: 0,0:06:26.90,0:06:27.35,Cap,,0,0,0,,Python writes __init__ and nice printing for {\c&H3AA4F0&}you{\c&HF0EAE8&}
+Dialogue: 0,0:06:27.11,0:06:28.31,Cap,,0,0,0,,{\c&H3AA4F0&}automatically.{\c&HF0EAE8&}
+Dialogue: 0,0:06:28.90,0:06:29.50,Cap,,0,0,0,,{\c&H3AA4F0&}Every{\c&HF0EAE8&} AI library uses classes.
+Dialogue: 0,0:06:29.50,0:06:29.95,Cap,,0,0,0,,Every {\c&H3AA4F0&}AI{\c&HF0EAE8&} library uses classes.
+Dialogue: 0,0:06:29.95,0:06:30.55,Cap,,0,0,0,,Every AI {\c&H3AA4F0&}library{\c&HF0EAE8&} uses classes.
+Dialogue: 0,0:06:30.55,0:06:30.98,Cap,,0,0,0,,Every AI library {\c&H3AA4F0&}uses{\c&HF0EAE8&} classes.
+Dialogue: 0,0:06:30.98,0:06:32.00,Cap,,0,0,0,,Every AI library uses {\c&H3AA4F0&}classes.{\c&HF0EAE8&}
+Dialogue: 0,0:06:32.23,0:06:33.01,Cap,,0,0,0,,{\c&H3AA4F0&}Pydantic{\c&HF0EAE8&} schemas, scikit-learn models,
+Dialogue: 0,0:06:33.01,0:06:33.91,Cap,,0,0,0,,Pydantic {\c&H3AA4F0&}schemas,{\c&HF0EAE8&} scikit-learn models,
+Dialogue: 0,0:06:33.91,0:06:34.73,Cap,,0,0,0,,Pydantic schemas, {\c&H3AA4F0&}scikit-learn{\c&HF0EAE8&} models,
+Dialogue: 0,0:06:34.73,0:06:35.61,Cap,,0,0,0,,Pydantic schemas, scikit-learn {\c&H3AA4F0&}models,{\c&HF0EAE8&}
+Dialogue: 0,0:06:35.52,0:06:36.41,Cap,,0,0,0,,{\c&H3AA4F0&}PyTorch{\c&HF0EAE8&} nn.Module, and FastAPI apps.
+Dialogue: 0,0:06:36.41,0:06:38.05,Cap,,0,0,0,,PyTorch {\c&H3AA4F0&}nn.Module,{\c&HF0EAE8&} and FastAPI apps.
+Dialogue: 0,0:06:38.05,0:06:38.36,Cap,,0,0,0,,PyTorch nn.Module, {\c&H3AA4F0&}and{\c&HF0EAE8&} FastAPI apps.
+Dialogue: 0,0:06:38.36,0:06:39.61,Cap,,0,0,0,,PyTorch nn.Module, and {\c&H3AA4F0&}FastAPI{\c&HF0EAE8&} apps.
+Dialogue: 0,0:06:39.61,0:06:40.44,Cap,,0,0,0,,PyTorch nn.Module, and FastAPI {\c&H3AA4F0&}apps.{\c&HF0EAE8&}
+Dialogue: 0,0:06:41.06,0:06:41.69,Cap,,0,0,0,,{\c&H3AA4F0&}Beginner{\c&HF0EAE8&} mistake. Forgetting self. when saving an attribute
+Dialogue: 0,0:06:41.69,0:06:42.84,Cap,,0,0,0,,Beginner {\c&H3AA4F0&}mistake.{\c&HF0EAE8&} Forgetting self. when saving an attribute
+Dialogue: 0,0:06:42.84,0:06:43.56,Cap,,0,0,0,,Beginner mistake. {\c&H3AA4F0&}Forgetting{\c&HF0EAE8&} self. when saving an attribute
+Dialogue: 0,0:06:43.56,0:06:44.31,Cap,,0,0,0,,Beginner mistake. Forgetting {\c&H3AA4F0&}self.{\c&HF0EAE8&} when saving an attribute
+Dialogue: 0,0:06:44.31,0:06:44.56,Cap,,0,0,0,,Beginner mistake. Forgetting self. {\c&H3AA4F0&}when{\c&HF0EAE8&} saving an attribute
+Dialogue: 0,0:06:44.56,0:06:45.08,Cap,,0,0,0,,Beginner mistake. Forgetting self. when {\c&H3AA4F0&}saving{\c&HF0EAE8&} an attribute
+Dialogue: 0,0:06:45.08,0:06:45.26,Cap,,0,0,0,,Beginner mistake. Forgetting self. when saving {\c&H3AA4F0&}an{\c&HF0EAE8&} attribute
+Dialogue: 0,0:06:45.26,0:06:46.15,Cap,,0,0,0,,Beginner mistake. Forgetting self. when saving an {\c&H3AA4F0&}attribute{\c&HF0EAE8&}
+Dialogue: 0,0:06:45.91,0:06:46.55,Cap,,0,0,0,,{\c&H3AA4F0&}inside{\c&HF0EAE8&} init.
+Dialogue: 0,0:06:46.55,0:06:47.66,Cap,,0,0,0,,inside {\c&H3AA4F0&}init.{\c&HF0EAE8&}
+Dialogue: 0,0:06:49.01,0:06:49.47,Cap,,0,0,0,,{\c&H3AA4F0&}Never{\c&HF0EAE8&} put a whole AI system in one
+Dialogue: 0,0:06:49.47,0:06:49.68,Cap,,0,0,0,,Never {\c&H3AA4F0&}put{\c&HF0EAE8&} a whole AI system in one
+Dialogue: 0,0:06:49.68,0:06:49.76,Cap,,0,0,0,,Never put {\c&H3AA4F0&}a{\c&HF0EAE8&} whole AI system in one
+Dialogue: 0,0:06:49.76,0:06:50.15,Cap,,0,0,0,,Never put a {\c&H3AA4F0&}whole{\c&HF0EAE8&} AI system in one
+Dialogue: 0,0:06:50.15,0:06:50.60,Cap,,0,0,0,,Never put a whole {\c&H3AA4F0&}AI{\c&HF0EAE8&} system in one
+Dialogue: 0,0:06:50.60,0:06:51.21,Cap,,0,0,0,,Never put a whole AI {\c&H3AA4F0&}system{\c&HF0EAE8&} in one
+Dialogue: 0,0:06:51.21,0:06:51.44,Cap,,0,0,0,,Never put a whole AI system {\c&H3AA4F0&}in{\c&HF0EAE8&} one
+Dialogue: 0,0:06:51.44,0:06:52.00,Cap,,0,0,0,,Never put a whole AI system in {\c&H3AA4F0&}one{\c&HF0EAE8&}
+Dialogue: 0,0:06:51.76,0:06:52.17,Cap,,0,0,0,,{\c&H3AA4F0&}giant{\c&HF0EAE8&} file. Split code into modules like labeled
+Dialogue: 0,0:06:52.17,0:06:53.18,Cap,,0,0,0,,giant {\c&H3AA4F0&}file.{\c&HF0EAE8&} Split code into modules like labeled
+Dialogue: 0,0:06:53.18,0:06:53.74,Cap,,0,0,0,,giant file. {\c&H3AA4F0&}Split{\c&HF0EAE8&} code into modules like labeled
+Dialogue: 0,0:06:53.74,0:06:54.06,Cap,,0,0,0,,giant file. Split {\c&H3AA4F0&}code{\c&HF0EAE8&} into modules like labeled
+Dialogue: 0,0:06:54.06,0:06:54.36,Cap,,0,0,0,,giant file. Split code {\c&H3AA4F0&}into{\c&HF0EAE8&} modules like labeled
+Dialogue: 0,0:06:54.36,0:06:55.00,Cap,,0,0,0,,giant file. Split code into {\c&H3AA4F0&}modules{\c&HF0EAE8&} like labeled
+Dialogue: 0,0:06:55.00,0:06:55.32,Cap,,0,0,0,,giant file. Split code into modules {\c&H3AA4F0&}like{\c&HF0EAE8&} labeled
+Dialogue: 0,0:06:55.32,0:06:56.03,Cap,,0,0,0,,giant file. Split code into modules like {\c&H3AA4F0&}labeled{\c&HF0EAE8&}
+Dialogue: 0,0:06:55.79,0:06:56.31,Cap,,0,0,0,,{\c&H3AA4F0&}drawers{\c&HF0EAE8&} in a workshop.
+Dialogue: 0,0:06:56.31,0:06:56.48,Cap,,0,0,0,,drawers {\c&H3AA4F0&}in{\c&HF0EAE8&} a workshop.
+Dialogue: 0,0:06:56.48,0:06:56.60,Cap,,0,0,0,,drawers in {\c&H3AA4F0&}a{\c&HF0EAE8&} workshop.
+Dialogue: 0,0:06:56.60,0:06:57.59,Cap,,0,0,0,,drawers in a {\c&H3AA4F0&}workshop.{\c&HF0EAE8&}
+Dialogue: 0,0:06:58.09,0:06:58.61,Cap,,0,0,0,,{\c&H3AA4F0&}Every{\c&HF0EAE8&} .py file is a module.
+Dialogue: 0,0:06:58.61,0:06:59.37,Cap,,0,0,0,,Every {\c&H3AA4F0&}.py{\c&HF0EAE8&} file is a module.
+Dialogue: 0,0:06:59.37,0:06:59.81,Cap,,0,0,0,,Every .py {\c&H3AA4F0&}file{\c&HF0EAE8&} is a module.
+Dialogue: 0,0:06:59.81,0:07:00.01,Cap,,0,0,0,,Every .py file {\c&H3AA4F0&}is{\c&HF0EAE8&} a module.
+Dialogue: 0,0:07:00.01,0:07:00.08,Cap,,0,0,0,,Every .py file is {\c&H3AA4F0&}a{\c&HF0EAE8&} module.
+Dialogue: 0,0:07:00.08,0:07:00.95,Cap,,0,0,0,,Every .py file is a {\c&H3AA4F0&}module.{\c&HF0EAE8&}
+Dialogue: 0,0:07:01.17,0:07:01.37,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} folder of modules is a package.
+Dialogue: 0,0:07:01.37,0:07:01.95,Cap,,0,0,0,,A {\c&H3AA4F0&}folder{\c&HF0EAE8&} of modules is a package.
+Dialogue: 0,0:07:01.95,0:07:02.14,Cap,,0,0,0,,A folder {\c&H3AA4F0&}of{\c&HF0EAE8&} modules is a package.
+Dialogue: 0,0:07:02.14,0:07:02.77,Cap,,0,0,0,,A folder of {\c&H3AA4F0&}modules{\c&HF0EAE8&} is a package.
+Dialogue: 0,0:07:02.77,0:07:02.98,Cap,,0,0,0,,A folder of modules {\c&H3AA4F0&}is{\c&HF0EAE8&} a package.
+Dialogue: 0,0:07:02.98,0:07:03.06,Cap,,0,0,0,,A folder of modules is {\c&H3AA4F0&}a{\c&HF0EAE8&} package.
+Dialogue: 0,0:07:03.06,0:07:04.02,Cap,,0,0,0,,A folder of modules is a {\c&H3AA4F0&}package.{\c&HF0EAE8&}
+Dialogue: 0,0:07:04.63,0:07:04.90,Cap,,0,0,0,,{\c&H3AA4F0&}In{\c&HF0EAE8&} our roadmap layout,
+Dialogue: 0,0:07:04.90,0:07:05.04,Cap,,0,0,0,,In {\c&H3AA4F0&}our{\c&HF0EAE8&} roadmap layout,
+Dialogue: 0,0:07:05.04,0:07:05.65,Cap,,0,0,0,,In our {\c&H3AA4F0&}roadmap{\c&HF0EAE8&} layout,
+Dialogue: 0,0:07:05.65,0:07:06.52,Cap,,0,0,0,,In our roadmap {\c&H3AA4F0&}layout,{\c&HF0EAE8&}
+Dialogue: 0,0:07:06.52,0:07:08.18,Cap,,0,0,0,,{\c&H3AA4F0&}src/router{\c&HF0EAE8&} classifies, src/retrieval searches,
+Dialogue: 0,0:07:08.18,0:07:09.39,Cap,,0,0,0,,src/router {\c&H3AA4F0&}classifies,{\c&HF0EAE8&} src/retrieval searches,
+Dialogue: 0,0:07:09.39,0:07:11.27,Cap,,0,0,0,,src/router classifies, {\c&H3AA4F0&}src/retrieval{\c&HF0EAE8&} searches,
+Dialogue: 0,0:07:11.27,0:07:12.21,Cap,,0,0,0,,src/router classifies, src/retrieval {\c&H3AA4F0&}searches,{\c&HF0EAE8&}
+Dialogue: 0,0:07:12.15,0:07:12.49,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} src/api serves FastAPI.
+Dialogue: 0,0:07:12.49,0:07:14.35,Cap,,0,0,0,,and {\c&H3AA4F0&}src/api{\c&HF0EAE8&} serves FastAPI.
+Dialogue: 0,0:07:14.35,0:07:14.85,Cap,,0,0,0,,and src/api {\c&H3AA4F0&}serves{\c&HF0EAE8&} FastAPI.
+Dialogue: 0,0:07:14.85,0:07:16.39,Cap,,0,0,0,,and src/api serves {\c&H3AA4F0&}FastAPI.{\c&HF0EAE8&}
+Dialogue: 0,0:07:16.99,0:07:17.44,Cap,,0,0,0,,{\c&H3AA4F0&}Use{\c&HF0EAE8&} import to bring in tools.
+Dialogue: 0,0:07:17.44,0:07:17.92,Cap,,0,0,0,,Use {\c&H3AA4F0&}import{\c&HF0EAE8&} to bring in tools.
+Dialogue: 0,0:07:17.92,0:07:18.05,Cap,,0,0,0,,Use import {\c&H3AA4F0&}to{\c&HF0EAE8&} bring in tools.
+Dialogue: 0,0:07:18.05,0:07:18.35,Cap,,0,0,0,,Use import to {\c&H3AA4F0&}bring{\c&HF0EAE8&} in tools.
+Dialogue: 0,0:07:18.35,0:07:18.50,Cap,,0,0,0,,Use import to bring {\c&H3AA4F0&}in{\c&HF0EAE8&} tools.
+Dialogue: 0,0:07:18.50,0:07:19.35,Cap,,0,0,0,,Use import to bring in {\c&H3AA4F0&}tools.{\c&HF0EAE8&}
+Dialogue: 0,0:07:19.57,0:07:19.91,Cap,,0,0,0,,{\c&H3AA4F0&}And{\c&HF0EAE8&} put your script entry point inside if
+Dialogue: 0,0:07:19.91,0:07:20.17,Cap,,0,0,0,,And {\c&H3AA4F0&}put{\c&HF0EAE8&} your script entry point inside if
+Dialogue: 0,0:07:20.17,0:07:20.32,Cap,,0,0,0,,And put {\c&H3AA4F0&}your{\c&HF0EAE8&} script entry point inside if
+Dialogue: 0,0:07:20.32,0:07:20.82,Cap,,0,0,0,,And put your {\c&H3AA4F0&}script{\c&HF0EAE8&} entry point inside if
+Dialogue: 0,0:07:20.82,0:07:21.27,Cap,,0,0,0,,And put your script {\c&H3AA4F0&}entry{\c&HF0EAE8&} point inside if
+Dialogue: 0,0:07:21.27,0:07:21.67,Cap,,0,0,0,,And put your script entry {\c&H3AA4F0&}point{\c&HF0EAE8&} inside if
+Dialogue: 0,0:07:21.67,0:07:22.21,Cap,,0,0,0,,And put your script entry point {\c&H3AA4F0&}inside{\c&HF0EAE8&} if
+Dialogue: 0,0:07:22.21,0:07:22.62,Cap,,0,0,0,,And put your script entry point inside {\c&H3AA4F0&}if{\c&HF0EAE8&}
+Dialogue: 0,0:07:22.38,0:07:23.19,Cap,,0,0,0,,{\c&H3AA4F0&}__name__{\c&HF0EAE8&} == __main__.
+Dialogue: 0,0:07:23.19,0:07:24.28,Cap,,0,0,0,,__name__ {\c&H3AA4F0&}=={\c&HF0EAE8&} __main__.
+Dialogue: 0,0:07:24.28,0:07:25.37,Cap,,0,0,0,,__name__ == {\c&H3AA4F0&}__main__.{\c&HF0EAE8&}
+Dialogue: 0,0:07:25.97,0:07:26.40,Cap,,0,0,0,,{\c&H3AA4F0&}That{\c&HF0EAE8&} way, importing a helper function never accidentally
+Dialogue: 0,0:07:26.40,0:07:27.03,Cap,,0,0,0,,That {\c&H3AA4F0&}way,{\c&HF0EAE8&} importing a helper function never accidentally
+Dialogue: 0,0:07:27.03,0:07:27.68,Cap,,0,0,0,,That way, {\c&H3AA4F0&}importing{\c&HF0EAE8&} a helper function never accidentally
+Dialogue: 0,0:07:27.68,0:07:27.75,Cap,,0,0,0,,That way, importing {\c&H3AA4F0&}a{\c&HF0EAE8&} helper function never accidentally
+Dialogue: 0,0:07:27.75,0:07:28.19,Cap,,0,0,0,,That way, importing a {\c&H3AA4F0&}helper{\c&HF0EAE8&} function never accidentally
+Dialogue: 0,0:07:28.19,0:07:28.78,Cap,,0,0,0,,That way, importing a helper {\c&H3AA4F0&}function{\c&HF0EAE8&} never accidentally
+Dialogue: 0,0:07:28.78,0:07:29.22,Cap,,0,0,0,,That way, importing a helper function {\c&H3AA4F0&}never{\c&HF0EAE8&} accidentally
+Dialogue: 0,0:07:29.22,0:07:30.29,Cap,,0,0,0,,That way, importing a helper function never {\c&H3AA4F0&}accidentally{\c&HF0EAE8&}
+Dialogue: 0,0:07:30.06,0:07:30.64,Cap,,0,0,0,,{\c&H3AA4F0&}triggers{\c&HF0EAE8&} your whole pipeline.
+Dialogue: 0,0:07:30.64,0:07:30.82,Cap,,0,0,0,,triggers {\c&H3AA4F0&}your{\c&HF0EAE8&} whole pipeline.
+Dialogue: 0,0:07:30.82,0:07:31.15,Cap,,0,0,0,,triggers your {\c&H3AA4F0&}whole{\c&HF0EAE8&} pipeline.
+Dialogue: 0,0:07:31.15,0:07:32.22,Cap,,0,0,0,,triggers your whole {\c&H3AA4F0&}pipeline.{\c&HF0EAE8&}
+Dialogue: 0,0:07:32.82,0:07:33.46,Cap,,0,0,0,,{\c&H3AA4F0&}Beginner{\c&HF0EAE8&} mistake. Never name your file json.py or
+Dialogue: 0,0:07:33.46,0:07:34.60,Cap,,0,0,0,,Beginner {\c&H3AA4F0&}mistake.{\c&HF0EAE8&} Never name your file json.py or
+Dialogue: 0,0:07:34.60,0:07:35.08,Cap,,0,0,0,,Beginner mistake. {\c&H3AA4F0&}Never{\c&HF0EAE8&} name your file json.py or
+Dialogue: 0,0:07:35.08,0:07:35.40,Cap,,0,0,0,,Beginner mistake. Never {\c&H3AA4F0&}name{\c&HF0EAE8&} your file json.py or
+Dialogue: 0,0:07:35.40,0:07:35.60,Cap,,0,0,0,,Beginner mistake. Never name {\c&H3AA4F0&}your{\c&HF0EAE8&} file json.py or
+Dialogue: 0,0:07:35.60,0:07:36.03,Cap,,0,0,0,,Beginner mistake. Never name your {\c&H3AA4F0&}file{\c&HF0EAE8&} json.py or
+Dialogue: 0,0:07:36.03,0:07:37.46,Cap,,0,0,0,,Beginner mistake. Never name your file {\c&H3AA4F0&}json.py{\c&HF0EAE8&} or
+Dialogue: 0,0:07:37.46,0:07:37.99,Cap,,0,0,0,,Beginner mistake. Never name your file json.py {\c&H3AA4F0&}or{\c&HF0EAE8&}
+Dialogue: 0,0:07:37.75,0:07:39.86,Cap,,0,0,0,,{\c&H3AA4F0&}pandas.py.{\c&HF0EAE8&} It hides the real library.
+Dialogue: 0,0:07:39.86,0:07:40.12,Cap,,0,0,0,,pandas.py. {\c&H3AA4F0&}It{\c&HF0EAE8&} hides the real library.
+Dialogue: 0,0:07:40.12,0:07:40.60,Cap,,0,0,0,,pandas.py. It {\c&H3AA4F0&}hides{\c&HF0EAE8&} the real library.
+Dialogue: 0,0:07:40.60,0:07:40.73,Cap,,0,0,0,,pandas.py. It hides {\c&H3AA4F0&}the{\c&HF0EAE8&} real library.
+Dialogue: 0,0:07:40.73,0:07:41.10,Cap,,0,0,0,,pandas.py. It hides the {\c&H3AA4F0&}real{\c&HF0EAE8&} library.
+Dialogue: 0,0:07:41.10,0:07:42.05,Cap,,0,0,0,,pandas.py. It hides the real {\c&H3AA4F0&}library.{\c&HF0EAE8&}
+Dialogue: 0,0:07:43.40,0:07:43.94,Cap,,0,0,0,,{\c&H3AA4F0&}Real{\c&HF0EAE8&} AI systems read files,
+Dialogue: 0,0:07:43.94,0:07:44.31,Cap,,0,0,0,,Real {\c&H3AA4F0&}AI{\c&HF0EAE8&} systems read files,
+Dialogue: 0,0:07:44.31,0:07:44.92,Cap,,0,0,0,,Real AI {\c&H3AA4F0&}systems{\c&HF0EAE8&} read files,
+Dialogue: 0,0:07:44.92,0:07:45.21,Cap,,0,0,0,,Real AI systems {\c&H3AA4F0&}read{\c&HF0EAE8&} files,
+Dialogue: 0,0:07:45.21,0:07:46.04,Cap,,0,0,0,,Real AI systems read {\c&H3AA4F0&}files,{\c&HF0EAE8&}
+Dialogue: 0,0:07:45.97,0:07:46.43,Cap,,0,0,0,,{\c&H3AA4F0&}speak{\c&HF0EAE8&} JSON, and handle failures cleanly.
+Dialogue: 0,0:07:46.43,0:07:47.11,Cap,,0,0,0,,speak {\c&H3AA4F0&}JSON,{\c&HF0EAE8&} and handle failures cleanly.
+Dialogue: 0,0:07:47.11,0:07:47.39,Cap,,0,0,0,,speak JSON, {\c&H3AA4F0&}and{\c&HF0EAE8&} handle failures cleanly.
+Dialogue: 0,0:07:47.39,0:07:47.86,Cap,,0,0,0,,speak JSON, and {\c&H3AA4F0&}handle{\c&HF0EAE8&} failures cleanly.
+Dialogue: 0,0:07:47.86,0:07:48.51,Cap,,0,0,0,,speak JSON, and handle {\c&H3AA4F0&}failures{\c&HF0EAE8&} cleanly.
+Dialogue: 0,0:07:48.51,0:07:49.43,Cap,,0,0,0,,speak JSON, and handle failures {\c&H3AA4F0&}cleanly.{\c&HF0EAE8&}
+Dialogue: 0,0:07:50.03,0:07:50.51,Cap,,0,0,0,,{\c&H3AA4F0&}Use{\c&HF0EAE8&} pathlib.Path so paths work on Windows,
+Dialogue: 0,0:07:50.51,0:07:51.79,Cap,,0,0,0,,Use {\c&H3AA4F0&}pathlib.Path{\c&HF0EAE8&} so paths work on Windows,
+Dialogue: 0,0:07:51.79,0:07:52.07,Cap,,0,0,0,,Use pathlib.Path {\c&H3AA4F0&}so{\c&HF0EAE8&} paths work on Windows,
+Dialogue: 0,0:07:52.07,0:07:52.54,Cap,,0,0,0,,Use pathlib.Path so {\c&H3AA4F0&}paths{\c&HF0EAE8&} work on Windows,
+Dialogue: 0,0:07:52.54,0:07:52.89,Cap,,0,0,0,,Use pathlib.Path so paths {\c&H3AA4F0&}work{\c&HF0EAE8&} on Windows,
+Dialogue: 0,0:07:52.89,0:07:53.10,Cap,,0,0,0,,Use pathlib.Path so paths work {\c&H3AA4F0&}on{\c&HF0EAE8&} Windows,
+Dialogue: 0,0:07:53.10,0:07:54.03,Cap,,0,0,0,,Use pathlib.Path so paths work on {\c&H3AA4F0&}Windows,{\c&HF0EAE8&}
+Dialogue: 0,0:07:53.99,0:07:54.76,Cap,,0,0,0,,{\c&H3AA4F0&}Mac,{\c&HF0EAE8&} and Linux without slash bugs.
+Dialogue: 0,0:07:54.76,0:07:55.03,Cap,,0,0,0,,Mac, {\c&H3AA4F0&}and{\c&HF0EAE8&} Linux without slash bugs.
+Dialogue: 0,0:07:55.03,0:07:55.53,Cap,,0,0,0,,Mac, and {\c&H3AA4F0&}Linux{\c&HF0EAE8&} without slash bugs.
+Dialogue: 0,0:07:55.53,0:07:56.07,Cap,,0,0,0,,Mac, and Linux {\c&H3AA4F0&}without{\c&HF0EAE8&} slash bugs.
+Dialogue: 0,0:07:56.07,0:07:56.57,Cap,,0,0,0,,Mac, and Linux without {\c&H3AA4F0&}slash{\c&HF0EAE8&} bugs.
+Dialogue: 0,0:07:56.57,0:07:57.35,Cap,,0,0,0,,Mac, and Linux without slash {\c&H3AA4F0&}bugs.{\c&HF0EAE8&}
+Dialogue: 0,0:07:57.96,0:07:58.64,Cap,,0,0,0,,{\c&H3AA4F0&}Always{\c&HF0EAE8&} open files with the with block.
+Dialogue: 0,0:07:58.64,0:07:59.03,Cap,,0,0,0,,Always {\c&H3AA4F0&}open{\c&HF0EAE8&} files with the with block.
+Dialogue: 0,0:07:59.03,0:07:59.57,Cap,,0,0,0,,Always open {\c&H3AA4F0&}files{\c&HF0EAE8&} with the with block.
+Dialogue: 0,0:07:59.57,0:07:59.78,Cap,,0,0,0,,Always open files {\c&H3AA4F0&}with{\c&HF0EAE8&} the with block.
+Dialogue: 0,0:07:59.78,0:07:59.92,Cap,,0,0,0,,Always open files with {\c&H3AA4F0&}the{\c&HF0EAE8&} with block.
+Dialogue: 0,0:07:59.92,0:08:00.12,Cap,,0,0,0,,Always open files with the {\c&H3AA4F0&}with{\c&HF0EAE8&} block.
+Dialogue: 0,0:08:00.12,0:08:00.94,Cap,,0,0,0,,Always open files with the with {\c&H3AA4F0&}block.{\c&HF0EAE8&}
+Dialogue: 0,0:08:01.18,0:08:01.46,Cap,,0,0,0,,{\c&H3AA4F0&}It{\c&HF0EAE8&} acts as a context manager and closes
+Dialogue: 0,0:08:01.46,0:08:01.86,Cap,,0,0,0,,It {\c&H3AA4F0&}acts{\c&HF0EAE8&} as a context manager and closes
+Dialogue: 0,0:08:01.86,0:08:02.04,Cap,,0,0,0,,It acts {\c&H3AA4F0&}as{\c&HF0EAE8&} a context manager and closes
+Dialogue: 0,0:08:02.04,0:08:02.11,Cap,,0,0,0,,It acts as {\c&H3AA4F0&}a{\c&HF0EAE8&} context manager and closes
+Dialogue: 0,0:08:02.11,0:08:02.75,Cap,,0,0,0,,It acts as a {\c&H3AA4F0&}context{\c&HF0EAE8&} manager and closes
+Dialogue: 0,0:08:02.75,0:08:03.44,Cap,,0,0,0,,It acts as a context {\c&H3AA4F0&}manager{\c&HF0EAE8&} and closes
+Dialogue: 0,0:08:03.44,0:08:03.69,Cap,,0,0,0,,It acts as a context manager {\c&H3AA4F0&}and{\c&HF0EAE8&} closes
+Dialogue: 0,0:08:03.69,0:08:04.44,Cap,,0,0,0,,It acts as a context manager and {\c&H3AA4F0&}closes{\c&HF0EAE8&}
+Dialogue: 0,0:08:04.21,0:08:04.33,Cap,,0,0,0,,{\c&H3AA4F0&}the{\c&HF0EAE8&} file even if an error happens.
+Dialogue: 0,0:08:04.33,0:08:04.82,Cap,,0,0,0,,the {\c&H3AA4F0&}file{\c&HF0EAE8&} even if an error happens.
+Dialogue: 0,0:08:04.82,0:08:05.23,Cap,,0,0,0,,the file {\c&H3AA4F0&}even{\c&HF0EAE8&} if an error happens.
+Dialogue: 0,0:08:05.23,0:08:05.43,Cap,,0,0,0,,the file even {\c&H3AA4F0&}if{\c&HF0EAE8&} an error happens.
+Dialogue: 0,0:08:05.43,0:08:05.61,Cap,,0,0,0,,the file even if {\c&H3AA4F0&}an{\c&HF0EAE8&} error happens.
+Dialogue: 0,0:08:05.61,0:08:05.96,Cap,,0,0,0,,the file even if an {\c&H3AA4F0&}error{\c&HF0EAE8&} happens.
+Dialogue: 0,0:08:05.96,0:08:06.93,Cap,,0,0,0,,the file even if an error {\c&H3AA4F0&}happens.{\c&HF0EAE8&}
+Dialogue: 0,0:08:07.54,0:08:08.90,Cap,,0,0,0,,{\c&H3AA4F0&}json.loads{\c&HF0EAE8&} turns JSON text into a Python dict.
+Dialogue: 0,0:08:08.90,0:08:09.39,Cap,,0,0,0,,json.loads {\c&H3AA4F0&}turns{\c&HF0EAE8&} JSON text into a Python dict.
+Dialogue: 0,0:08:09.39,0:08:09.78,Cap,,0,0,0,,json.loads turns {\c&H3AA4F0&}JSON{\c&HF0EAE8&} text into a Python dict.
+Dialogue: 0,0:08:09.78,0:08:10.25,Cap,,0,0,0,,json.loads turns JSON {\c&H3AA4F0&}text{\c&HF0EAE8&} into a Python dict.
+Dialogue: 0,0:08:10.25,0:08:10.58,Cap,,0,0,0,,json.loads turns JSON text {\c&H3AA4F0&}into{\c&HF0EAE8&} a Python dict.
+Dialogue: 0,0:08:10.58,0:08:10.65,Cap,,0,0,0,,json.loads turns JSON text into {\c&H3AA4F0&}a{\c&HF0EAE8&} Python dict.
+Dialogue: 0,0:08:10.65,0:08:11.21,Cap,,0,0,0,,json.loads turns JSON text into a {\c&H3AA4F0&}Python{\c&HF0EAE8&} dict.
+Dialogue: 0,0:08:11.21,0:08:11.89,Cap,,0,0,0,,json.loads turns JSON text into a Python {\c&H3AA4F0&}dict.{\c&HF0EAE8&}
+Dialogue: 0,0:08:12.13,0:08:13.54,Cap,,0,0,0,,{\c&H3AA4F0&}json.dumps{\c&HF0EAE8&} turns a dict back into JSON text.
+Dialogue: 0,0:08:13.54,0:08:13.98,Cap,,0,0,0,,json.dumps {\c&H3AA4F0&}turns{\c&HF0EAE8&} a dict back into JSON text.
+Dialogue: 0,0:08:13.98,0:08:14.06,Cap,,0,0,0,,json.dumps turns {\c&H3AA4F0&}a{\c&HF0EAE8&} dict back into JSON text.
+Dialogue: 0,0:08:14.06,0:08:14.41,Cap,,0,0,0,,json.dumps turns a {\c&H3AA4F0&}dict{\c&HF0EAE8&} back into JSON text.
+Dialogue: 0,0:08:14.41,0:08:14.84,Cap,,0,0,0,,json.dumps turns a dict {\c&H3AA4F0&}back{\c&HF0EAE8&} into JSON text.
+Dialogue: 0,0:08:14.84,0:08:15.17,Cap,,0,0,0,,json.dumps turns a dict back {\c&H3AA4F0&}into{\c&HF0EAE8&} JSON text.
+Dialogue: 0,0:08:15.17,0:08:15.61,Cap,,0,0,0,,json.dumps turns a dict back into {\c&H3AA4F0&}JSON{\c&HF0EAE8&} text.
+Dialogue: 0,0:08:15.61,0:08:16.45,Cap,,0,0,0,,json.dumps turns a dict back into JSON {\c&H3AA4F0&}text.{\c&HF0EAE8&}
+Dialogue: 0,0:08:17.06,0:08:17.58,Cap,,0,0,0,,{\c&H3AA4F0&}Handle{\c&HF0EAE8&} problems safely with try,
+Dialogue: 0,0:08:17.58,0:08:18.17,Cap,,0,0,0,,Handle {\c&H3AA4F0&}problems{\c&HF0EAE8&} safely with try,
+Dialogue: 0,0:08:18.17,0:08:18.72,Cap,,0,0,0,,Handle problems {\c&H3AA4F0&}safely{\c&HF0EAE8&} with try,
+Dialogue: 0,0:08:18.72,0:08:18.94,Cap,,0,0,0,,Handle problems safely {\c&H3AA4F0&}with{\c&HF0EAE8&} try,
+Dialogue: 0,0:08:18.94,0:08:19.69,Cap,,0,0,0,,Handle problems safely with {\c&H3AA4F0&}try,{\c&HF0EAE8&}
+Dialogue: 0,0:08:19.58,0:08:20.49,Cap,,0,0,0,,{\c&H3AA4F0&}except,{\c&HF0EAE8&} else, and finally.
+Dialogue: 0,0:08:20.49,0:08:21.15,Cap,,0,0,0,,except, {\c&H3AA4F0&}else,{\c&HF0EAE8&} and finally.
+Dialogue: 0,0:08:21.15,0:08:21.42,Cap,,0,0,0,,except, else, {\c&H3AA4F0&}and{\c&HF0EAE8&} finally.
+Dialogue: 0,0:08:21.42,0:08:22.38,Cap,,0,0,0,,except, else, and {\c&H3AA4F0&}finally.{\c&HF0EAE8&}
+Dialogue: 0,0:08:22.61,0:08:23.05,Cap,,0,0,0,,{\c&H3AA4F0&}Catch{\c&HF0EAE8&} specific errors like FileNotFoundError or ValueError.
+Dialogue: 0,0:08:23.05,0:08:23.79,Cap,,0,0,0,,Catch {\c&H3AA4F0&}specific{\c&HF0EAE8&} errors like FileNotFoundError or ValueError.
+Dialogue: 0,0:08:23.79,0:08:24.25,Cap,,0,0,0,,Catch specific {\c&H3AA4F0&}errors{\c&HF0EAE8&} like FileNotFoundError or ValueError.
+Dialogue: 0,0:08:24.25,0:08:24.56,Cap,,0,0,0,,Catch specific errors {\c&H3AA4F0&}like{\c&HF0EAE8&} FileNotFoundError or ValueError.
+Dialogue: 0,0:08:24.56,0:08:26.00,Cap,,0,0,0,,Catch specific errors like {\c&H3AA4F0&}FileNotFoundError{\c&HF0EAE8&} or ValueError.
+Dialogue: 0,0:08:26.00,0:08:26.22,Cap,,0,0,0,,Catch specific errors like FileNotFoundError {\c&H3AA4F0&}or{\c&HF0EAE8&} ValueError.
+Dialogue: 0,0:08:26.22,0:08:27.27,Cap,,0,0,0,,Catch specific errors like FileNotFoundError or {\c&H3AA4F0&}ValueError.{\c&HF0EAE8&}
+Dialogue: 0,0:08:27.87,0:08:28.51,Cap,,0,0,0,,{\c&H3AA4F0&}Beginner{\c&HF0EAE8&} mistake. Never write a bare except pass.
+Dialogue: 0,0:08:28.51,0:08:29.64,Cap,,0,0,0,,Beginner {\c&H3AA4F0&}mistake.{\c&HF0EAE8&} Never write a bare except pass.
+Dialogue: 0,0:08:29.64,0:08:30.10,Cap,,0,0,0,,Beginner mistake. {\c&H3AA4F0&}Never{\c&HF0EAE8&} write a bare except pass.
+Dialogue: 0,0:08:30.10,0:08:30.46,Cap,,0,0,0,,Beginner mistake. Never {\c&H3AA4F0&}write{\c&HF0EAE8&} a bare except pass.
+Dialogue: 0,0:08:30.46,0:08:30.55,Cap,,0,0,0,,Beginner mistake. Never write {\c&H3AA4F0&}a{\c&HF0EAE8&} bare except pass.
+Dialogue: 0,0:08:30.55,0:08:30.95,Cap,,0,0,0,,Beginner mistake. Never write a {\c&H3AA4F0&}bare{\c&HF0EAE8&} except pass.
+Dialogue: 0,0:08:30.95,0:08:31.44,Cap,,0,0,0,,Beginner mistake. Never write a bare {\c&H3AA4F0&}except{\c&HF0EAE8&} pass.
+Dialogue: 0,0:08:31.44,0:08:32.24,Cap,,0,0,0,,Beginner mistake. Never write a bare except {\c&H3AA4F0&}pass.{\c&HF0EAE8&}
+Dialogue: 0,0:08:32.48,0:08:33.16,Cap,,0,0,0,,{\c&H3AA4F0&}Always{\c&HF0EAE8&} log the error so bugs never hide
+Dialogue: 0,0:08:33.16,0:08:33.50,Cap,,0,0,0,,Always {\c&H3AA4F0&}log{\c&HF0EAE8&} the error so bugs never hide
+Dialogue: 0,0:08:33.50,0:08:33.70,Cap,,0,0,0,,Always log {\c&H3AA4F0&}the{\c&HF0EAE8&} error so bugs never hide
+Dialogue: 0,0:08:33.70,0:08:34.04,Cap,,0,0,0,,Always log the {\c&H3AA4F0&}error{\c&HF0EAE8&} so bugs never hide
+Dialogue: 0,0:08:34.04,0:08:34.36,Cap,,0,0,0,,Always log the error {\c&H3AA4F0&}so{\c&HF0EAE8&} bugs never hide
+Dialogue: 0,0:08:34.36,0:08:34.84,Cap,,0,0,0,,Always log the error so {\c&H3AA4F0&}bugs{\c&HF0EAE8&} never hide
+Dialogue: 0,0:08:34.84,0:08:35.26,Cap,,0,0,0,,Always log the error so bugs {\c&H3AA4F0&}never{\c&HF0EAE8&} hide
+Dialogue: 0,0:08:35.26,0:08:35.88,Cap,,0,0,0,,Always log the error so bugs never {\c&H3AA4F0&}hide{\c&HF0EAE8&}
+Dialogue: 0,0:08:35.65,0:08:36.79,Cap,,0,0,0,,{\c&H3AA4F0&}silently.{\c&HF0EAE8&}
+Dialogue: 0,0:08:38.14,0:08:38.59,Cap,,0,0,0,,{\c&H3AA4F0&}Now{\c&HF0EAE8&} let's step into intermediate and advanced Python
+Dialogue: 0,0:08:38.59,0:08:38.97,Cap,,0,0,0,,Now {\c&H3AA4F0&}let's{\c&HF0EAE8&} step into intermediate and advanced Python
+Dialogue: 0,0:08:38.97,0:08:39.30,Cap,,0,0,0,,Now let's {\c&H3AA4F0&}step{\c&HF0EAE8&} into intermediate and advanced Python
+Dialogue: 0,0:08:39.30,0:08:39.69,Cap,,0,0,0,,Now let's step {\c&H3AA4F0&}into{\c&HF0EAE8&} intermediate and advanced Python
+Dialogue: 0,0:08:39.69,0:08:40.47,Cap,,0,0,0,,Now let's step into {\c&H3AA4F0&}intermediate{\c&HF0EAE8&} and advanced Python
+Dialogue: 0,0:08:40.47,0:08:40.72,Cap,,0,0,0,,Now let's step into intermediate {\c&H3AA4F0&}and{\c&HF0EAE8&} advanced Python
+Dialogue: 0,0:08:40.72,0:08:41.32,Cap,,0,0,0,,Now let's step into intermediate and {\c&H3AA4F0&}advanced{\c&HF0EAE8&} Python
+Dialogue: 0,0:08:41.32,0:08:42.08,Cap,,0,0,0,,Now let's step into intermediate and advanced {\c&H3AA4F0&}Python{\c&HF0EAE8&}
+Dialogue: 0,0:08:41.84,0:08:42.48,Cap,,0,0,0,,{\c&H3AA4F0&}patterns{\c&HF0EAE8&} that real AI engineers use every day.
+Dialogue: 0,0:08:42.48,0:08:42.77,Cap,,0,0,0,,patterns {\c&H3AA4F0&}that{\c&HF0EAE8&} real AI engineers use every day.
+Dialogue: 0,0:08:42.77,0:08:43.19,Cap,,0,0,0,,patterns that {\c&H3AA4F0&}real{\c&HF0EAE8&} AI engineers use every day.
+Dialogue: 0,0:08:43.19,0:08:43.73,Cap,,0,0,0,,patterns that real {\c&H3AA4F0&}AI{\c&HF0EAE8&} engineers use every day.
+Dialogue: 0,0:08:43.73,0:08:44.48,Cap,,0,0,0,,patterns that real AI {\c&H3AA4F0&}engineers{\c&HF0EAE8&} use every day.
+Dialogue: 0,0:08:44.48,0:08:44.83,Cap,,0,0,0,,patterns that real AI engineers {\c&H3AA4F0&}use{\c&HF0EAE8&} every day.
+Dialogue: 0,0:08:44.83,0:08:45.23,Cap,,0,0,0,,patterns that real AI engineers use {\c&H3AA4F0&}every{\c&HF0EAE8&} day.
+Dialogue: 0,0:08:45.23,0:08:45.84,Cap,,0,0,0,,patterns that real AI engineers use every {\c&H3AA4F0&}day.{\c&HF0EAE8&}
+Dialogue: 0,0:08:46.45,0:08:47.27,Cap,,0,0,0,,{\c&H3AA4F0&}First,{\c&HF0EAE8&} generators. A normal function builds the entire
+Dialogue: 0,0:08:47.27,0:08:48.65,Cap,,0,0,0,,First, {\c&H3AA4F0&}generators.{\c&HF0EAE8&} A normal function builds the entire
+Dialogue: 0,0:08:48.65,0:08:48.85,Cap,,0,0,0,,First, generators. {\c&H3AA4F0&}A{\c&HF0EAE8&} normal function builds the entire
+Dialogue: 0,0:08:48.85,0:08:49.35,Cap,,0,0,0,,First, generators. A {\c&H3AA4F0&}normal{\c&HF0EAE8&} function builds the entire
+Dialogue: 0,0:08:49.35,0:08:49.94,Cap,,0,0,0,,First, generators. A normal {\c&H3AA4F0&}function{\c&HF0EAE8&} builds the entire
+Dialogue: 0,0:08:49.94,0:08:50.30,Cap,,0,0,0,,First, generators. A normal function {\c&H3AA4F0&}builds{\c&HF0EAE8&} the entire
+Dialogue: 0,0:08:50.30,0:08:50.46,Cap,,0,0,0,,First, generators. A normal function builds {\c&H3AA4F0&}the{\c&HF0EAE8&} entire
+Dialogue: 0,0:08:50.46,0:08:51.25,Cap,,0,0,0,,First, generators. A normal function builds the {\c&H3AA4F0&}entire{\c&HF0EAE8&}
+Dialogue: 0,0:08:51.01,0:08:51.37,Cap,,0,0,0,,{\c&H3AA4F0&}list{\c&HF0EAE8&} in memory at once.
+Dialogue: 0,0:08:51.37,0:08:51.57,Cap,,0,0,0,,list {\c&H3AA4F0&}in{\c&HF0EAE8&} memory at once.
+Dialogue: 0,0:08:51.57,0:08:52.08,Cap,,0,0,0,,list in {\c&H3AA4F0&}memory{\c&HF0EAE8&} at once.
+Dialogue: 0,0:08:52.08,0:08:52.30,Cap,,0,0,0,,list in memory {\c&H3AA4F0&}at{\c&HF0EAE8&} once.
+Dialogue: 0,0:08:52.30,0:08:53.15,Cap,,0,0,0,,list in memory at {\c&H3AA4F0&}once.{\c&HF0EAE8&}
+Dialogue: 0,0:08:53.39,0:08:53.69,Cap,,0,0,0,,{\c&H3AA4F0&}If{\c&HF0EAE8&} you have one million tickets,
+Dialogue: 0,0:08:53.69,0:08:53.88,Cap,,0,0,0,,If {\c&H3AA4F0&}you{\c&HF0EAE8&} have one million tickets,
+Dialogue: 0,0:08:53.88,0:08:54.12,Cap,,0,0,0,,If you {\c&H3AA4F0&}have{\c&HF0EAE8&} one million tickets,
+Dialogue: 0,0:08:54.12,0:08:54.43,Cap,,0,0,0,,If you have {\c&H3AA4F0&}one{\c&HF0EAE8&} million tickets,
+Dialogue: 0,0:08:54.43,0:08:54.82,Cap,,0,0,0,,If you have one {\c&H3AA4F0&}million{\c&HF0EAE8&} tickets,
+Dialogue: 0,0:08:54.82,0:08:55.62,Cap,,0,0,0,,If you have one million {\c&H3AA4F0&}tickets,{\c&HF0EAE8&}
+Dialogue: 0,0:08:55.57,0:08:55.90,Cap,,0,0,0,,{\c&H3AA4F0&}RAM{\c&HF0EAE8&} runs out.
+Dialogue: 0,0:08:55.90,0:08:56.25,Cap,,0,0,0,,RAM {\c&H3AA4F0&}runs{\c&HF0EAE8&} out.
+Dialogue: 0,0:08:56.25,0:08:56.90,Cap,,0,0,0,,RAM runs {\c&H3AA4F0&}out.{\c&HF0EAE8&}
+Dialogue: 0,0:08:57.50,0:08:57.71,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} generator uses yield to produce one ticket
+Dialogue: 0,0:08:57.71,0:08:58.43,Cap,,0,0,0,,A {\c&H3AA4F0&}generator{\c&HF0EAE8&} uses yield to produce one ticket
+Dialogue: 0,0:08:58.43,0:08:58.94,Cap,,0,0,0,,A generator {\c&H3AA4F0&}uses{\c&HF0EAE8&} yield to produce one ticket
+Dialogue: 0,0:08:58.94,0:08:59.30,Cap,,0,0,0,,A generator uses {\c&H3AA4F0&}yield{\c&HF0EAE8&} to produce one ticket
+Dialogue: 0,0:08:59.30,0:08:59.43,Cap,,0,0,0,,A generator uses yield {\c&H3AA4F0&}to{\c&HF0EAE8&} produce one ticket
+Dialogue: 0,0:08:59.43,0:08:59.94,Cap,,0,0,0,,A generator uses yield to {\c&H3AA4F0&}produce{\c&HF0EAE8&} one ticket
+Dialogue: 0,0:08:59.94,0:09:00.26,Cap,,0,0,0,,A generator uses yield to produce {\c&H3AA4F0&}one{\c&HF0EAE8&} ticket
+Dialogue: 0,0:09:00.26,0:09:00.90,Cap,,0,0,0,,A generator uses yield to produce one {\c&H3AA4F0&}ticket{\c&HF0EAE8&}
+Dialogue: 0,0:09:00.66,0:09:00.86,Cap,,0,0,0,,{\c&H3AA4F0&}at{\c&HF0EAE8&} a time, only when asked.
+Dialogue: 0,0:09:00.86,0:09:00.93,Cap,,0,0,0,,at {\c&H3AA4F0&}a{\c&HF0EAE8&} time, only when asked.
+Dialogue: 0,0:09:00.93,0:09:01.57,Cap,,0,0,0,,at a {\c&H3AA4F0&}time,{\c&HF0EAE8&} only when asked.
+Dialogue: 0,0:09:01.57,0:09:02.02,Cap,,0,0,0,,at a time, {\c&H3AA4F0&}only{\c&HF0EAE8&} when asked.
+Dialogue: 0,0:09:02.02,0:09:02.33,Cap,,0,0,0,,at a time, only {\c&H3AA4F0&}when{\c&HF0EAE8&} asked.
+Dialogue: 0,0:09:02.33,0:09:03.11,Cap,,0,0,0,,at a time, only when {\c&H3AA4F0&}asked.{\c&HF0EAE8&}
+Dialogue: 0,0:09:03.34,0:09:03.83,Cap,,0,0,0,,{\c&H3AA4F0&}Huge{\c&HF0EAE8&} datasets fit in tiny memory.
+Dialogue: 0,0:09:03.83,0:09:04.62,Cap,,0,0,0,,Huge {\c&H3AA4F0&}datasets{\c&HF0EAE8&} fit in tiny memory.
+Dialogue: 0,0:09:04.62,0:09:04.88,Cap,,0,0,0,,Huge datasets {\c&H3AA4F0&}fit{\c&HF0EAE8&} in tiny memory.
+Dialogue: 0,0:09:04.88,0:09:05.05,Cap,,0,0,0,,Huge datasets fit {\c&H3AA4F0&}in{\c&HF0EAE8&} tiny memory.
+Dialogue: 0,0:09:05.05,0:09:05.48,Cap,,0,0,0,,Huge datasets fit in {\c&H3AA4F0&}tiny{\c&HF0EAE8&} memory.
+Dialogue: 0,0:09:05.48,0:09:06.34,Cap,,0,0,0,,Huge datasets fit in tiny {\c&H3AA4F0&}memory.{\c&HF0EAE8&}
+Dialogue: 0,0:09:06.95,0:09:07.81,Cap,,0,0,0,,{\c&H3AA4F0&}Second,{\c&HF0EAE8&} decorators. A decorator wraps a function to
+Dialogue: 0,0:09:07.81,0:09:09.30,Cap,,0,0,0,,Second, {\c&H3AA4F0&}decorators.{\c&HF0EAE8&} A decorator wraps a function to
+Dialogue: 0,0:09:09.30,0:09:09.51,Cap,,0,0,0,,Second, decorators. {\c&H3AA4F0&}A{\c&HF0EAE8&} decorator wraps a function to
+Dialogue: 0,0:09:09.51,0:09:10.26,Cap,,0,0,0,,Second, decorators. A {\c&H3AA4F0&}decorator{\c&HF0EAE8&} wraps a function to
+Dialogue: 0,0:09:10.26,0:09:10.64,Cap,,0,0,0,,Second, decorators. A decorator {\c&H3AA4F0&}wraps{\c&HF0EAE8&} a function to
+Dialogue: 0,0:09:10.64,0:09:10.72,Cap,,0,0,0,,Second, decorators. A decorator wraps {\c&H3AA4F0&}a{\c&HF0EAE8&} function to
+Dialogue: 0,0:09:10.72,0:09:11.38,Cap,,0,0,0,,Second, decorators. A decorator wraps a {\c&H3AA4F0&}function{\c&HF0EAE8&} to
+Dialogue: 0,0:09:11.38,0:09:11.78,Cap,,0,0,0,,Second, decorators. A decorator wraps a function {\c&H3AA4F0&}to{\c&HF0EAE8&}
+Dialogue: 0,0:09:11.55,0:09:11.87,Cap,,0,0,0,,{\c&H3AA4F0&}add{\c&HF0EAE8&} extra behavior without changing its core code.
+Dialogue: 0,0:09:11.87,0:09:12.33,Cap,,0,0,0,,add {\c&H3AA4F0&}extra{\c&HF0EAE8&} behavior without changing its core code.
+Dialogue: 0,0:09:12.33,0:09:13.13,Cap,,0,0,0,,add extra {\c&H3AA4F0&}behavior{\c&HF0EAE8&} without changing its core code.
+Dialogue: 0,0:09:13.13,0:09:13.69,Cap,,0,0,0,,add extra behavior {\c&H3AA4F0&}without{\c&HF0EAE8&} changing its core code.
+Dialogue: 0,0:09:13.69,0:09:14.26,Cap,,0,0,0,,add extra behavior without {\c&H3AA4F0&}changing{\c&HF0EAE8&} its core code.
+Dialogue: 0,0:09:14.26,0:09:14.47,Cap,,0,0,0,,add extra behavior without changing {\c&H3AA4F0&}its{\c&HF0EAE8&} core code.
+Dialogue: 0,0:09:14.47,0:09:14.78,Cap,,0,0,0,,add extra behavior without changing its {\c&H3AA4F0&}core{\c&HF0EAE8&} code.
+Dialogue: 0,0:09:14.78,0:09:15.48,Cap,,0,0,0,,add extra behavior without changing its core {\c&H3AA4F0&}code.{\c&HF0EAE8&}
+Dialogue: 0,0:09:16.09,0:09:16.42,Cap,,0,0,0,,{\c&H3AA4F0&}For{\c&HF0EAE8&} example, a timer decorator measures latency on
+Dialogue: 0,0:09:16.42,0:09:17.36,Cap,,0,0,0,,For {\c&H3AA4F0&}example,{\c&HF0EAE8&} a timer decorator measures latency on
+Dialogue: 0,0:09:17.36,0:09:17.50,Cap,,0,0,0,,For example, {\c&H3AA4F0&}a{\c&HF0EAE8&} timer decorator measures latency on
+Dialogue: 0,0:09:17.50,0:09:18.02,Cap,,0,0,0,,For example, a {\c&H3AA4F0&}timer{\c&HF0EAE8&} decorator measures latency on
+Dialogue: 0,0:09:18.02,0:09:18.60,Cap,,0,0,0,,For example, a timer {\c&H3AA4F0&}decorator{\c&HF0EAE8&} measures latency on
+Dialogue: 0,0:09:18.60,0:09:19.15,Cap,,0,0,0,,For example, a timer decorator {\c&H3AA4F0&}measures{\c&HF0EAE8&} latency on
+Dialogue: 0,0:09:19.15,0:09:19.88,Cap,,0,0,0,,For example, a timer decorator measures {\c&H3AA4F0&}latency{\c&HF0EAE8&} on
+Dialogue: 0,0:09:19.88,0:09:20.42,Cap,,0,0,0,,For example, a timer decorator measures latency {\c&H3AA4F0&}on{\c&HF0EAE8&}
+Dialogue: 0,0:09:20.18,0:09:20.70,Cap,,0,0,0,,{\c&H3AA4F0&}every{\c&HF0EAE8&} LLM call, and a retry decorator automatically
+Dialogue: 0,0:09:20.70,0:09:21.52,Cap,,0,0,0,,every {\c&H3AA4F0&}LLM{\c&HF0EAE8&} call, and a retry decorator automatically
+Dialogue: 0,0:09:21.52,0:09:22.24,Cap,,0,0,0,,every LLM {\c&H3AA4F0&}call,{\c&HF0EAE8&} and a retry decorator automatically
+Dialogue: 0,0:09:22.24,0:09:22.53,Cap,,0,0,0,,every LLM call, {\c&H3AA4F0&}and{\c&HF0EAE8&} a retry decorator automatically
+Dialogue: 0,0:09:22.53,0:09:22.59,Cap,,0,0,0,,every LLM call, and {\c&H3AA4F0&}a{\c&HF0EAE8&} retry decorator automatically
+Dialogue: 0,0:09:22.59,0:09:23.18,Cap,,0,0,0,,every LLM call, and a {\c&H3AA4F0&}retry{\c&HF0EAE8&} decorator automatically
+Dialogue: 0,0:09:23.18,0:09:23.97,Cap,,0,0,0,,every LLM call, and a retry {\c&H3AA4F0&}decorator{\c&HF0EAE8&} automatically
+Dialogue: 0,0:09:23.97,0:09:25.09,Cap,,0,0,0,,every LLM call, and a retry decorator {\c&H3AA4F0&}automatically{\c&HF0EAE8&}
+Dialogue: 0,0:09:24.85,0:09:25.52,Cap,,0,0,0,,{\c&H3AA4F0&}retries{\c&HF0EAE8&} when an API times out.
+Dialogue: 0,0:09:25.52,0:09:25.74,Cap,,0,0,0,,retries {\c&H3AA4F0&}when{\c&HF0EAE8&} an API times out.
+Dialogue: 0,0:09:25.74,0:09:25.97,Cap,,0,0,0,,retries when {\c&H3AA4F0&}an{\c&HF0EAE8&} API times out.
+Dialogue: 0,0:09:25.97,0:09:26.71,Cap,,0,0,0,,retries when an {\c&H3AA4F0&}API{\c&HF0EAE8&} times out.
+Dialogue: 0,0:09:26.71,0:09:27.18,Cap,,0,0,0,,retries when an API {\c&H3AA4F0&}times{\c&HF0EAE8&} out.
+Dialogue: 0,0:09:27.18,0:09:27.86,Cap,,0,0,0,,retries when an API times {\c&H3AA4F0&}out.{\c&HF0EAE8&}
+Dialogue: 0,0:09:28.46,0:09:28.74,Cap,,0,0,0,,{\c&H3AA4F0&}In{\c&HF0EAE8&} FastAPI and pytest,
+Dialogue: 0,0:09:28.74,0:09:29.89,Cap,,0,0,0,,In {\c&H3AA4F0&}FastAPI{\c&HF0EAE8&} and pytest,
+Dialogue: 0,0:09:29.89,0:09:30.08,Cap,,0,0,0,,In FastAPI {\c&H3AA4F0&}and{\c&HF0EAE8&} pytest,
+Dialogue: 0,0:09:30.08,0:09:31.02,Cap,,0,0,0,,In FastAPI and {\c&H3AA4F0&}pytest,{\c&HF0EAE8&}
+Dialogue: 0,0:09:30.94,0:09:31.85,Cap,,0,0,0,,{\c&H3AA4F0&}decorators{\c&HF0EAE8&} like @app.get and @pytest.fixture are everywhere.
+Dialogue: 0,0:09:31.85,0:09:32.14,Cap,,0,0,0,,decorators {\c&H3AA4F0&}like{\c&HF0EAE8&} @app.get and @pytest.fixture are everywhere.
+Dialogue: 0,0:09:32.14,0:09:33.31,Cap,,0,0,0,,decorators like {\c&H3AA4F0&}@app.get{\c&HF0EAE8&} and @pytest.fixture are everywhere.
+Dialogue: 0,0:09:33.31,0:09:33.53,Cap,,0,0,0,,decorators like @app.get {\c&H3AA4F0&}and{\c&HF0EAE8&} @pytest.fixture are everywhere.
+Dialogue: 0,0:09:33.53,0:09:35.26,Cap,,0,0,0,,decorators like @app.get and {\c&H3AA4F0&}@pytest.fixture{\c&HF0EAE8&} are everywhere.
+Dialogue: 0,0:09:35.26,0:09:35.49,Cap,,0,0,0,,decorators like @app.get and @pytest.fixture {\c&H3AA4F0&}are{\c&HF0EAE8&} everywhere.
+Dialogue: 0,0:09:35.49,0:09:36.51,Cap,,0,0,0,,decorators like @app.get and @pytest.fixture are {\c&H3AA4F0&}everywhere.{\c&HF0EAE8&}
+Dialogue: 0,0:09:37.83,0:09:38.30,Cap,,0,0,0,,{\c&H3AA4F0&}Now{\c&HF0EAE8&} advanced concurrency. Why do AI apps feel
+Dialogue: 0,0:09:38.30,0:09:38.99,Cap,,0,0,0,,Now {\c&H3AA4F0&}advanced{\c&HF0EAE8&} concurrency. Why do AI apps feel
+Dialogue: 0,0:09:38.99,0:09:40.38,Cap,,0,0,0,,Now advanced {\c&H3AA4F0&}concurrency.{\c&HF0EAE8&} Why do AI apps feel
+Dialogue: 0,0:09:40.38,0:09:40.81,Cap,,0,0,0,,Now advanced concurrency. {\c&H3AA4F0&}Why{\c&HF0EAE8&} do AI apps feel
+Dialogue: 0,0:09:40.81,0:09:41.13,Cap,,0,0,0,,Now advanced concurrency. Why {\c&H3AA4F0&}do{\c&HF0EAE8&} AI apps feel
+Dialogue: 0,0:09:41.13,0:09:41.77,Cap,,0,0,0,,Now advanced concurrency. Why do {\c&H3AA4F0&}AI{\c&HF0EAE8&} apps feel
+Dialogue: 0,0:09:41.77,0:09:42.14,Cap,,0,0,0,,Now advanced concurrency. Why do AI {\c&H3AA4F0&}apps{\c&HF0EAE8&} feel
+Dialogue: 0,0:09:42.14,0:09:42.71,Cap,,0,0,0,,Now advanced concurrency. Why do AI apps {\c&H3AA4F0&}feel{\c&HF0EAE8&}
+Dialogue: 0,0:09:42.48,0:09:42.91,Cap,,0,0,0,,{\c&H3AA4F0&}slow{\c&HF0EAE8&} if you run requests one by one?
+Dialogue: 0,0:09:42.91,0:09:43.12,Cap,,0,0,0,,slow {\c&H3AA4F0&}if{\c&HF0EAE8&} you run requests one by one?
+Dialogue: 0,0:09:43.12,0:09:43.24,Cap,,0,0,0,,slow if {\c&H3AA4F0&}you{\c&HF0EAE8&} run requests one by one?
+Dialogue: 0,0:09:43.24,0:09:43.57,Cap,,0,0,0,,slow if you {\c&H3AA4F0&}run{\c&HF0EAE8&} requests one by one?
+Dialogue: 0,0:09:43.57,0:09:44.20,Cap,,0,0,0,,slow if you run {\c&H3AA4F0&}requests{\c&HF0EAE8&} one by one?
+Dialogue: 0,0:09:44.20,0:09:44.52,Cap,,0,0,0,,slow if you run requests {\c&H3AA4F0&}one{\c&HF0EAE8&} by one?
+Dialogue: 0,0:09:44.52,0:09:44.74,Cap,,0,0,0,,slow if you run requests one {\c&H3AA4F0&}by{\c&HF0EAE8&} one?
+Dialogue: 0,0:09:44.74,0:09:45.37,Cap,,0,0,0,,slow if you run requests one by {\c&H3AA4F0&}one?{\c&HF0EAE8&}
+Dialogue: 0,0:09:45.97,0:09:46.62,Cap,,0,0,0,,{\c&H3AA4F0&}Imagine{\c&HF0EAE8&} calling an LLM API five times,
+Dialogue: 0,0:09:46.62,0:09:47.09,Cap,,0,0,0,,Imagine {\c&H3AA4F0&}calling{\c&HF0EAE8&} an LLM API five times,
+Dialogue: 0,0:09:47.09,0:09:47.26,Cap,,0,0,0,,Imagine calling {\c&H3AA4F0&}an{\c&HF0EAE8&} LLM API five times,
+Dialogue: 0,0:09:47.26,0:09:48.01,Cap,,0,0,0,,Imagine calling an {\c&H3AA4F0&}LLM{\c&HF0EAE8&} API five times,
+Dialogue: 0,0:09:48.01,0:09:48.52,Cap,,0,0,0,,Imagine calling an LLM {\c&H3AA4F0&}API{\c&HF0EAE8&} five times,
+Dialogue: 0,0:09:48.52,0:09:48.94,Cap,,0,0,0,,Imagine calling an LLM API {\c&H3AA4F0&}five{\c&HF0EAE8&} times,
+Dialogue: 0,0:09:48.94,0:09:49.73,Cap,,0,0,0,,Imagine calling an LLM API five {\c&H3AA4F0&}times,{\c&HF0EAE8&}
+Dialogue: 0,0:09:49.68,0:09:49.97,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} each call takes two seconds.
+Dialogue: 0,0:09:49.97,0:09:50.25,Cap,,0,0,0,,and {\c&H3AA4F0&}each{\c&HF0EAE8&} call takes two seconds.
+Dialogue: 0,0:09:50.25,0:09:50.58,Cap,,0,0,0,,and each {\c&H3AA4F0&}call{\c&HF0EAE8&} takes two seconds.
+Dialogue: 0,0:09:50.58,0:09:51.00,Cap,,0,0,0,,and each call {\c&H3AA4F0&}takes{\c&HF0EAE8&} two seconds.
+Dialogue: 0,0:09:51.00,0:09:51.15,Cap,,0,0,0,,and each call takes {\c&H3AA4F0&}two{\c&HF0EAE8&} seconds.
+Dialogue: 0,0:09:51.15,0:09:52.09,Cap,,0,0,0,,and each call takes two {\c&H3AA4F0&}seconds.{\c&HF0EAE8&}
+Dialogue: 0,0:09:52.32,0:09:52.74,Cap,,0,0,0,,{\c&H3AA4F0&}One{\c&HF0EAE8&} after another, that takes ten seconds of
+Dialogue: 0,0:09:52.74,0:09:53.17,Cap,,0,0,0,,One {\c&H3AA4F0&}after{\c&HF0EAE8&} another, that takes ten seconds of
+Dialogue: 0,0:09:53.17,0:09:53.96,Cap,,0,0,0,,One after {\c&H3AA4F0&}another,{\c&HF0EAE8&} that takes ten seconds of
+Dialogue: 0,0:09:53.96,0:09:54.21,Cap,,0,0,0,,One after another, {\c&H3AA4F0&}that{\c&HF0EAE8&} takes ten seconds of
+Dialogue: 0,0:09:54.21,0:09:54.60,Cap,,0,0,0,,One after another, that {\c&H3AA4F0&}takes{\c&HF0EAE8&} ten seconds of
+Dialogue: 0,0:09:54.60,0:09:54.93,Cap,,0,0,0,,One after another, that takes {\c&H3AA4F0&}ten{\c&HF0EAE8&} seconds of
+Dialogue: 0,0:09:54.93,0:09:55.47,Cap,,0,0,0,,One after another, that takes ten {\c&H3AA4F0&}seconds{\c&HF0EAE8&} of
+Dialogue: 0,0:09:55.47,0:09:55.89,Cap,,0,0,0,,One after another, that takes ten seconds {\c&H3AA4F0&}of{\c&HF0EAE8&}
+Dialogue: 0,0:09:55.65,0:09:56.49,Cap,,0,0,0,,{\c&H3AA4F0&}waiting.{\c&HF0EAE8&}
+Dialogue: 0,0:09:57.08,0:09:57.37,Cap,,0,0,0,,{\c&H3AA4F0&}With{\c&HF0EAE8&} asyncio, async def creates a coroutine,
+Dialogue: 0,0:09:57.37,0:09:58.36,Cap,,0,0,0,,With {\c&H3AA4F0&}asyncio,{\c&HF0EAE8&} async def creates a coroutine,
+Dialogue: 0,0:09:58.36,0:09:58.86,Cap,,0,0,0,,With asyncio, {\c&H3AA4F0&}async{\c&HF0EAE8&} def creates a coroutine,
+Dialogue: 0,0:09:58.86,0:09:59.41,Cap,,0,0,0,,With asyncio, async {\c&H3AA4F0&}def{\c&HF0EAE8&} creates a coroutine,
+Dialogue: 0,0:09:59.41,0:09:59.92,Cap,,0,0,0,,With asyncio, async def {\c&H3AA4F0&}creates{\c&HF0EAE8&} a coroutine,
+Dialogue: 0,0:09:59.92,0:10:00.01,Cap,,0,0,0,,With asyncio, async def creates {\c&H3AA4F0&}a{\c&HF0EAE8&} coroutine,
+Dialogue: 0,0:10:00.01,0:10:00.97,Cap,,0,0,0,,With asyncio, async def creates a {\c&H3AA4F0&}coroutine,{\c&HF0EAE8&}
+Dialogue: 0,0:10:00.88,0:10:01.16,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} await pauses while the network responds so
+Dialogue: 0,0:10:01.16,0:10:01.54,Cap,,0,0,0,,and {\c&H3AA4F0&}await{\c&HF0EAE8&} pauses while the network responds so
+Dialogue: 0,0:10:01.54,0:10:02.13,Cap,,0,0,0,,and await {\c&H3AA4F0&}pauses{\c&HF0EAE8&} while the network responds so
+Dialogue: 0,0:10:02.13,0:10:02.48,Cap,,0,0,0,,and await pauses {\c&H3AA4F0&}while{\c&HF0EAE8&} the network responds so
+Dialogue: 0,0:10:02.48,0:10:02.61,Cap,,0,0,0,,and await pauses while {\c&H3AA4F0&}the{\c&HF0EAE8&} network responds so
+Dialogue: 0,0:10:02.61,0:10:03.20,Cap,,0,0,0,,and await pauses while the {\c&H3AA4F0&}network{\c&HF0EAE8&} responds so
+Dialogue: 0,0:10:03.20,0:10:03.90,Cap,,0,0,0,,and await pauses while the network {\c&H3AA4F0&}responds{\c&HF0EAE8&} so
+Dialogue: 0,0:10:03.90,0:10:04.42,Cap,,0,0,0,,and await pauses while the network responds {\c&H3AA4F0&}so{\c&HF0EAE8&}
+Dialogue: 0,0:10:04.19,0:10:04.77,Cap,,0,0,0,,{\c&H3AA4F0&}Python{\c&HF0EAE8&} can start the next call.
+Dialogue: 0,0:10:04.77,0:10:05.02,Cap,,0,0,0,,Python {\c&H3AA4F0&}can{\c&HF0EAE8&} start the next call.
+Dialogue: 0,0:10:05.02,0:10:05.48,Cap,,0,0,0,,Python can {\c&H3AA4F0&}start{\c&HF0EAE8&} the next call.
+Dialogue: 0,0:10:05.48,0:10:05.62,Cap,,0,0,0,,Python can start {\c&H3AA4F0&}the{\c&HF0EAE8&} next call.
+Dialogue: 0,0:10:05.62,0:10:06.05,Cap,,0,0,0,,Python can start the {\c&H3AA4F0&}next{\c&HF0EAE8&} call.
+Dialogue: 0,0:10:06.05,0:10:06.73,Cap,,0,0,0,,Python can start the next {\c&H3AA4F0&}call.{\c&HF0EAE8&}
+Dialogue: 0,0:10:07.33,0:10:08.93,Cap,,0,0,0,,{\c&H3AA4F0&}asyncio.gather(){\c&HF0EAE8&} runs all five calls at the same
+Dialogue: 0,0:10:08.93,0:10:09.36,Cap,,0,0,0,,asyncio.gather() {\c&H3AA4F0&}runs{\c&HF0EAE8&} all five calls at the same
+Dialogue: 0,0:10:09.36,0:10:09.64,Cap,,0,0,0,,asyncio.gather() runs {\c&H3AA4F0&}all{\c&HF0EAE8&} five calls at the same
+Dialogue: 0,0:10:09.64,0:10:10.08,Cap,,0,0,0,,asyncio.gather() runs all {\c&H3AA4F0&}five{\c&HF0EAE8&} calls at the same
+Dialogue: 0,0:10:10.08,0:10:10.50,Cap,,0,0,0,,asyncio.gather() runs all five {\c&H3AA4F0&}calls{\c&HF0EAE8&} at the same
+Dialogue: 0,0:10:10.50,0:10:10.68,Cap,,0,0,0,,asyncio.gather() runs all five calls {\c&H3AA4F0&}at{\c&HF0EAE8&} the same
+Dialogue: 0,0:10:10.68,0:10:10.79,Cap,,0,0,0,,asyncio.gather() runs all five calls at {\c&H3AA4F0&}the{\c&HF0EAE8&} same
+Dialogue: 0,0:10:10.79,0:10:11.40,Cap,,0,0,0,,asyncio.gather() runs all five calls at the {\c&H3AA4F0&}same{\c&HF0EAE8&}
+Dialogue: 0,0:10:11.17,0:10:12.11,Cap,,0,0,0,,{\c&H3AA4F0&}time.{\c&HF0EAE8&} Total wait drops from ten seconds to
+Dialogue: 0,0:10:12.11,0:10:12.60,Cap,,0,0,0,,time. {\c&H3AA4F0&}Total{\c&HF0EAE8&} wait drops from ten seconds to
+Dialogue: 0,0:10:12.60,0:10:12.86,Cap,,0,0,0,,time. Total {\c&H3AA4F0&}wait{\c&HF0EAE8&} drops from ten seconds to
+Dialogue: 0,0:10:12.86,0:10:13.36,Cap,,0,0,0,,time. Total wait {\c&H3AA4F0&}drops{\c&HF0EAE8&} from ten seconds to
+Dialogue: 0,0:10:13.36,0:10:13.67,Cap,,0,0,0,,time. Total wait drops {\c&H3AA4F0&}from{\c&HF0EAE8&} ten seconds to
+Dialogue: 0,0:10:13.67,0:10:14.03,Cap,,0,0,0,,time. Total wait drops from {\c&H3AA4F0&}ten{\c&HF0EAE8&} seconds to
+Dialogue: 0,0:10:14.03,0:10:14.60,Cap,,0,0,0,,time. Total wait drops from ten {\c&H3AA4F0&}seconds{\c&HF0EAE8&} to
+Dialogue: 0,0:10:14.60,0:10:15.00,Cap,,0,0,0,,time. Total wait drops from ten seconds {\c&H3AA4F0&}to{\c&HF0EAE8&}
+Dialogue: 0,0:10:14.77,0:10:15.18,Cap,,0,0,0,,{\c&H3AA4F0&}about{\c&HF0EAE8&} two seconds.
+Dialogue: 0,0:10:15.18,0:10:15.31,Cap,,0,0,0,,about {\c&H3AA4F0&}two{\c&HF0EAE8&} seconds.
+Dialogue: 0,0:10:15.31,0:10:16.27,Cap,,0,0,0,,about two {\c&H3AA4F0&}seconds.{\c&HF0EAE8&}
+Dialogue: 0,0:10:16.87,0:10:17.55,Cap,,0,0,0,,{\c&H3AA4F0&}Remember{\c&HF0EAE8&} the rule. Use asyncio or threads for
+Dialogue: 0,0:10:17.55,0:10:17.67,Cap,,0,0,0,,Remember {\c&H3AA4F0&}the{\c&HF0EAE8&} rule. Use asyncio or threads for
+Dialogue: 0,0:10:17.67,0:10:18.61,Cap,,0,0,0,,Remember the {\c&H3AA4F0&}rule.{\c&HF0EAE8&} Use asyncio or threads for
+Dialogue: 0,0:10:18.61,0:10:19.04,Cap,,0,0,0,,Remember the rule. {\c&H3AA4F0&}Use{\c&HF0EAE8&} asyncio or threads for
+Dialogue: 0,0:10:19.04,0:10:19.78,Cap,,0,0,0,,Remember the rule. Use {\c&H3AA4F0&}asyncio{\c&HF0EAE8&} or threads for
+Dialogue: 0,0:10:19.78,0:10:20.00,Cap,,0,0,0,,Remember the rule. Use asyncio {\c&H3AA4F0&}or{\c&HF0EAE8&} threads for
+Dialogue: 0,0:10:20.00,0:10:20.51,Cap,,0,0,0,,Remember the rule. Use asyncio or {\c&H3AA4F0&}threads{\c&HF0EAE8&} for
+Dialogue: 0,0:10:20.51,0:10:21.01,Cap,,0,0,0,,Remember the rule. Use asyncio or threads {\c&H3AA4F0&}for{\c&HF0EAE8&}
+Dialogue: 0,0:10:20.78,0:10:21.20,Cap,,0,0,0,,{\c&H3AA4F0&}I/O{\c&HF0EAE8&} bound waiting, like APIs and databases.
+Dialogue: 0,0:10:21.20,0:10:21.60,Cap,,0,0,0,,I/O {\c&H3AA4F0&}bound{\c&HF0EAE8&} waiting, like APIs and databases.
+Dialogue: 0,0:10:21.60,0:10:22.29,Cap,,0,0,0,,I/O bound {\c&H3AA4F0&}waiting,{\c&HF0EAE8&} like APIs and databases.
+Dialogue: 0,0:10:22.29,0:10:22.68,Cap,,0,0,0,,I/O bound waiting, {\c&H3AA4F0&}like{\c&HF0EAE8&} APIs and databases.
+Dialogue: 0,0:10:22.68,0:10:23.36,Cap,,0,0,0,,I/O bound waiting, like {\c&H3AA4F0&}APIs{\c&HF0EAE8&} and databases.
+Dialogue: 0,0:10:23.36,0:10:23.57,Cap,,0,0,0,,I/O bound waiting, like APIs {\c&H3AA4F0&}and{\c&HF0EAE8&} databases.
+Dialogue: 0,0:10:23.57,0:10:24.76,Cap,,0,0,0,,I/O bound waiting, like APIs and {\c&H3AA4F0&}databases.{\c&HF0EAE8&}
+Dialogue: 0,0:10:25.00,0:10:25.40,Cap,,0,0,0,,{\c&H3AA4F0&}Use{\c&HF0EAE8&} multiprocessing for heavy CPU math.
+Dialogue: 0,0:10:25.40,0:10:26.45,Cap,,0,0,0,,Use {\c&H3AA4F0&}multiprocessing{\c&HF0EAE8&} for heavy CPU math.
+Dialogue: 0,0:10:26.45,0:10:26.64,Cap,,0,0,0,,Use multiprocessing {\c&H3AA4F0&}for{\c&HF0EAE8&} heavy CPU math.
+Dialogue: 0,0:10:26.64,0:10:26.99,Cap,,0,0,0,,Use multiprocessing for {\c&H3AA4F0&}heavy{\c&HF0EAE8&} CPU math.
+Dialogue: 0,0:10:26.99,0:10:27.68,Cap,,0,0,0,,Use multiprocessing for heavy {\c&H3AA4F0&}CPU{\c&HF0EAE8&} math.
+Dialogue: 0,0:10:27.68,0:10:28.40,Cap,,0,0,0,,Use multiprocessing for heavy CPU {\c&H3AA4F0&}math.{\c&HF0EAE8&}
+Dialogue: 0,0:10:29.74,0:10:30.02,Cap,,0,0,0,,{\c&H3AA4F0&}In{\c&HF0EAE8&} production AI, LLMs sometimes return broken JSON
+Dialogue: 0,0:10:30.02,0:10:30.77,Cap,,0,0,0,,In {\c&H3AA4F0&}production{\c&HF0EAE8&} AI, LLMs sometimes return broken JSON
+Dialogue: 0,0:10:30.77,0:10:31.55,Cap,,0,0,0,,In production {\c&H3AA4F0&}AI,{\c&HF0EAE8&} LLMs sometimes return broken JSON
+Dialogue: 0,0:10:31.55,0:10:32.13,Cap,,0,0,0,,In production AI, {\c&H3AA4F0&}LLMs{\c&HF0EAE8&} sometimes return broken JSON
+Dialogue: 0,0:10:32.13,0:10:32.83,Cap,,0,0,0,,In production AI, LLMs {\c&H3AA4F0&}sometimes{\c&HF0EAE8&} return broken JSON
+Dialogue: 0,0:10:32.83,0:10:33.31,Cap,,0,0,0,,In production AI, LLMs sometimes {\c&H3AA4F0&}return{\c&HF0EAE8&} broken JSON
+Dialogue: 0,0:10:33.31,0:10:33.77,Cap,,0,0,0,,In production AI, LLMs sometimes return {\c&H3AA4F0&}broken{\c&HF0EAE8&} JSON
+Dialogue: 0,0:10:33.77,0:10:34.53,Cap,,0,0,0,,In production AI, LLMs sometimes return broken {\c&H3AA4F0&}JSON{\c&HF0EAE8&}
+Dialogue: 0,0:10:34.30,0:10:34.55,Cap,,0,0,0,,{\c&H3AA4F0&}or{\c&HF0EAE8&} missing fields. That is where advanced typing
+Dialogue: 0,0:10:34.55,0:10:34.99,Cap,,0,0,0,,or {\c&H3AA4F0&}missing{\c&HF0EAE8&} fields. That is where advanced typing
+Dialogue: 0,0:10:34.99,0:10:36.06,Cap,,0,0,0,,or missing {\c&H3AA4F0&}fields.{\c&HF0EAE8&} That is where advanced typing
+Dialogue: 0,0:10:36.06,0:10:36.47,Cap,,0,0,0,,or missing fields. {\c&H3AA4F0&}That{\c&HF0EAE8&} is where advanced typing
+Dialogue: 0,0:10:36.47,0:10:36.65,Cap,,0,0,0,,or missing fields. That {\c&H3AA4F0&}is{\c&HF0EAE8&} where advanced typing
+Dialogue: 0,0:10:36.65,0:10:36.94,Cap,,0,0,0,,or missing fields. That is {\c&H3AA4F0&}where{\c&HF0EAE8&} advanced typing
+Dialogue: 0,0:10:36.94,0:10:37.51,Cap,,0,0,0,,or missing fields. That is where {\c&H3AA4F0&}advanced{\c&HF0EAE8&} typing
+Dialogue: 0,0:10:37.51,0:10:38.27,Cap,,0,0,0,,or missing fields. That is where advanced {\c&H3AA4F0&}typing{\c&HF0EAE8&}
+Dialogue: 0,0:10:38.03,0:10:38.26,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} Pydantic shine.
+Dialogue: 0,0:10:38.26,0:10:38.95,Cap,,0,0,0,,and {\c&H3AA4F0&}Pydantic{\c&HF0EAE8&} shine.
+Dialogue: 0,0:10:38.95,0:10:39.70,Cap,,0,0,0,,and Pydantic {\c&H3AA4F0&}shine.{\c&HF0EAE8&}
+Dialogue: 0,0:10:40.28,0:10:40.68,Cap,,0,0,0,,{\c&H3AA4F0&}Type{\c&HF0EAE8&} hints grow up with list of str,
+Dialogue: 0,0:10:40.68,0:10:40.99,Cap,,0,0,0,,Type {\c&H3AA4F0&}hints{\c&HF0EAE8&} grow up with list of str,
+Dialogue: 0,0:10:40.99,0:10:41.34,Cap,,0,0,0,,Type hints {\c&H3AA4F0&}grow{\c&HF0EAE8&} up with list of str,
+Dialogue: 0,0:10:41.34,0:10:41.57,Cap,,0,0,0,,Type hints grow {\c&H3AA4F0&}up{\c&HF0EAE8&} with list of str,
+Dialogue: 0,0:10:41.57,0:10:41.75,Cap,,0,0,0,,Type hints grow up {\c&H3AA4F0&}with{\c&HF0EAE8&} list of str,
+Dialogue: 0,0:10:41.75,0:10:42.06,Cap,,0,0,0,,Type hints grow up with {\c&H3AA4F0&}list{\c&HF0EAE8&} of str,
+Dialogue: 0,0:10:42.06,0:10:42.27,Cap,,0,0,0,,Type hints grow up with list {\c&H3AA4F0&}of{\c&HF0EAE8&} str,
+Dialogue: 0,0:10:42.27,0:10:43.24,Cap,,0,0,0,,Type hints grow up with list of {\c&H3AA4F0&}str,{\c&HF0EAE8&}
+Dialogue: 0,0:10:43.21,0:10:43.53,Cap,,0,0,0,,{\c&H3AA4F0&}dict{\c&HF0EAE8&} of str and Any,
+Dialogue: 0,0:10:43.53,0:10:43.75,Cap,,0,0,0,,dict {\c&H3AA4F0&}of{\c&HF0EAE8&} str and Any,
+Dialogue: 0,0:10:43.75,0:10:44.46,Cap,,0,0,0,,dict of {\c&H3AA4F0&}str{\c&HF0EAE8&} and Any,
+Dialogue: 0,0:10:44.46,0:10:44.71,Cap,,0,0,0,,dict of str {\c&H3AA4F0&}and{\c&HF0EAE8&} Any,
+Dialogue: 0,0:10:44.71,0:10:45.42,Cap,,0,0,0,,dict of str and {\c&H3AA4F0&}Any,{\c&HF0EAE8&}
+Dialogue: 0,0:10:45.35,0:10:46.16,Cap,,0,0,0,,{\c&H3AA4F0&}Optional,{\c&HF0EAE8&} and Union.
+Dialogue: 0,0:10:46.16,0:10:46.48,Cap,,0,0,0,,Optional, {\c&H3AA4F0&}and{\c&HF0EAE8&} Union.
+Dialogue: 0,0:10:46.48,0:10:47.28,Cap,,0,0,0,,Optional, and {\c&H3AA4F0&}Union.{\c&HF0EAE8&}
+Dialogue: 0,0:10:47.88,0:10:48.08,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} Pydantic BaseModel checks real data at runtime,
+Dialogue: 0,0:10:48.08,0:10:48.89,Cap,,0,0,0,,A {\c&H3AA4F0&}Pydantic{\c&HF0EAE8&} BaseModel checks real data at runtime,
+Dialogue: 0,0:10:48.89,0:10:49.63,Cap,,0,0,0,,A Pydantic {\c&H3AA4F0&}BaseModel{\c&HF0EAE8&} checks real data at runtime,
+Dialogue: 0,0:10:49.63,0:10:50.08,Cap,,0,0,0,,A Pydantic BaseModel {\c&H3AA4F0&}checks{\c&HF0EAE8&} real data at runtime,
+Dialogue: 0,0:10:50.08,0:10:50.44,Cap,,0,0,0,,A Pydantic BaseModel checks {\c&H3AA4F0&}real{\c&HF0EAE8&} data at runtime,
+Dialogue: 0,0:10:50.44,0:10:50.87,Cap,,0,0,0,,A Pydantic BaseModel checks real {\c&H3AA4F0&}data{\c&HF0EAE8&} at runtime,
+Dialogue: 0,0:10:50.87,0:10:51.14,Cap,,0,0,0,,A Pydantic BaseModel checks real data {\c&H3AA4F0&}at{\c&HF0EAE8&} runtime,
+Dialogue: 0,0:10:51.14,0:10:52.10,Cap,,0,0,0,,A Pydantic BaseModel checks real data at {\c&H3AA4F0&}runtime,{\c&HF0EAE8&}
+Dialogue: 0,0:10:52.02,0:10:52.39,Cap,,0,0,0,,{\c&H3AA4F0&}not{\c&HF0EAE8&} just in your editor.
+Dialogue: 0,0:10:52.39,0:10:52.81,Cap,,0,0,0,,not {\c&H3AA4F0&}just{\c&HF0EAE8&} in your editor.
+Dialogue: 0,0:10:52.81,0:10:52.95,Cap,,0,0,0,,not just {\c&H3AA4F0&}in{\c&HF0EAE8&} your editor.
+Dialogue: 0,0:10:52.95,0:10:53.27,Cap,,0,0,0,,not just in {\c&H3AA4F0&}your{\c&HF0EAE8&} editor.
+Dialogue: 0,0:10:53.27,0:10:54.10,Cap,,0,0,0,,not just in your {\c&H3AA4F0&}editor.{\c&HF0EAE8&}
+Dialogue: 0,0:10:54.70,0:10:54.95,Cap,,0,0,0,,{\c&H3AA4F0&}If{\c&HF0EAE8&} the LLM returns a string instead of
+Dialogue: 0,0:10:54.95,0:10:55.18,Cap,,0,0,0,,If {\c&H3AA4F0&}the{\c&HF0EAE8&} LLM returns a string instead of
+Dialogue: 0,0:10:55.18,0:10:56.17,Cap,,0,0,0,,If the {\c&H3AA4F0&}LLM{\c&HF0EAE8&} returns a string instead of
+Dialogue: 0,0:10:56.17,0:10:56.71,Cap,,0,0,0,,If the LLM {\c&H3AA4F0&}returns{\c&HF0EAE8&} a string instead of
+Dialogue: 0,0:10:56.71,0:10:56.81,Cap,,0,0,0,,If the LLM returns {\c&H3AA4F0&}a{\c&HF0EAE8&} string instead of
+Dialogue: 0,0:10:56.81,0:10:57.25,Cap,,0,0,0,,If the LLM returns a {\c&H3AA4F0&}string{\c&HF0EAE8&} instead of
+Dialogue: 0,0:10:57.25,0:10:57.71,Cap,,0,0,0,,If the LLM returns a string {\c&H3AA4F0&}instead{\c&HF0EAE8&} of
+Dialogue: 0,0:10:57.71,0:10:58.12,Cap,,0,0,0,,If the LLM returns a string instead {\c&H3AA4F0&}of{\c&HF0EAE8&}
+Dialogue: 0,0:10:57.88,0:10:57.93,Cap,,0,0,0,,{\c&H3AA4F0&}a{\c&HF0EAE8&} float for confidence,
+Dialogue: 0,0:10:57.93,0:10:58.37,Cap,,0,0,0,,a {\c&H3AA4F0&}float{\c&HF0EAE8&} for confidence,
+Dialogue: 0,0:10:58.37,0:10:58.57,Cap,,0,0,0,,a float {\c&H3AA4F0&}for{\c&HF0EAE8&} confidence,
+Dialogue: 0,0:10:58.57,0:10:59.68,Cap,,0,0,0,,a float for {\c&H3AA4F0&}confidence,{\c&HF0EAE8&}
+Dialogue: 0,0:10:59.62,0:10:59.85,Cap,,0,0,0,,{\c&H3AA4F0&}or{\c&HF0EAE8&} forgets cited ids,
+Dialogue: 0,0:10:59.85,0:11:00.42,Cap,,0,0,0,,or {\c&H3AA4F0&}forgets{\c&HF0EAE8&} cited ids,
+Dialogue: 0,0:11:00.42,0:11:00.95,Cap,,0,0,0,,or forgets {\c&H3AA4F0&}cited{\c&HF0EAE8&} ids,
+Dialogue: 0,0:11:00.95,0:11:01.78,Cap,,0,0,0,,or forgets cited {\c&H3AA4F0&}ids,{\c&HF0EAE8&}
+Dialogue: 0,0:11:01.85,0:11:02.60,Cap,,0,0,0,,{\c&H3AA4F0&}Pydantic{\c&HF0EAE8&} rejects it immediately with a clear error
+Dialogue: 0,0:11:02.60,0:11:03.18,Cap,,0,0,0,,Pydantic {\c&H3AA4F0&}rejects{\c&HF0EAE8&} it immediately with a clear error
+Dialogue: 0,0:11:03.18,0:11:03.42,Cap,,0,0,0,,Pydantic rejects {\c&H3AA4F0&}it{\c&HF0EAE8&} immediately with a clear error
+Dialogue: 0,0:11:03.42,0:11:04.24,Cap,,0,0,0,,Pydantic rejects it {\c&H3AA4F0&}immediately{\c&HF0EAE8&} with a clear error
+Dialogue: 0,0:11:04.24,0:11:04.46,Cap,,0,0,0,,Pydantic rejects it immediately {\c&H3AA4F0&}with{\c&HF0EAE8&} a clear error
+Dialogue: 0,0:11:04.46,0:11:04.53,Cap,,0,0,0,,Pydantic rejects it immediately with {\c&H3AA4F0&}a{\c&HF0EAE8&} clear error
+Dialogue: 0,0:11:04.53,0:11:05.04,Cap,,0,0,0,,Pydantic rejects it immediately with a {\c&H3AA4F0&}clear{\c&HF0EAE8&} error
+Dialogue: 0,0:11:05.04,0:11:05.57,Cap,,0,0,0,,Pydantic rejects it immediately with a clear {\c&H3AA4F0&}error{\c&HF0EAE8&}
+Dialogue: 0,0:11:05.34,0:11:06.16,Cap,,0,0,0,,{\c&H3AA4F0&}message.{\c&HF0EAE8&}
+Dialogue: 0,0:11:06.75,0:11:07.39,Cap,,0,0,0,,{\c&H3AA4F0&}Combine{\c&HF0EAE8&} Pydantic with FastAPI and structured LLM outputs,
+Dialogue: 0,0:11:07.39,0:11:08.16,Cap,,0,0,0,,Combine {\c&H3AA4F0&}Pydantic{\c&HF0EAE8&} with FastAPI and structured LLM outputs,
+Dialogue: 0,0:11:08.16,0:11:08.38,Cap,,0,0,0,,Combine Pydantic {\c&H3AA4F0&}with{\c&HF0EAE8&} FastAPI and structured LLM outputs,
+Dialogue: 0,0:11:08.38,0:11:09.62,Cap,,0,0,0,,Combine Pydantic with {\c&H3AA4F0&}FastAPI{\c&HF0EAE8&} and structured LLM outputs,
+Dialogue: 0,0:11:09.62,0:11:09.88,Cap,,0,0,0,,Combine Pydantic with FastAPI {\c&H3AA4F0&}and{\c&HF0EAE8&} structured LLM outputs,
+Dialogue: 0,0:11:09.88,0:11:10.59,Cap,,0,0,0,,Combine Pydantic with FastAPI and {\c&H3AA4F0&}structured{\c&HF0EAE8&} LLM outputs,
+Dialogue: 0,0:11:10.59,0:11:11.41,Cap,,0,0,0,,Combine Pydantic with FastAPI and structured {\c&H3AA4F0&}LLM{\c&HF0EAE8&} outputs,
+Dialogue: 0,0:11:11.41,0:11:12.34,Cap,,0,0,0,,Combine Pydantic with FastAPI and structured LLM {\c&H3AA4F0&}outputs,{\c&HF0EAE8&}
+Dialogue: 0,0:11:12.25,0:11:12.52,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} your API contract stays rock solid.
+Dialogue: 0,0:11:12.52,0:11:12.80,Cap,,0,0,0,,and {\c&H3AA4F0&}your{\c&HF0EAE8&} API contract stays rock solid.
+Dialogue: 0,0:11:12.80,0:11:13.35,Cap,,0,0,0,,and your {\c&H3AA4F0&}API{\c&HF0EAE8&} contract stays rock solid.
+Dialogue: 0,0:11:13.35,0:11:13.99,Cap,,0,0,0,,and your API {\c&H3AA4F0&}contract{\c&HF0EAE8&} stays rock solid.
+Dialogue: 0,0:11:13.99,0:11:14.45,Cap,,0,0,0,,and your API contract {\c&H3AA4F0&}stays{\c&HF0EAE8&} rock solid.
+Dialogue: 0,0:11:14.45,0:11:14.75,Cap,,0,0,0,,and your API contract stays {\c&H3AA4F0&}rock{\c&HF0EAE8&} solid.
+Dialogue: 0,0:11:14.75,0:11:15.59,Cap,,0,0,0,,and your API contract stays rock {\c&H3AA4F0&}solid.{\c&HF0EAE8&}
+Dialogue: 0,0:11:16.92,0:11:17.35,Cap,,0,0,0,,{\c&H3AA4F0&}Now{\c&HF0EAE8&} virtual environments and uv.
+Dialogue: 0,0:11:17.35,0:11:17.89,Cap,,0,0,0,,Now {\c&H3AA4F0&}virtual{\c&HF0EAE8&} environments and uv.
+Dialogue: 0,0:11:17.89,0:11:18.79,Cap,,0,0,0,,Now virtual {\c&H3AA4F0&}environments{\c&HF0EAE8&} and uv.
+Dialogue: 0,0:11:18.79,0:11:19.00,Cap,,0,0,0,,Now virtual environments {\c&H3AA4F0&}and{\c&HF0EAE8&} uv.
+Dialogue: 0,0:11:19.00,0:11:19.79,Cap,,0,0,0,,Now virtual environments and {\c&H3AA4F0&}uv.{\c&HF0EAE8&}
+Dialogue: 0,0:11:20.01,0:11:20.73,Cap,,0,0,0,,{\c&H3AA4F0&}Imagine{\c&HF0EAE8&} cooking two dishes in the same pot.
+Dialogue: 0,0:11:20.73,0:11:21.16,Cap,,0,0,0,,Imagine {\c&H3AA4F0&}cooking{\c&HF0EAE8&} two dishes in the same pot.
+Dialogue: 0,0:11:21.16,0:11:21.27,Cap,,0,0,0,,Imagine cooking {\c&H3AA4F0&}two{\c&HF0EAE8&} dishes in the same pot.
+Dialogue: 0,0:11:21.27,0:11:21.77,Cap,,0,0,0,,Imagine cooking two {\c&H3AA4F0&}dishes{\c&HF0EAE8&} in the same pot.
+Dialogue: 0,0:11:21.77,0:11:21.93,Cap,,0,0,0,,Imagine cooking two dishes {\c&H3AA4F0&}in{\c&HF0EAE8&} the same pot.
+Dialogue: 0,0:11:21.93,0:11:22.04,Cap,,0,0,0,,Imagine cooking two dishes in {\c&H3AA4F0&}the{\c&HF0EAE8&} same pot.
+Dialogue: 0,0:11:22.04,0:11:22.44,Cap,,0,0,0,,Imagine cooking two dishes in the {\c&H3AA4F0&}same{\c&HF0EAE8&} pot.
+Dialogue: 0,0:11:22.44,0:11:23.21,Cap,,0,0,0,,Imagine cooking two dishes in the same {\c&H3AA4F0&}pot.{\c&HF0EAE8&}
+Dialogue: 0,0:11:23.45,0:11:23.90,Cap,,0,0,0,,{\c&H3AA4F0&}One{\c&HF0EAE8&} needs sugar, the other needs salt.
+Dialogue: 0,0:11:23.90,0:11:24.26,Cap,,0,0,0,,One {\c&H3AA4F0&}needs{\c&HF0EAE8&} sugar, the other needs salt.
+Dialogue: 0,0:11:24.26,0:11:25.01,Cap,,0,0,0,,One needs {\c&H3AA4F0&}sugar,{\c&HF0EAE8&} the other needs salt.
+Dialogue: 0,0:11:25.01,0:11:25.24,Cap,,0,0,0,,One needs sugar, {\c&H3AA4F0&}the{\c&HF0EAE8&} other needs salt.
+Dialogue: 0,0:11:25.24,0:11:25.58,Cap,,0,0,0,,One needs sugar, the {\c&H3AA4F0&}other{\c&HF0EAE8&} needs salt.
+Dialogue: 0,0:11:25.58,0:11:25.96,Cap,,0,0,0,,One needs sugar, the other {\c&H3AA4F0&}needs{\c&HF0EAE8&} salt.
+Dialogue: 0,0:11:25.96,0:11:26.78,Cap,,0,0,0,,One needs sugar, the other needs {\c&H3AA4F0&}salt.{\c&HF0EAE8&}
+Dialogue: 0,0:11:27.39,0:11:27.70,Cap,,0,0,0,,{\c&H3AA4F0&}If{\c&HF0EAE8&} you install packages globally,
+Dialogue: 0,0:11:27.70,0:11:27.95,Cap,,0,0,0,,If {\c&H3AA4F0&}you{\c&HF0EAE8&} install packages globally,
+Dialogue: 0,0:11:27.95,0:11:28.56,Cap,,0,0,0,,If you {\c&H3AA4F0&}install{\c&HF0EAE8&} packages globally,
+Dialogue: 0,0:11:28.56,0:11:29.24,Cap,,0,0,0,,If you install {\c&H3AA4F0&}packages{\c&HF0EAE8&} globally,
+Dialogue: 0,0:11:29.24,0:11:30.16,Cap,,0,0,0,,If you install packages {\c&H3AA4F0&}globally,{\c&HF0EAE8&}
+Dialogue: 0,0:11:30.07,0:11:30.64,Cap,,0,0,0,,{\c&H3AA4F0&}Project{\c&HF0EAE8&} A and Project B break each other
+Dialogue: 0,0:11:30.64,0:11:30.92,Cap,,0,0,0,,Project {\c&H3AA4F0&}A{\c&HF0EAE8&} and Project B break each other
+Dialogue: 0,0:11:30.92,0:11:31.18,Cap,,0,0,0,,Project A {\c&H3AA4F0&}and{\c&HF0EAE8&} Project B break each other
+Dialogue: 0,0:11:31.18,0:11:31.68,Cap,,0,0,0,,Project A and {\c&H3AA4F0&}Project{\c&HF0EAE8&} B break each other
+Dialogue: 0,0:11:31.68,0:11:31.86,Cap,,0,0,0,,Project A and Project {\c&H3AA4F0&}B{\c&HF0EAE8&} break each other
+Dialogue: 0,0:11:31.86,0:11:32.34,Cap,,0,0,0,,Project A and Project B {\c&H3AA4F0&}break{\c&HF0EAE8&} each other
+Dialogue: 0,0:11:32.34,0:11:32.64,Cap,,0,0,0,,Project A and Project B break {\c&H3AA4F0&}each{\c&HF0EAE8&} other
+Dialogue: 0,0:11:32.64,0:11:33.34,Cap,,0,0,0,,Project A and Project B break each {\c&H3AA4F0&}other{\c&HF0EAE8&}
+Dialogue: 0,0:11:33.10,0:11:33.32,Cap,,0,0,0,,{\c&H3AA4F0&}with{\c&HF0EAE8&} version conflicts.
+Dialogue: 0,0:11:33.32,0:11:33.84,Cap,,0,0,0,,with {\c&H3AA4F0&}version{\c&HF0EAE8&} conflicts.
+Dialogue: 0,0:11:33.84,0:11:34.96,Cap,,0,0,0,,with version {\c&H3AA4F0&}conflicts.{\c&HF0EAE8&}
+Dialogue: 0,0:11:35.56,0:11:35.78,Cap,,0,0,0,,{\c&H3AA4F0&}A{\c&HF0EAE8&} .venv folder isolates each project with its
+Dialogue: 0,0:11:35.78,0:11:37.10,Cap,,0,0,0,,A {\c&H3AA4F0&}.venv{\c&HF0EAE8&} folder isolates each project with its
+Dialogue: 0,0:11:37.10,0:11:37.67,Cap,,0,0,0,,A .venv {\c&H3AA4F0&}folder{\c&HF0EAE8&} isolates each project with its
+Dialogue: 0,0:11:37.67,0:11:38.39,Cap,,0,0,0,,A .venv folder {\c&H3AA4F0&}isolates{\c&HF0EAE8&} each project with its
+Dialogue: 0,0:11:38.39,0:11:38.68,Cap,,0,0,0,,A .venv folder isolates {\c&H3AA4F0&}each{\c&HF0EAE8&} project with its
+Dialogue: 0,0:11:38.68,0:11:39.21,Cap,,0,0,0,,A .venv folder isolates each {\c&H3AA4F0&}project{\c&HF0EAE8&} with its
+Dialogue: 0,0:11:39.21,0:11:39.42,Cap,,0,0,0,,A .venv folder isolates each project {\c&H3AA4F0&}with{\c&HF0EAE8&} its
+Dialogue: 0,0:11:39.42,0:11:39.88,Cap,,0,0,0,,A .venv folder isolates each project with {\c&H3AA4F0&}its{\c&HF0EAE8&}
+Dialogue: 0,0:11:39.64,0:11:39.92,Cap,,0,0,0,,{\c&H3AA4F0&}own{\c&HF0EAE8&} Python and packages.
+Dialogue: 0,0:11:39.92,0:11:40.57,Cap,,0,0,0,,own {\c&H3AA4F0&}Python{\c&HF0EAE8&} and packages.
+Dialogue: 0,0:11:40.57,0:11:40.88,Cap,,0,0,0,,own Python {\c&H3AA4F0&}and{\c&HF0EAE8&} packages.
+Dialogue: 0,0:11:40.88,0:11:41.92,Cap,,0,0,0,,own Python and {\c&H3AA4F0&}packages.{\c&HF0EAE8&}
+Dialogue: 0,0:11:42.53,0:11:43.00,Cap,,0,0,0,,{\c&H3AA4F0&}uv{\c&HF0EAE8&} handles everything in three fast commands.
+Dialogue: 0,0:11:43.00,0:11:43.50,Cap,,0,0,0,,uv {\c&H3AA4F0&}handles{\c&HF0EAE8&} everything in three fast commands.
+Dialogue: 0,0:11:43.50,0:11:44.14,Cap,,0,0,0,,uv handles {\c&H3AA4F0&}everything{\c&HF0EAE8&} in three fast commands.
+Dialogue: 0,0:11:44.14,0:11:44.31,Cap,,0,0,0,,uv handles everything {\c&H3AA4F0&}in{\c&HF0EAE8&} three fast commands.
+Dialogue: 0,0:11:44.31,0:11:44.63,Cap,,0,0,0,,uv handles everything in {\c&H3AA4F0&}three{\c&HF0EAE8&} fast commands.
+Dialogue: 0,0:11:44.63,0:11:45.07,Cap,,0,0,0,,uv handles everything in three {\c&H3AA4F0&}fast{\c&HF0EAE8&} commands.
+Dialogue: 0,0:11:45.07,0:11:46.06,Cap,,0,0,0,,uv handles everything in three fast {\c&H3AA4F0&}commands.{\c&HF0EAE8&}
+Dialogue: 0,0:11:46.29,0:11:47.69,Cap,,0,0,0,,{\c&H3AA4F0&}uv init{\c&HF0EAE8&} creates pyproject.toml. uv add installs packages and writes
+Dialogue: 0,0:11:47.69,0:11:48.24,Cap,,0,0,0,,uv init {\c&H3AA4F0&}creates{\c&HF0EAE8&} pyproject.toml. uv add installs packages and writes
+Dialogue: 0,0:11:48.24,0:11:50.22,Cap,,0,0,0,,uv init creates {\c&H3AA4F0&}pyproject.toml.{\c&HF0EAE8&} uv add installs packages and writes
+Dialogue: 0,0:11:50.22,0:11:51.05,Cap,,0,0,0,,uv init creates pyproject.toml. {\c&H3AA4F0&}uv add{\c&HF0EAE8&} installs packages and writes
+Dialogue: 0,0:11:51.05,0:11:51.71,Cap,,0,0,0,,uv init creates pyproject.toml. uv add {\c&H3AA4F0&}installs{\c&HF0EAE8&} packages and writes
+Dialogue: 0,0:11:51.71,0:11:52.50,Cap,,0,0,0,,uv init creates pyproject.toml. uv add installs {\c&H3AA4F0&}packages{\c&HF0EAE8&} and writes
+Dialogue: 0,0:11:52.50,0:11:52.73,Cap,,0,0,0,,uv init creates pyproject.toml. uv add installs packages {\c&H3AA4F0&}and{\c&HF0EAE8&} writes
+Dialogue: 0,0:11:52.73,0:11:53.40,Cap,,0,0,0,,uv init creates pyproject.toml. uv add installs packages and {\c&H3AA4F0&}writes{\c&HF0EAE8&}
+Dialogue: 0,0:11:53.16,0:11:54.76,Cap,,0,0,0,,{\c&H3AA4F0&}uv.lock.{\c&HF0EAE8&} uv run executes inside the project automatically.
+Dialogue: 0,0:11:54.76,0:11:55.70,Cap,,0,0,0,,uv.lock. {\c&H3AA4F0&}uv run{\c&HF0EAE8&} executes inside the project automatically.
+Dialogue: 0,0:11:55.70,0:11:56.42,Cap,,0,0,0,,uv.lock. uv run {\c&H3AA4F0&}executes{\c&HF0EAE8&} inside the project automatically.
+Dialogue: 0,0:11:56.42,0:11:57.01,Cap,,0,0,0,,uv.lock. uv run executes {\c&H3AA4F0&}inside{\c&HF0EAE8&} the project automatically.
+Dialogue: 0,0:11:57.01,0:11:57.13,Cap,,0,0,0,,uv.lock. uv run executes inside {\c&H3AA4F0&}the{\c&HF0EAE8&} project automatically.
+Dialogue: 0,0:11:57.13,0:11:57.71,Cap,,0,0,0,,uv.lock. uv run executes inside the {\c&H3AA4F0&}project{\c&HF0EAE8&} automatically.
+Dialogue: 0,0:11:57.71,0:11:59.00,Cap,,0,0,0,,uv.lock. uv run executes inside the project {\c&H3AA4F0&}automatically.{\c&HF0EAE8&}
+Dialogue: 0,0:11:59.60,0:12:00.24,Cap,,0,0,0,,{\c&H3AA4F0&}Beginner{\c&HF0EAE8&} mistake. Never commit .venv to Git.
+Dialogue: 0,0:12:00.24,0:12:01.38,Cap,,0,0,0,,Beginner {\c&H3AA4F0&}mistake.{\c&HF0EAE8&} Never commit .venv to Git.
+Dialogue: 0,0:12:01.38,0:12:01.88,Cap,,0,0,0,,Beginner mistake. {\c&H3AA4F0&}Never{\c&HF0EAE8&} commit .venv to Git.
+Dialogue: 0,0:12:01.88,0:12:02.25,Cap,,0,0,0,,Beginner mistake. Never {\c&H3AA4F0&}commit{\c&HF0EAE8&} .venv to Git.
+Dialogue: 0,0:12:02.25,0:12:03.53,Cap,,0,0,0,,Beginner mistake. Never commit {\c&H3AA4F0&}.venv{\c&HF0EAE8&} to Git.
+Dialogue: 0,0:12:03.53,0:12:03.67,Cap,,0,0,0,,Beginner mistake. Never commit .venv {\c&H3AA4F0&}to{\c&HF0EAE8&} Git.
+Dialogue: 0,0:12:03.67,0:12:04.37,Cap,,0,0,0,,Beginner mistake. Never commit .venv to {\c&H3AA4F0&}Git.{\c&HF0EAE8&}
+Dialogue: 0,0:12:04.61,0:12:04.94,Cap,,0,0,0,,{\c&H3AA4F0&}Add{\c&HF0EAE8&} it to .gitignore and commit only pyproject.toml
+Dialogue: 0,0:12:04.94,0:12:05.10,Cap,,0,0,0,,Add {\c&H3AA4F0&}it{\c&HF0EAE8&} to .gitignore and commit only pyproject.toml
+Dialogue: 0,0:12:05.10,0:12:05.23,Cap,,0,0,0,,Add it {\c&H3AA4F0&}to{\c&HF0EAE8&} .gitignore and commit only pyproject.toml
+Dialogue: 0,0:12:05.23,0:12:06.32,Cap,,0,0,0,,Add it to {\c&H3AA4F0&}.gitignore{\c&HF0EAE8&} and commit only pyproject.toml
+Dialogue: 0,0:12:06.32,0:12:06.54,Cap,,0,0,0,,Add it to .gitignore {\c&H3AA4F0&}and{\c&HF0EAE8&} commit only pyproject.toml
+Dialogue: 0,0:12:06.54,0:12:07.05,Cap,,0,0,0,,Add it to .gitignore and {\c&H3AA4F0&}commit{\c&HF0EAE8&} only pyproject.toml
+Dialogue: 0,0:12:07.05,0:12:07.46,Cap,,0,0,0,,Add it to .gitignore and commit {\c&H3AA4F0&}only{\c&HF0EAE8&} pyproject.toml
+Dialogue: 0,0:12:07.46,0:12:09.21,Cap,,0,0,0,,Add it to .gitignore and commit only {\c&H3AA4F0&}pyproject.toml{\c&HF0EAE8&}
+Dialogue: 0,0:12:08.97,0:12:09.22,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} uv.lock.
+Dialogue: 0,0:12:09.22,0:12:10.61,Cap,,0,0,0,,and {\c&H3AA4F0&}uv.lock.{\c&HF0EAE8&}
+Dialogue: 0,0:12:11.93,0:12:12.38,Cap,,0,0,0,,{\c&H3AA4F0&}Now{\c&HF0EAE8&} let's clean tickets.csv using pandas,
+Dialogue: 0,0:12:12.38,0:12:12.78,Cap,,0,0,0,,Now {\c&H3AA4F0&}let's{\c&HF0EAE8&} clean tickets.csv using pandas,
+Dialogue: 0,0:12:12.78,0:12:13.17,Cap,,0,0,0,,Now let's {\c&H3AA4F0&}clean{\c&HF0EAE8&} tickets.csv using pandas,
+Dialogue: 0,0:12:13.17,0:12:14.67,Cap,,0,0,0,,Now let's clean {\c&H3AA4F0&}tickets.csv{\c&HF0EAE8&} using pandas,
+Dialogue: 0,0:12:14.67,0:12:15.17,Cap,,0,0,0,,Now let's clean tickets.csv {\c&H3AA4F0&}using{\c&HF0EAE8&} pandas,
+Dialogue: 0,0:12:15.17,0:12:16.16,Cap,,0,0,0,,Now let's clean tickets.csv using {\c&H3AA4F0&}pandas,{\c&HF0EAE8&}
+Dialogue: 0,0:12:16.17,0:12:16.39,Cap,,0,0,0,,{\c&H3AA4F0&}our{\c&HF0EAE8&} programmable Excel inside Python.
+Dialogue: 0,0:12:16.39,0:12:17.28,Cap,,0,0,0,,our {\c&H3AA4F0&}programmable{\c&HF0EAE8&} Excel inside Python.
+Dialogue: 0,0:12:17.28,0:12:17.82,Cap,,0,0,0,,our programmable {\c&H3AA4F0&}Excel{\c&HF0EAE8&} inside Python.
+Dialogue: 0,0:12:17.82,0:12:18.45,Cap,,0,0,0,,our programmable Excel {\c&H3AA4F0&}inside{\c&HF0EAE8&} Python.
+Dialogue: 0,0:12:18.45,0:12:19.34,Cap,,0,0,0,,our programmable Excel inside {\c&H3AA4F0&}Python.{\c&HF0EAE8&}
+Dialogue: 0,0:12:19.95,0:12:20.48,Cap,,0,0,0,,{\c&H3AA4F0&}Step{\c&HF0EAE8&} one, load with pd.read_csv.
+Dialogue: 0,0:12:20.48,0:12:21.09,Cap,,0,0,0,,Step {\c&H3AA4F0&}one,{\c&HF0EAE8&} load with pd.read_csv.
+Dialogue: 0,0:12:21.09,0:12:21.51,Cap,,0,0,0,,Step one, {\c&H3AA4F0&}load{\c&HF0EAE8&} with pd.read_csv.
+Dialogue: 0,0:12:21.51,0:12:21.69,Cap,,0,0,0,,Step one, load {\c&H3AA4F0&}with{\c&HF0EAE8&} pd.read_csv.
+Dialogue: 0,0:12:21.69,0:12:24.58,Cap,,0,0,0,,Step one, load with {\c&H3AA4F0&}pd.read_csv.{\c&HF0EAE8&}
+Dialogue: 0,0:12:25.19,0:12:25.72,Cap,,0,0,0,,{\c&H3AA4F0&}Step{\c&HF0EAE8&} two, inspect with df.head,
+Dialogue: 0,0:12:25.72,0:12:26.28,Cap,,0,0,0,,Step {\c&H3AA4F0&}two,{\c&HF0EAE8&} inspect with df.head,
+Dialogue: 0,0:12:26.28,0:12:26.92,Cap,,0,0,0,,Step two, {\c&H3AA4F0&}inspect{\c&HF0EAE8&} with df.head,
+Dialogue: 0,0:12:26.92,0:12:27.13,Cap,,0,0,0,,Step two, inspect {\c&H3AA4F0&}with{\c&HF0EAE8&} df.head,
+Dialogue: 0,0:12:27.13,0:12:28.56,Cap,,0,0,0,,Step two, inspect with {\c&H3AA4F0&}df.head,{\c&HF0EAE8&}
+Dialogue: 0,0:12:28.51,0:12:30.08,Cap,,0,0,0,,{\c&H3AA4F0&}df.info,{\c&HF0EAE8&} and df.isna().sum() to spot missing values.
+Dialogue: 0,0:12:30.08,0:12:30.37,Cap,,0,0,0,,df.info, {\c&H3AA4F0&}and{\c&HF0EAE8&} df.isna().sum() to spot missing values.
+Dialogue: 0,0:12:30.37,0:12:32.27,Cap,,0,0,0,,df.info, and {\c&H3AA4F0&}df.isna().sum(){\c&HF0EAE8&} to spot missing values.
+Dialogue: 0,0:12:32.27,0:12:32.41,Cap,,0,0,0,,df.info, and df.isna().sum() {\c&H3AA4F0&}to{\c&HF0EAE8&} spot missing values.
+Dialogue: 0,0:12:32.41,0:12:32.90,Cap,,0,0,0,,df.info, and df.isna().sum() to {\c&H3AA4F0&}spot{\c&HF0EAE8&} missing values.
+Dialogue: 0,0:12:32.90,0:12:33.33,Cap,,0,0,0,,df.info, and df.isna().sum() to spot {\c&H3AA4F0&}missing{\c&HF0EAE8&} values.
+Dialogue: 0,0:12:33.33,0:12:34.27,Cap,,0,0,0,,df.info, and df.isna().sum() to spot missing {\c&H3AA4F0&}values.{\c&HF0EAE8&}
+Dialogue: 0,0:12:34.89,0:12:35.41,Cap,,0,0,0,,{\c&H3AA4F0&}Step{\c&HF0EAE8&} three, remove duplicate tickets with df = df.drop_duplicates().
+Dialogue: 0,0:12:35.41,0:12:36.03,Cap,,0,0,0,,Step {\c&H3AA4F0&}three,{\c&HF0EAE8&} remove duplicate tickets with df = df.drop_duplicates().
+Dialogue: 0,0:12:36.03,0:12:36.50,Cap,,0,0,0,,Step three, {\c&H3AA4F0&}remove{\c&HF0EAE8&} duplicate tickets with df = df.drop_duplicates().
+Dialogue: 0,0:12:36.50,0:12:37.08,Cap,,0,0,0,,Step three, remove {\c&H3AA4F0&}duplicate{\c&HF0EAE8&} tickets with df = df.drop_duplicates().
+Dialogue: 0,0:12:37.08,0:12:37.60,Cap,,0,0,0,,Step three, remove duplicate {\c&H3AA4F0&}tickets{\c&HF0EAE8&} with df = df.drop_duplicates().
+Dialogue: 0,0:12:37.60,0:12:37.80,Cap,,0,0,0,,Step three, remove duplicate tickets {\c&H3AA4F0&}with{\c&HF0EAE8&} df = df.drop_duplicates().
+Dialogue: 0,0:12:37.80,0:12:38.97,Cap,,0,0,0,,Step three, remove duplicate tickets with {\c&H3AA4F0&}df ={\c&HF0EAE8&} df.drop_duplicates().
+Dialogue: 0,0:12:38.97,0:12:42.05,Cap,,0,0,0,,Step three, remove duplicate tickets with df = {\c&H3AA4F0&}df.drop_duplicates().{\c&HF0EAE8&}
+Dialogue: 0,0:12:42.68,0:12:43.18,Cap,,0,0,0,,{\c&H3AA4F0&}Step{\c&HF0EAE8&} four, fill missing categories with fillna and
+Dialogue: 0,0:12:43.18,0:12:43.81,Cap,,0,0,0,,Step {\c&H3AA4F0&}four,{\c&HF0EAE8&} fill missing categories with fillna and
+Dialogue: 0,0:12:43.81,0:12:44.07,Cap,,0,0,0,,Step four, {\c&H3AA4F0&}fill{\c&HF0EAE8&} missing categories with fillna and
+Dialogue: 0,0:12:44.07,0:12:44.51,Cap,,0,0,0,,Step four, fill {\c&H3AA4F0&}missing{\c&HF0EAE8&} categories with fillna and
+Dialogue: 0,0:12:44.51,0:12:45.24,Cap,,0,0,0,,Step four, fill missing {\c&H3AA4F0&}categories{\c&HF0EAE8&} with fillna and
+Dialogue: 0,0:12:45.24,0:12:45.40,Cap,,0,0,0,,Step four, fill missing categories {\c&H3AA4F0&}with{\c&HF0EAE8&} fillna and
+Dialogue: 0,0:12:45.40,0:12:45.96,Cap,,0,0,0,,Step four, fill missing categories with {\c&H3AA4F0&}fillna{\c&HF0EAE8&} and
+Dialogue: 0,0:12:45.96,0:12:46.50,Cap,,0,0,0,,Step four, fill missing categories with fillna {\c&H3AA4F0&}and{\c&HF0EAE8&}
+Dialogue: 0,0:12:46.26,0:12:46.50,Cap,,0,0,0,,{\c&H3AA4F0&}trim{\c&HF0EAE8&} spaces with .str.strip().
+Dialogue: 0,0:12:46.50,0:12:47.13,Cap,,0,0,0,,trim {\c&H3AA4F0&}spaces{\c&HF0EAE8&} with .str.strip().
+Dialogue: 0,0:12:47.13,0:12:47.39,Cap,,0,0,0,,trim spaces {\c&H3AA4F0&}with{\c&HF0EAE8&} .str.strip().
+Dialogue: 0,0:12:47.39,0:12:49.03,Cap,,0,0,0,,trim spaces with {\c&H3AA4F0&}.str.strip().{\c&HF0EAE8&}
+Dialogue: 0,0:12:49.51,0:12:50.02,Cap,,0,0,0,,{\c&H3AA4F0&}Step{\c&HF0EAE8&} five, count categories with value_counts or groupby,
+Dialogue: 0,0:12:50.02,0:12:50.87,Cap,,0,0,0,,Step {\c&H3AA4F0&}five,{\c&HF0EAE8&} count categories with value_counts or groupby,
+Dialogue: 0,0:12:50.87,0:12:51.26,Cap,,0,0,0,,Step five, {\c&H3AA4F0&}count{\c&HF0EAE8&} categories with value_counts or groupby,
+Dialogue: 0,0:12:51.26,0:12:52.05,Cap,,0,0,0,,Step five, count {\c&H3AA4F0&}categories{\c&HF0EAE8&} with value_counts or groupby,
+Dialogue: 0,0:12:52.05,0:12:52.26,Cap,,0,0,0,,Step five, count categories {\c&H3AA4F0&}with{\c&HF0EAE8&} value_counts or groupby,
+Dialogue: 0,0:12:52.26,0:12:53.91,Cap,,0,0,0,,Step five, count categories with {\c&H3AA4F0&}value_counts{\c&HF0EAE8&} or groupby,
+Dialogue: 0,0:12:53.91,0:12:54.11,Cap,,0,0,0,,Step five, count categories with value_counts {\c&H3AA4F0&}or{\c&HF0EAE8&} groupby,
+Dialogue: 0,0:12:54.11,0:12:55.02,Cap,,0,0,0,,Step five, count categories with value_counts or {\c&H3AA4F0&}groupby,{\c&HF0EAE8&}
+Dialogue: 0,0:12:55.01,0:12:55.29,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} export the clean table to SQLite.
+Dialogue: 0,0:12:55.29,0:12:55.88,Cap,,0,0,0,,and {\c&H3AA4F0&}export{\c&HF0EAE8&} the clean table to SQLite.
+Dialogue: 0,0:12:55.88,0:12:56.01,Cap,,0,0,0,,and export {\c&H3AA4F0&}the{\c&HF0EAE8&} clean table to SQLite.
+Dialogue: 0,0:12:56.01,0:12:56.43,Cap,,0,0,0,,and export the {\c&H3AA4F0&}clean{\c&HF0EAE8&} table to SQLite.
+Dialogue: 0,0:12:56.43,0:12:56.87,Cap,,0,0,0,,and export the clean {\c&H3AA4F0&}table{\c&HF0EAE8&} to SQLite.
+Dialogue: 0,0:12:56.87,0:12:57.13,Cap,,0,0,0,,and export the clean table {\c&H3AA4F0&}to{\c&HF0EAE8&} SQLite.
+Dialogue: 0,0:12:57.13,0:12:58.29,Cap,,0,0,0,,and export the clean table to {\c&H3AA4F0&}SQLite.{\c&HF0EAE8&}
+Dialogue: 0,0:12:58.89,0:12:59.53,Cap,,0,0,0,,{\c&H3AA4F0&}Beginner{\c&HF0EAE8&} mistake. Most pandas methods return a new
+Dialogue: 0,0:12:59.53,0:13:00.66,Cap,,0,0,0,,Beginner {\c&H3AA4F0&}mistake.{\c&HF0EAE8&} Most pandas methods return a new
+Dialogue: 0,0:13:00.66,0:13:01.25,Cap,,0,0,0,,Beginner mistake. {\c&H3AA4F0&}Most{\c&HF0EAE8&} pandas methods return a new
+Dialogue: 0,0:13:01.25,0:13:01.87,Cap,,0,0,0,,Beginner mistake. Most {\c&H3AA4F0&}pandas{\c&HF0EAE8&} methods return a new
+Dialogue: 0,0:13:01.87,0:13:02.39,Cap,,0,0,0,,Beginner mistake. Most pandas {\c&H3AA4F0&}methods{\c&HF0EAE8&} return a new
+Dialogue: 0,0:13:02.39,0:13:02.91,Cap,,0,0,0,,Beginner mistake. Most pandas methods {\c&H3AA4F0&}return{\c&HF0EAE8&} a new
+Dialogue: 0,0:13:02.91,0:13:03.02,Cap,,0,0,0,,Beginner mistake. Most pandas methods return {\c&H3AA4F0&}a{\c&HF0EAE8&} new
+Dialogue: 0,0:13:03.02,0:13:03.52,Cap,,0,0,0,,Beginner mistake. Most pandas methods return a {\c&H3AA4F0&}new{\c&HF0EAE8&}
+Dialogue: 0,0:13:03.29,0:13:04.60,Cap,,0,0,0,,{\c&H3AA4F0&}DataFrame.{\c&HF0EAE8&} Always reassign with df =.
+Dialogue: 0,0:13:04.60,0:13:05.28,Cap,,0,0,0,,DataFrame. {\c&H3AA4F0&}Always{\c&HF0EAE8&} reassign with df =.
+Dialogue: 0,0:13:05.28,0:13:05.95,Cap,,0,0,0,,DataFrame. Always {\c&H3AA4F0&}reassign{\c&HF0EAE8&} with df =.
+Dialogue: 0,0:13:05.95,0:13:06.14,Cap,,0,0,0,,DataFrame. Always reassign {\c&H3AA4F0&}with{\c&HF0EAE8&} df =.
+Dialogue: 0,0:13:06.14,0:13:07.62,Cap,,0,0,0,,DataFrame. Always reassign with {\c&H3AA4F0&}df =.{\c&HF0EAE8&}
+Dialogue: 0,0:13:08.99,0:13:10.00,Cap,,0,0,0,,{\c&H3AA4F0&}Finally,{\c&HF0EAE8&} automated testing with pytest.
+Dialogue: 0,0:13:10.00,0:13:10.71,Cap,,0,0,0,,Finally, {\c&H3AA4F0&}automated{\c&HF0EAE8&} testing with pytest.
+Dialogue: 0,0:13:10.71,0:13:11.28,Cap,,0,0,0,,Finally, automated {\c&H3AA4F0&}testing{\c&HF0EAE8&} with pytest.
+Dialogue: 0,0:13:11.28,0:13:11.48,Cap,,0,0,0,,Finally, automated testing {\c&H3AA4F0&}with{\c&HF0EAE8&} pytest.
+Dialogue: 0,0:13:11.48,0:13:12.46,Cap,,0,0,0,,Finally, automated testing with {\c&H3AA4F0&}pytest.{\c&HF0EAE8&}
+Dialogue: 0,0:13:12.70,0:13:13.05,Cap,,0,0,0,,{\c&H3AA4F0&}Think{\c&HF0EAE8&} of a smoke detector that rings the
+Dialogue: 0,0:13:13.05,0:13:13.20,Cap,,0,0,0,,Think {\c&H3AA4F0&}of{\c&HF0EAE8&} a smoke detector that rings the
+Dialogue: 0,0:13:13.20,0:13:13.28,Cap,,0,0,0,,Think of {\c&H3AA4F0&}a{\c&HF0EAE8&} smoke detector that rings the
+Dialogue: 0,0:13:13.28,0:13:13.72,Cap,,0,0,0,,Think of a {\c&H3AA4F0&}smoke{\c&HF0EAE8&} detector that rings the
+Dialogue: 0,0:13:13.72,0:13:14.34,Cap,,0,0,0,,Think of a smoke {\c&H3AA4F0&}detector{\c&HF0EAE8&} that rings the
+Dialogue: 0,0:13:14.34,0:13:14.66,Cap,,0,0,0,,Think of a smoke detector {\c&H3AA4F0&}that{\c&HF0EAE8&} rings the
+Dialogue: 0,0:13:14.66,0:13:15.01,Cap,,0,0,0,,Think of a smoke detector that {\c&H3AA4F0&}rings{\c&HF0EAE8&} the
+Dialogue: 0,0:13:15.01,0:13:15.38,Cap,,0,0,0,,Think of a smoke detector that rings {\c&H3AA4F0&}the{\c&HF0EAE8&}
+Dialogue: 0,0:13:15.15,0:13:15.66,Cap,,0,0,0,,{\c&H3AA4F0&}second{\c&HF0EAE8&} something breaks.
+Dialogue: 0,0:13:15.66,0:13:16.17,Cap,,0,0,0,,second {\c&H3AA4F0&}something{\c&HF0EAE8&} breaks.
+Dialogue: 0,0:13:16.17,0:13:17.06,Cap,,0,0,0,,second something {\c&H3AA4F0&}breaks.{\c&HF0EAE8&}
+Dialogue: 0,0:13:17.67,0:13:18.17,Cap,,0,0,0,,{\c&H3AA4F0&}Every{\c&HF0EAE8&} test function starts with test_ and checks
+Dialogue: 0,0:13:18.17,0:13:18.58,Cap,,0,0,0,,Every {\c&H3AA4F0&}test{\c&HF0EAE8&} function starts with test_ and checks
+Dialogue: 0,0:13:18.58,0:13:19.17,Cap,,0,0,0,,Every test {\c&H3AA4F0&}function{\c&HF0EAE8&} starts with test_ and checks
+Dialogue: 0,0:13:19.17,0:13:19.70,Cap,,0,0,0,,Every test function {\c&H3AA4F0&}starts{\c&HF0EAE8&} with test_ and checks
+Dialogue: 0,0:13:19.70,0:13:19.90,Cap,,0,0,0,,Every test function starts {\c&H3AA4F0&}with{\c&HF0EAE8&} test_ and checks
+Dialogue: 0,0:13:19.90,0:13:21.01,Cap,,0,0,0,,Every test function starts with {\c&H3AA4F0&}test_{\c&HF0EAE8&} and checks
+Dialogue: 0,0:13:21.01,0:13:21.25,Cap,,0,0,0,,Every test function starts with test_ {\c&H3AA4F0&}and{\c&HF0EAE8&} checks
+Dialogue: 0,0:13:21.25,0:13:21.85,Cap,,0,0,0,,Every test function starts with test_ and {\c&H3AA4F0&}checks{\c&HF0EAE8&}
+Dialogue: 0,0:13:21.61,0:13:22.18,Cap,,0,0,0,,{\c&H3AA4F0&}results{\c&HF0EAE8&} using assert.
+Dialogue: 0,0:13:22.18,0:13:22.64,Cap,,0,0,0,,results {\c&H3AA4F0&}using{\c&HF0EAE8&} assert.
+Dialogue: 0,0:13:22.64,0:13:23.42,Cap,,0,0,0,,results using {\c&H3AA4F0&}assert.{\c&HF0EAE8&}
+Dialogue: 0,0:13:24.03,0:13:24.52,Cap,,0,0,0,,{\c&H3AA4F0&}Use{\c&HF0EAE8&} @pytest.fixture to reuse clean sample tickets across
+Dialogue: 0,0:13:24.52,0:13:26.28,Cap,,0,0,0,,Use {\c&H3AA4F0&}@pytest.fixture{\c&HF0EAE8&} to reuse clean sample tickets across
+Dialogue: 0,0:13:26.28,0:13:26.43,Cap,,0,0,0,,Use @pytest.fixture {\c&H3AA4F0&}to{\c&HF0EAE8&} reuse clean sample tickets across
+Dialogue: 0,0:13:26.43,0:13:26.98,Cap,,0,0,0,,Use @pytest.fixture to {\c&H3AA4F0&}reuse{\c&HF0EAE8&} clean sample tickets across
+Dialogue: 0,0:13:26.98,0:13:27.40,Cap,,0,0,0,,Use @pytest.fixture to reuse {\c&H3AA4F0&}clean{\c&HF0EAE8&} sample tickets across
+Dialogue: 0,0:13:27.40,0:13:27.95,Cap,,0,0,0,,Use @pytest.fixture to reuse clean {\c&H3AA4F0&}sample{\c&HF0EAE8&} tickets across
+Dialogue: 0,0:13:27.95,0:13:28.50,Cap,,0,0,0,,Use @pytest.fixture to reuse clean sample {\c&H3AA4F0&}tickets{\c&HF0EAE8&} across
+Dialogue: 0,0:13:28.50,0:13:29.38,Cap,,0,0,0,,Use @pytest.fixture to reuse clean sample tickets {\c&H3AA4F0&}across{\c&HF0EAE8&}
+Dialogue: 0,0:13:29.14,0:13:29.50,Cap,,0,0,0,,{\c&H3AA4F0&}many{\c&HF0EAE8&} tests.
+Dialogue: 0,0:13:29.50,0:13:30.35,Cap,,0,0,0,,many {\c&H3AA4F0&}tests.{\c&HF0EAE8&}
+Dialogue: 0,0:13:30.95,0:13:31.40,Cap,,0,0,0,,{\c&H3AA4F0&}Test{\c&HF0EAE8&} both the happy path and edge cases,
+Dialogue: 0,0:13:31.40,0:13:31.77,Cap,,0,0,0,,Test {\c&H3AA4F0&}both{\c&HF0EAE8&} the happy path and edge cases,
+Dialogue: 0,0:13:31.77,0:13:31.91,Cap,,0,0,0,,Test both {\c&H3AA4F0&}the{\c&HF0EAE8&} happy path and edge cases,
+Dialogue: 0,0:13:31.91,0:13:32.30,Cap,,0,0,0,,Test both the {\c&H3AA4F0&}happy{\c&HF0EAE8&} path and edge cases,
+Dialogue: 0,0:13:32.30,0:13:32.73,Cap,,0,0,0,,Test both the happy {\c&H3AA4F0&}path{\c&HF0EAE8&} and edge cases,
+Dialogue: 0,0:13:32.73,0:13:32.91,Cap,,0,0,0,,Test both the happy path {\c&H3AA4F0&}and{\c&HF0EAE8&} edge cases,
+Dialogue: 0,0:13:32.91,0:13:33.12,Cap,,0,0,0,,Test both the happy path and {\c&H3AA4F0&}edge{\c&HF0EAE8&} cases,
+Dialogue: 0,0:13:33.12,0:13:34.02,Cap,,0,0,0,,Test both the happy path and edge {\c&H3AA4F0&}cases,{\c&HF0EAE8&}
+Dialogue: 0,0:13:33.93,0:13:34.29,Cap,,0,0,0,,{\c&H3AA4F0&}like{\c&HF0EAE8&} empty strings, missing fields,
+Dialogue: 0,0:13:34.29,0:13:34.66,Cap,,0,0,0,,like {\c&H3AA4F0&}empty{\c&HF0EAE8&} strings, missing fields,
+Dialogue: 0,0:13:34.66,0:13:35.43,Cap,,0,0,0,,like empty {\c&H3AA4F0&}strings,{\c&HF0EAE8&} missing fields,
+Dialogue: 0,0:13:35.43,0:13:35.91,Cap,,0,0,0,,like empty strings, {\c&H3AA4F0&}missing{\c&HF0EAE8&} fields,
+Dialogue: 0,0:13:35.91,0:13:36.72,Cap,,0,0,0,,like empty strings, missing {\c&H3AA4F0&}fields,{\c&HF0EAE8&}
+Dialogue: 0,0:13:36.62,0:13:36.88,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} invalid types.
+Dialogue: 0,0:13:36.88,0:13:37.44,Cap,,0,0,0,,and {\c&H3AA4F0&}invalid{\c&HF0EAE8&} types.
+Dialogue: 0,0:13:37.44,0:13:38.32,Cap,,0,0,0,,and invalid {\c&H3AA4F0&}types.{\c&HF0EAE8&}
+Dialogue: 0,0:13:38.91,0:13:39.38,Cap,,0,0,0,,{\c&H3AA4F0&}Run{\c&HF0EAE8&} uv run pytest. Exit code zero means all
+Dialogue: 0,0:13:39.38,0:13:40.06,Cap,,0,0,0,,Run {\c&H3AA4F0&}uv run{\c&HF0EAE8&} pytest. Exit code zero means all
+Dialogue: 0,0:13:40.06,0:13:41.25,Cap,,0,0,0,,Run uv run {\c&H3AA4F0&}pytest.{\c&HF0EAE8&} Exit code zero means all
+Dialogue: 0,0:13:41.25,0:13:41.79,Cap,,0,0,0,,Run uv run pytest. {\c&H3AA4F0&}Exit{\c&HF0EAE8&} code zero means all
+Dialogue: 0,0:13:41.79,0:13:42.11,Cap,,0,0,0,,Run uv run pytest. Exit {\c&H3AA4F0&}code{\c&HF0EAE8&} zero means all
+Dialogue: 0,0:13:42.11,0:13:42.52,Cap,,0,0,0,,Run uv run pytest. Exit code {\c&H3AA4F0&}zero{\c&HF0EAE8&} means all
+Dialogue: 0,0:13:42.52,0:13:43.00,Cap,,0,0,0,,Run uv run pytest. Exit code zero {\c&H3AA4F0&}means{\c&HF0EAE8&} all
+Dialogue: 0,0:13:43.00,0:13:43.52,Cap,,0,0,0,,Run uv run pytest. Exit code zero means {\c&H3AA4F0&}all{\c&HF0EAE8&}
+Dialogue: 0,0:13:43.29,0:13:43.76,Cap,,0,0,0,,{\c&H3AA4F0&}tests{\c&HF0EAE8&} passed. Exit code one tells GitHub Actions
+Dialogue: 0,0:13:43.76,0:13:44.78,Cap,,0,0,0,,tests {\c&H3AA4F0&}passed.{\c&HF0EAE8&} Exit code one tells GitHub Actions
+Dialogue: 0,0:13:44.78,0:13:45.34,Cap,,0,0,0,,tests passed. {\c&H3AA4F0&}Exit{\c&HF0EAE8&} code one tells GitHub Actions
+Dialogue: 0,0:13:45.34,0:13:45.69,Cap,,0,0,0,,tests passed. Exit {\c&H3AA4F0&}code{\c&HF0EAE8&} one tells GitHub Actions
+Dialogue: 0,0:13:45.69,0:13:46.02,Cap,,0,0,0,,tests passed. Exit code {\c&H3AA4F0&}one{\c&HF0EAE8&} tells GitHub Actions
+Dialogue: 0,0:13:46.02,0:13:46.41,Cap,,0,0,0,,tests passed. Exit code one {\c&H3AA4F0&}tells{\c&HF0EAE8&} GitHub Actions
+Dialogue: 0,0:13:46.41,0:13:46.92,Cap,,0,0,0,,tests passed. Exit code one tells {\c&H3AA4F0&}GitHub{\c&HF0EAE8&} Actions
+Dialogue: 0,0:13:46.92,0:13:47.77,Cap,,0,0,0,,tests passed. Exit code one tells GitHub {\c&H3AA4F0&}Actions{\c&HF0EAE8&}
+Dialogue: 0,0:13:47.53,0:13:47.67,Cap,,0,0,0,,{\c&H3AA4F0&}to{\c&HF0EAE8&} block a broken release.
+Dialogue: 0,0:13:47.67,0:13:48.05,Cap,,0,0,0,,to {\c&H3AA4F0&}block{\c&HF0EAE8&} a broken release.
+Dialogue: 0,0:13:48.05,0:13:48.12,Cap,,0,0,0,,to block {\c&H3AA4F0&}a{\c&HF0EAE8&} broken release.
+Dialogue: 0,0:13:48.12,0:13:48.58,Cap,,0,0,0,,to block a {\c&H3AA4F0&}broken{\c&HF0EAE8&} release.
+Dialogue: 0,0:13:48.58,0:13:49.41,Cap,,0,0,0,,to block a broken {\c&H3AA4F0&}release.{\c&HF0EAE8&}
+Dialogue: 0,0:13:50.77,0:13:51.29,Cap,,0,0,0,,{\c&H3AA4F0&}Here{\c&HF0EAE8&} is your complete Zero to Advanced Python
+Dialogue: 0,0:13:51.29,0:13:51.48,Cap,,0,0,0,,Here {\c&H3AA4F0&}is{\c&HF0EAE8&} your complete Zero to Advanced Python
+Dialogue: 0,0:13:51.48,0:13:51.66,Cap,,0,0,0,,Here is {\c&H3AA4F0&}your{\c&HF0EAE8&} complete Zero to Advanced Python
+Dialogue: 0,0:13:51.66,0:13:52.23,Cap,,0,0,0,,Here is your {\c&H3AA4F0&}complete{\c&HF0EAE8&} Zero to Advanced Python
+Dialogue: 0,0:13:52.23,0:13:52.66,Cap,,0,0,0,,Here is your complete {\c&H3AA4F0&}Zero{\c&HF0EAE8&} to Advanced Python
+Dialogue: 0,0:13:52.66,0:13:52.86,Cap,,0,0,0,,Here is your complete Zero {\c&H3AA4F0&}to{\c&HF0EAE8&} Advanced Python
+Dialogue: 0,0:13:52.86,0:13:53.50,Cap,,0,0,0,,Here is your complete Zero to {\c&H3AA4F0&}Advanced{\c&HF0EAE8&} Python
+Dialogue: 0,0:13:53.50,0:13:54.25,Cap,,0,0,0,,Here is your complete Zero to Advanced {\c&H3AA4F0&}Python{\c&HF0EAE8&}
+Dialogue: 0,0:13:54.02,0:13:54.48,Cap,,0,0,0,,{\c&H3AA4F0&}mission{\c&HF0EAE8&} for support-ai.
+Dialogue: 0,0:13:54.48,0:13:54.67,Cap,,0,0,0,,mission {\c&H3AA4F0&}for{\c&HF0EAE8&} support-ai.
+Dialogue: 0,0:13:54.67,0:13:56.38,Cap,,0,0,0,,mission for {\c&H3AA4F0&}support-ai.{\c&HF0EAE8&}
+Dialogue: 0,0:13:56.98,0:13:58.27,Cap,,0,0,0,,{\c&H3AA4F0&}Foundations:{\c&HF0EAE8&} set up uv init,
+Dialogue: 0,0:13:58.27,0:13:58.66,Cap,,0,0,0,,Foundations: {\c&H3AA4F0&}set{\c&HF0EAE8&} up uv init,
+Dialogue: 0,0:13:58.66,0:13:58.83,Cap,,0,0,0,,Foundations: set {\c&H3AA4F0&}up{\c&HF0EAE8&} uv init,
+Dialogue: 0,0:13:58.83,0:14:00.44,Cap,,0,0,0,,Foundations: set up {\c&H3AA4F0&}uv init,{\c&HF0EAE8&}
+Dialogue: 0,0:14:00.44,0:14:00.72,Cap,,0,0,0,,{\c&H3AA4F0&}add{\c&HF0EAE8&} pandas, pytest, and pydantic,
+Dialogue: 0,0:14:00.72,0:14:01.66,Cap,,0,0,0,,add {\c&H3AA4F0&}pandas,{\c&HF0EAE8&} pytest, and pydantic,
+Dialogue: 0,0:14:01.66,0:14:02.50,Cap,,0,0,0,,add pandas, {\c&H3AA4F0&}pytest,{\c&HF0EAE8&} and pydantic,
+Dialogue: 0,0:14:02.50,0:14:02.76,Cap,,0,0,0,,add pandas, pytest, {\c&H3AA4F0&}and{\c&HF0EAE8&} pydantic,
+Dialogue: 0,0:14:02.76,0:14:03.88,Cap,,0,0,0,,add pandas, pytest, and {\c&H3AA4F0&}pydantic,{\c&HF0EAE8&}
+Dialogue: 0,0:14:03.79,0:14:04.09,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} build your Ticket dataclass with type hints.
+Dialogue: 0,0:14:04.09,0:14:04.40,Cap,,0,0,0,,and {\c&H3AA4F0&}build{\c&HF0EAE8&} your Ticket dataclass with type hints.
+Dialogue: 0,0:14:04.40,0:14:04.58,Cap,,0,0,0,,and build {\c&H3AA4F0&}your{\c&HF0EAE8&} Ticket dataclass with type hints.
+Dialogue: 0,0:14:04.58,0:14:04.95,Cap,,0,0,0,,and build your {\c&H3AA4F0&}Ticket{\c&HF0EAE8&} dataclass with type hints.
+Dialogue: 0,0:14:04.95,0:14:05.76,Cap,,0,0,0,,and build your Ticket {\c&H3AA4F0&}dataclass{\c&HF0EAE8&} with type hints.
+Dialogue: 0,0:14:05.76,0:14:05.97,Cap,,0,0,0,,and build your Ticket dataclass {\c&H3AA4F0&}with{\c&HF0EAE8&} type hints.
+Dialogue: 0,0:14:05.97,0:14:06.34,Cap,,0,0,0,,and build your Ticket dataclass with {\c&H3AA4F0&}type{\c&HF0EAE8&} hints.
+Dialogue: 0,0:14:06.34,0:14:07.12,Cap,,0,0,0,,and build your Ticket dataclass with type {\c&H3AA4F0&}hints.{\c&HF0EAE8&}
+Dialogue: 0,0:14:07.72,0:14:08.90,Cap,,0,0,0,,{\c&H3AA4F0&}Intermediate:{\c&HF0EAE8&} write a pandas cleaner,
+Dialogue: 0,0:14:08.90,0:14:09.35,Cap,,0,0,0,,Intermediate: {\c&H3AA4F0&}write{\c&HF0EAE8&} a pandas cleaner,
+Dialogue: 0,0:14:09.35,0:14:09.43,Cap,,0,0,0,,Intermediate: write {\c&H3AA4F0&}a{\c&HF0EAE8&} pandas cleaner,
+Dialogue: 0,0:14:09.43,0:14:10.07,Cap,,0,0,0,,Intermediate: write a {\c&H3AA4F0&}pandas{\c&HF0EAE8&} cleaner,
+Dialogue: 0,0:14:10.07,0:14:10.89,Cap,,0,0,0,,Intermediate: write a pandas {\c&H3AA4F0&}cleaner,{\c&HF0EAE8&}
+Dialogue: 0,0:14:10.79,0:14:11.26,Cap,,0,0,0,,{\c&H3AA4F0&}safe{\c&HF0EAE8&} pathlib and JSON loader,
+Dialogue: 0,0:14:11.26,0:14:11.92,Cap,,0,0,0,,safe {\c&H3AA4F0&}pathlib{\c&HF0EAE8&} and JSON loader,
+Dialogue: 0,0:14:11.92,0:14:12.18,Cap,,0,0,0,,safe pathlib {\c&H3AA4F0&}and{\c&HF0EAE8&} JSON loader,
+Dialogue: 0,0:14:12.18,0:14:12.53,Cap,,0,0,0,,safe pathlib and {\c&H3AA4F0&}JSON{\c&HF0EAE8&} loader,
+Dialogue: 0,0:14:12.53,0:14:13.35,Cap,,0,0,0,,safe pathlib and JSON {\c&H3AA4F0&}loader,{\c&HF0EAE8&}
+Dialogue: 0,0:14:13.36,0:14:13.76,Cap,,0,0,0,,{\c&H3AA4F0&}try{\c&HF0EAE8&} except logging, and a lazy yield generator.
+Dialogue: 0,0:14:13.76,0:14:14.34,Cap,,0,0,0,,try {\c&H3AA4F0&}except{\c&HF0EAE8&} logging, and a lazy yield generator.
+Dialogue: 0,0:14:14.34,0:14:15.07,Cap,,0,0,0,,try except {\c&H3AA4F0&}logging,{\c&HF0EAE8&} and a lazy yield generator.
+Dialogue: 0,0:14:15.07,0:14:15.34,Cap,,0,0,0,,try except logging, {\c&H3AA4F0&}and{\c&HF0EAE8&} a lazy yield generator.
+Dialogue: 0,0:14:15.34,0:14:15.39,Cap,,0,0,0,,try except logging, and {\c&H3AA4F0&}a{\c&HF0EAE8&} lazy yield generator.
+Dialogue: 0,0:14:15.39,0:14:15.92,Cap,,0,0,0,,try except logging, and a {\c&H3AA4F0&}lazy{\c&HF0EAE8&} yield generator.
+Dialogue: 0,0:14:15.92,0:14:16.26,Cap,,0,0,0,,try except logging, and a lazy {\c&H3AA4F0&}yield{\c&HF0EAE8&} generator.
+Dialogue: 0,0:14:16.26,0:14:17.35,Cap,,0,0,0,,try except logging, and a lazy yield {\c&H3AA4F0&}generator.{\c&HF0EAE8&}
+Dialogue: 0,0:14:17.94,0:14:19.08,Cap,,0,0,0,,{\c&H3AA4F0&}Advanced:{\c&HF0EAE8&} add a retry decorator,
+Dialogue: 0,0:14:19.08,0:14:19.39,Cap,,0,0,0,,Advanced: {\c&H3AA4F0&}add{\c&HF0EAE8&} a retry decorator,
+Dialogue: 0,0:14:19.39,0:14:19.46,Cap,,0,0,0,,Advanced: add {\c&H3AA4F0&}a{\c&HF0EAE8&} retry decorator,
+Dialogue: 0,0:14:19.46,0:14:20.06,Cap,,0,0,0,,Advanced: add a {\c&H3AA4F0&}retry{\c&HF0EAE8&} decorator,
+Dialogue: 0,0:14:20.06,0:14:21.12,Cap,,0,0,0,,Advanced: add a retry {\c&H3AA4F0&}decorator,{\c&HF0EAE8&}
+Dialogue: 0,0:14:21.08,0:14:21.83,Cap,,0,0,0,,{\c&H3AA4F0&}validate{\c&HF0EAE8&} LLM output with Pydantic,
+Dialogue: 0,0:14:21.83,0:14:22.71,Cap,,0,0,0,,validate {\c&H3AA4F0&}LLM{\c&HF0EAE8&} output with Pydantic,
+Dialogue: 0,0:14:22.71,0:14:23.26,Cap,,0,0,0,,validate LLM {\c&H3AA4F0&}output{\c&HF0EAE8&} with Pydantic,
+Dialogue: 0,0:14:23.26,0:14:23.48,Cap,,0,0,0,,validate LLM output {\c&H3AA4F0&}with{\c&HF0EAE8&} Pydantic,
+Dialogue: 0,0:14:23.48,0:14:24.64,Cap,,0,0,0,,validate LLM output with {\c&H3AA4F0&}Pydantic,{\c&HF0EAE8&}
+Dialogue: 0,0:14:24.52,0:14:24.87,Cap,,0,0,0,,{\c&H3AA4F0&}call{\c&HF0EAE8&} two mock endpoints with asyncio.gather(),
+Dialogue: 0,0:14:24.87,0:14:25.01,Cap,,0,0,0,,call {\c&H3AA4F0&}two{\c&HF0EAE8&} mock endpoints with asyncio.gather(),
+Dialogue: 0,0:14:25.01,0:14:25.38,Cap,,0,0,0,,call two {\c&H3AA4F0&}mock{\c&HF0EAE8&} endpoints with asyncio.gather(),
+Dialogue: 0,0:14:25.38,0:14:26.05,Cap,,0,0,0,,call two mock {\c&H3AA4F0&}endpoints{\c&HF0EAE8&} with asyncio.gather(),
+Dialogue: 0,0:14:26.05,0:14:26.28,Cap,,0,0,0,,call two mock endpoints {\c&H3AA4F0&}with{\c&HF0EAE8&} asyncio.gather(),
+Dialogue: 0,0:14:26.28,0:14:27.69,Cap,,0,0,0,,call two mock endpoints with {\c&H3AA4F0&}asyncio.gather(),{\c&HF0EAE8&}
+Dialogue: 0,0:14:27.60,0:14:27.91,Cap,,0,0,0,,{\c&H3AA4F0&}and{\c&HF0EAE8&} pass pytest checks.
+Dialogue: 0,0:14:27.91,0:14:28.27,Cap,,0,0,0,,and {\c&H3AA4F0&}pass{\c&HF0EAE8&} pytest checks.
+Dialogue: 0,0:14:28.27,0:14:28.87,Cap,,0,0,0,,and pass {\c&H3AA4F0&}pytest{\c&HF0EAE8&} checks.
+Dialogue: 0,0:14:28.87,0:14:29.67,Cap,,0,0,0,,and pass pytest {\c&H3AA4F0&}checks.{\c&HF0EAE8&}
+Dialogue: 0,0:14:30.28,0:14:30.90,Cap,,0,0,0,,{\c&H3AA4F0&}Complete{\c&HF0EAE8&} this checklist, and you are fully ready
+Dialogue: 0,0:14:30.90,0:14:31.15,Cap,,0,0,0,,Complete {\c&H3AA4F0&}this{\c&HF0EAE8&} checklist, and you are fully ready
+Dialogue: 0,0:14:31.15,0:14:32.02,Cap,,0,0,0,,Complete this {\c&H3AA4F0&}checklist,{\c&HF0EAE8&} and you are fully ready
+Dialogue: 0,0:14:32.02,0:14:32.27,Cap,,0,0,0,,Complete this checklist, {\c&H3AA4F0&}and{\c&HF0EAE8&} you are fully ready
+Dialogue: 0,0:14:32.27,0:14:32.40,Cap,,0,0,0,,Complete this checklist, and {\c&H3AA4F0&}you{\c&HF0EAE8&} are fully ready
+Dialogue: 0,0:14:32.40,0:14:32.52,Cap,,0,0,0,,Complete this checklist, and you {\c&H3AA4F0&}are{\c&HF0EAE8&} fully ready
+Dialogue: 0,0:14:32.52,0:14:32.88,Cap,,0,0,0,,Complete this checklist, and you are {\c&H3AA4F0&}fully{\c&HF0EAE8&} ready
+Dialogue: 0,0:14:32.88,0:14:33.51,Cap,,0,0,0,,Complete this checklist, and you are fully {\c&H3AA4F0&}ready{\c&HF0EAE8&}
+Dialogue: 0,0:14:33.28,0:14:33.47,Cap,,0,0,0,,{\c&H3AA4F0&}for{\c&HF0EAE8&} Stage zero and Stage one of the
+Dialogue: 0,0:14:33.47,0:14:33.89,Cap,,0,0,0,,for {\c&H3AA4F0&}Stage{\c&HF0EAE8&} zero and Stage one of the
+Dialogue: 0,0:14:33.89,0:14:34.39,Cap,,0,0,0,,for Stage {\c&H3AA4F0&}zero{\c&HF0EAE8&} and Stage one of the
+Dialogue: 0,0:14:34.39,0:14:34.67,Cap,,0,0,0,,for Stage zero {\c&H3AA4F0&}and{\c&HF0EAE8&} Stage one of the
+Dialogue: 0,0:14:34.67,0:14:35.09,Cap,,0,0,0,,for Stage zero and {\c&H3AA4F0&}Stage{\c&HF0EAE8&} one of the
+Dialogue: 0,0:14:35.09,0:14:35.34,Cap,,0,0,0,,for Stage zero and Stage {\c&H3AA4F0&}one{\c&HF0EAE8&} of the
+Dialogue: 0,0:14:35.34,0:14:35.45,Cap,,0,0,0,,for Stage zero and Stage one {\c&H3AA4F0&}of{\c&HF0EAE8&} the
+Dialogue: 0,0:14:35.45,0:14:35.92,Cap,,0,0,0,,for Stage zero and Stage one of {\c&H3AA4F0&}the{\c&HF0EAE8&}
+Dialogue: 0,0:14:35.68,0:14:36.29,Cap,,0,0,0,,{\c&H3AA4F0&}AI{\c&HF0EAE8&} Engineer Roadmap.
+Dialogue: 0,0:14:36.29,0:14:36.95,Cap,,0,0,0,,AI {\c&H3AA4F0&}Engineer{\c&HF0EAE8&} Roadmap.
+Dialogue: 0,0:14:36.95,0:14:37.85,Cap,,0,0,0,,AI Engineer {\c&H3AA4F0&}Roadmap.{\c&HF0EAE8&}
+Dialogue: 0,0:14:38.35,0:14:38.92,Cap,,0,0,0,,{\c&H3AA4F0&}Next{\c&HF0EAE8&} episode: Git commits,
+Dialogue: 0,0:14:38.92,0:14:39.85,Cap,,0,0,0,,Next {\c&H3AA4F0&}episode:{\c&HF0EAE8&} Git commits,
+Dialogue: 0,0:14:39.85,0:14:40.15,Cap,,0,0,0,,Next episode: {\c&H3AA4F0&}Git{\c&HF0EAE8&} commits,
+Dialogue: 0,0:14:40.15,0:14:40.97,Cap,,0,0,0,,Next episode: Git {\c&H3AA4F0&}commits,{\c&HF0EAE8&}
+Dialogue: 0,0:14:40.85,0:14:41.80,Cap,,0,0,0,,{\c&H3AA4F0&}branches,{\c&HF0EAE8&} and pull requests.
+Dialogue: 0,0:14:41.80,0:14:42.15,Cap,,0,0,0,,branches, {\c&H3AA4F0&}and{\c&HF0EAE8&} pull requests.
+Dialogue: 0,0:14:42.15,0:14:42.43,Cap,,0,0,0,,branches, and {\c&H3AA4F0&}pull{\c&HF0EAE8&} requests.
+Dialogue: 0,0:14:42.43,0:14:43.51,Cap,,0,0,0,,branches, and pull {\c&H3AA4F0&}requests.{\c&HF0EAE8&}
+Dialogue: 0,0:14:43.78,0:14:44.12,Cap,,0,0,0,,{\c&H3AA4F0&}See{\c&HF0EAE8&} you there.
+Dialogue: 0,0:14:44.12,0:14:44.32,Cap,,0,0,0,,See {\c&H3AA4F0&}you{\c&HF0EAE8&} there.
+Dialogue: 0,0:14:44.32,0:14:45.05,Cap,,0,0,0,,See you {\c&H3AA4F0&}there.{\c&HF0EAE8&}

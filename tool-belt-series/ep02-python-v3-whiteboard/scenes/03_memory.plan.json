@@ -1,0 +1,84 @@
+{
+  "scene_id": "memory",
+  "duration": 63.078,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "nametag",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 381,
+          "xmax": 475
+        }
+      ],
+      "start": 2.2,
+      "end": 8.321
+    },
+    {
+      "label": "five_types",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 484,
+          "ymax": 381,
+          "xmax": 978
+        }
+      ],
+      "start": 8.421,
+      "end": 22.758
+    },
+    {
+      "label": "immutable",
+      "boxes": [
+        {
+          "ymin": 397,
+          "xmin": 22,
+          "ymax": 792,
+          "xmax": 475
+        }
+      ],
+      "start": 22.858,
+      "end": 39.677
+    },
+    {
+      "label": "mutable",
+      "boxes": [
+        {
+          "ymin": 397,
+          "xmin": 484,
+          "ymax": 792,
+          "xmax": 978
+        }
+      ],
+      "start": 39.777,
+      "end": 51.593
+    },
+    {
+      "label": "mistake",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 51.693,
+      "end": 61.478
+    }
+  ]
+}

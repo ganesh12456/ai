@@ -1,0 +1,71 @@
+{
+  "scene_id": "control",
+  "duration": 54.958,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "fork",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 328
+        }
+      ],
+      "start": 2.2,
+      "end": 15.653
+    },
+    {
+      "label": "loops",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 336,
+          "ymax": 797,
+          "xmax": 650
+        }
+      ],
+      "start": 15.753,
+      "end": 34.63
+    },
+    {
+      "label": "comp",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 658,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 34.73,
+      "end": 45.066
+    },
+    {
+      "label": "mistake",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 45.166,
+      "end": 53.358
+    }
+  ]
+}

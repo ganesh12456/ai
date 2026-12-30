@@ -1,0 +1,58 @@
+{
+  "scene_id": "typing_pydantic",
+  "duration": 47.175,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "shield_flow",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 492
+        }
+      ],
+      "start": 2.2,
+      "end": 17.744
+    },
+    {
+      "label": "pydantic_code",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 503,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 17.844,
+      "end": 36.617
+    },
+    {
+      "label": "banner",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 36.717,
+      "end": 45.575
+    }
+  ]
+}

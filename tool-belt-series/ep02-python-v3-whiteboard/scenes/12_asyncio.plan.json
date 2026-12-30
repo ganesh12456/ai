@@ -1,0 +1,71 @@
+{
+  "scene_id": "asyncio",
+  "duration": 51.911,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "seq_bars",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 450,
+          "xmax": 492
+        }
+      ],
+      "start": 2.2,
+      "end": 18.852
+    },
+    {
+      "label": "async_bars",
+      "boxes": [
+        {
+          "ymin": 467,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 492
+        }
+      ],
+      "start": 18.952,
+      "end": 29.107
+    },
+    {
+      "label": "async_code",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 503,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 29.207,
+      "end": 38.648
+    },
+    {
+      "label": "rule",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 38.748,
+      "end": 50.311
+    }
+  ]
+}

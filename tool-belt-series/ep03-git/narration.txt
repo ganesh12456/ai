@@ -1,0 +1,86 @@
+## intro
+[[i1]] Every YouTube tutorial teaches Git as a list of commands to memorize.
+[[i2]] Type git add, type git commit, type git push, and pray nothing breaks.
+[[i3]] The moment a merge conflict hits, or a reset wipes your work, everything feels like black magic.
+[[i4]] Today, we are opening the hood. We are going to look directly inside the dot git folder and watch what actually happens inside the system, byte by byte, using one real project.
+
+## story
+[[s1]] Meet our real example: support dash ai, a Python service that routes incoming customer tickets.
+[[s2]] Right now, our folder has just two files: router dot pie and config dot json.
+[[s3]] Over the next few minutes, we will track this codebase as we add features, fix an urgent production bug on main, collide on the exact same line of code, and rescue a commit after an accidental hard reset.
+[[s4]] Every time we run a command on the left, watch the real internal data structures react on the right.
+
+## objects
+[[o1]] First, we run git init. Git does not connect to any server. It simply creates one hidden directory: dot git.
+[[o2]] Inside dot git slash objects sits the heart of Git: a content-addressable key-value database.
+[[o3]] Here is the biggest myth people believe: Git does not store a chain of file diffs. It stores full compressed snapshots of your content.
+[[o4]] Watch what happens when Git stores router dot pie. First, it prepends a tiny header: blob, space, the byte size, and a null byte.
+[[o5]] Next, it hashes that combined stream with SHA one, producing a forty-character fingerprint like a4f9c2.
+[[o6]] Then it compresses the bytes with z lib, and saves the file inside dot git slash objects, using the first two hex characters as the folder name.
+[[o7]] Because the key is derived from the content itself, identical files always produce the exact same hash, and changing even one character creates a brand-new object.
+
+## zones
+[[z1]] To understand every Git command, picture three zones inside your laptop.
+[[z2]] On the left is your Working Tree: the normal files you edit in your code editor.
+[[z3]] In the middle is the Staging Area, which is actually a single binary file called dot git slash index.
+[[z4]] On the right is the Object Store inside dot git slash objects: your permanent immutable database.
+[[z5]] Now watch what git add router dot pie actually does under the hood. Most people think it just marks a file for later.
+[[z6]] In reality, git add hashes router dot pie right now, writes the compressed blob into dot git slash objects, and records its mode, hash, and filename as a row in dot git slash index.
+[[z7]] Now we run git add config dot json. Another blob lands in the object store, and a second row appears in the index.
+
+## commits
+[[c1]] Now we run git commit dash m initial router. Watch the three-level object graph snap into place.
+[[c2]] First, Git reads every row in dot git slash index and creates a Tree object: a directory snapshot mapping filenames to blob hashes.
+[[c3]] Next, Git wraps that tree inside a Commit object, storing the tree hash, your author metadata, timestamp, message, and a parent pointer, which is null for our first commit.
+[[c4]] Finally, Git hashes that commit object to get c1a0e8, stores it in dot git slash objects, and writes that hash into the main branch pointer.
+[[c5]] Now watch the magic of deduplication. Suppose we edit one line in router dot pie, leave config dot json untouched, and commit again.
+[[c6]] Git writes a new blob for the updated router dot pie, and a new tree object. Look closely at that new tree: it simply points to the existing config dot json blob without duplicating a single byte.
+[[c7]] Commit two points to the new tree and sets its parent to commit one. Your history is literally a linked graph of immutable snapshots.
+
+## branches
+[[b1]] Now let us demystify branches. When you run git branch feat slash embeddings, does Git copy your whole repository?
+[[b2]] Not at all. Inside dot git slash refs slash heads, Git creates one tiny forty-one-byte text file named feat slash embeddings, containing only the forty-character hash of commit two plus a newline.
+[[b3]] That is why creating a branch in Git takes less than a millisecond. A branch is just a movable sticky note pointing to a commit hash.
+[[b4]] So how does Git know which branch you are currently on? One more tiny file: dot git slash head.
+[[b5]] Right now, head contains the text ref: refs slash heads slash main. It is a symbolic pointer to a branch pointer.
+[[b6]] When we run git switch feat slash embeddings, Git simply rewrites dot git slash head to point to feat slash embeddings, and syncs your index and working tree to match that commit.
+[[b7]] Now when we commit our new embedding classifier as commit three, head stays pointed at feat slash embeddings, and Git automatically slides that branch file forward to commit three, while main stays behind on commit two.
+
+## merge
+[[m1]] Real engineering gets messy when two branches move at once. While you built embeddings on commit three, a teammate fixed a timeout bug on main, creating commit four.
+[[m2]] Now our commit graph has diverged. If main had not moved, Git would do a fast-forward: simply sliding the main pointer forward to commit three with zero new commits.
+[[m3]] But here, main has commit four and our feature has commit three. So when we run git merge feat slash embeddings, Git performs a three-way merge.
+[[m4]] First, Git walks the parent pointers backward to find the lowest common ancestor: commit two.
+[[m5]] Then Git compares the base commit two against both commit four on main and commit three on feat slash embeddings.
+[[m6]] If both branches edited the exact same line in router dot pie, Git pauses and writes conflict markers directly into your working file, showing both versions side by side.
+[[m7]] Once you choose the right code, run git add and git commit, Git creates a special merge commit, commit five, that has two parent pointers: commit four and commit three.
+
+## rebase
+[[r1]] Teams also use git rebase to keep history linear. Let us see what rebase actually does inside dot git slash objects.
+[[r2]] Imagine commit three sits on top of commit two, while main moved ahead to commit four.
+[[r3]] When you run git rebase main, Git does not magically move commit three. Remember, Git objects are immutable: changing a commit's parent changes its SHA one hash.
+[[r4]] Instead, Git extracts the diff between commit two and commit three, replays that patch on top of commit four, and writes a brand-new commit object with a completely new hash: commit three prime.
+[[r5]] Then Git moves the feat slash embeddings pointer to commit three prime, leaving the old commit three behind as an unreferenced orphan.
+[[r6]] That explains the golden rule of Git: never rebase commits you have already pushed to a shared branch, because rewriting hashes forces every teammate's graph out of sync.
+
+## reset
+[[x1]] Now for the moment every developer fears: accidentally wiping work with git reset.
+[[x2]] Reset simply rewinds up to three layers, depending on the flag you pass.
+[[x3]] Git reset dash dash soft only moves the current branch pointer backward. Your index and working tree stay untouched.
+[[x4]] Git reset dash dash mixed, the default, moves the branch pointer and resets dot git slash index, while keeping your working files safe.
+[[x5]] Git reset dash dash hard moves the branch pointer, resets the index, and overwrites your working tree. Our commit five looks completely gone from git log.
+[[x6]] Here is the system secret: git reset did not delete commit five from dot git slash objects. Unreferenced objects stay on disk until garbage collection runs weeks later.
+[[x7]] Better yet, Git records every single movement of head inside dot git slash logs slash head. Running git reflog prints that safety journal.
+[[x8]] Spot the old hash for commit five, run git reset dash dash hard to that hash, and your branch pointer snaps right back, restoring every single file.
+
+## remote
+[[t1]] Finally, how does your local graph sync with GitHub? Even remotes are just local pointer files.
+[[t2]] Inside dot git slash refs slash remotes, Git keeps a read-only bookmark called origin slash main, remembering where the server was the last time you talked.
+[[t3]] When you run git fetch, Git compares hashes with the server, downloads only the missing compressed objects into your local dot git slash objects, and updates origin slash main. Your own main branch is untouched.
+[[t4]] Git pull is simply two steps back to back: git fetch, followed immediately by git merge into your current branch.
+[[t5]] And git push runs in reverse: Git packs only the objects the server is missing, sends them over the wire, and asks the server to fast-forward its main pointer.
+
+## summary
+[[u1]] Step back and look at how simple the entire system really is.
+[[u2]] Every Git command you will ever run just manipulates four tiny building blocks: immutable objects in dot git slash objects, the binary staging table in dot git slash index, forty-one-byte ref pointers, and the commit graph they form.
+[[u3]] Stop memorizing commands. Picture the graph, track the pointers, and Git becomes one of the cleanest systems in software engineering.

@@ -1,0 +1,475 @@
+1
+00:00:00,347 --> 00:00:04,277
+Welcome to the complete Python guide for AI engineering.
+
+2
+00:00:04,766 --> 00:00:06,405
+Zero to advanced.
+
+3
+00:00:07,258 --> 00:00:08,327
+In this video,
+
+4
+00:00:08,508 --> 00:00:11,452
+we start from the very first line of code,
+
+5
+00:00:11,730 --> 00:00:15,258
+and climb all the way to advanced production Python.
+
+6
+00:00:16,116 --> 00:00:17,324
+Simple English,
+
+7
+00:00:17,463 --> 00:00:18,810
+visual diagrams,
+
+8
+00:00:18,949 --> 00:00:22,449
+and real code from our support-ai project.
+
+9
+00:00:22,928 --> 00:00:24,386
+No blank screens,
+
+10
+00:00:24,553 --> 00:00:25,706
+and no rush.
+
+11
+00:00:26,566 --> 00:00:28,261
+We cover three levels.
+
+12
+00:00:28,744 --> 00:00:29,564
+Basics,
+
+13
+00:00:29,689 --> 00:00:30,564
+Intermediate,
+
+14
+00:00:30,730 --> 00:00:31,786
+and Advanced.
+
+15
+00:00:32,263 --> 00:00:33,263
+Let's begin.
+
+16
+00:00:34,864 --> 00:00:38,961
+Why is Python the number one language for AI engineering?
+
+17
+00:00:39,786 --> 00:00:41,550
+Think of a movie director.
+
+18
+00:00:42,012 --> 00:00:43,456
+Python gives clear,
+
+19
+00:00:43,707 --> 00:00:45,498
+readable instructions.
+
+20
+00:00:46,354 --> 00:00:47,256
+Under the hood,
+
+21
+00:00:47,409 --> 00:00:49,423
+fast crews do the heavy work.
+
+22
+00:00:49,907 --> 00:00:54,170
+C and C++ inside NumPy and pandas,
+
+23
+00:00:54,420 --> 00:00:57,059
+GPU kernels inside PyTorch,
+
+24
+00:00:57,240 --> 00:01:00,045
+and Rust inside uv and Pydantic.
+
+25
+00:01:00,884 --> 00:01:02,523
+So remember this rule.
+
+26
+00:01:02,998 --> 00:01:06,623
+Python is fast because it commands fast engines.
+
+27
+00:01:08,225 --> 00:01:11,045
+Every Python program works with data.
+
+28
+00:01:11,518 --> 00:01:14,602
+Think of a variable as a name tag pointing to
+
+29
+00:01:14,616 --> 00:01:16,074
+an object in memory.
+
+30
+00:01:16,938 --> 00:01:20,105
+Five core types cover almost everything.
+
+31
+00:01:20,586 --> 00:01:21,836
+String for text,
+
+32
+00:01:22,017 --> 00:01:23,683
+int for whole numbers,
+
+33
+00:01:23,822 --> 00:01:26,919
+float for decimals like zero point nine two,
+
+34
+00:01:27,058 --> 00:01:28,878
+bool for True or False,
+
+35
+00:01:29,017 --> 00:01:30,531
+and None for empty.
+
+36
+00:01:31,375 --> 00:01:34,097
+Now an important intermediate idea.
+
+37
+00:01:34,554 --> 00:01:37,359
+Mutable versus immutable objects.
+
+38
+00:01:38,214 --> 00:01:39,728
+Immutable objects,
+
+39
+00:01:39,867 --> 00:01:40,770
+like strings,
+
+40
+00:01:40,923 --> 00:01:41,353
+ints,
+
+41
+00:01:41,478 --> 00:01:42,423
+and tuples,
+
+42
+00:01:42,589 --> 00:01:44,520
+cannot be changed in place.
+
+43
+00:01:45,000 --> 00:01:47,431
+Updating creates a new object.
+
+44
+00:01:48,294 --> 00:01:49,739
+Mutable objects,
+
+45
+00:01:49,892 --> 00:01:51,781
+like lists and dictionaries,
+
+46
+00:01:52,044 --> 00:01:53,753
+can be changed in place.
+
+47
+00:01:54,262 --> 00:01:57,109
+If two variables point to the same list,
+
+48
+00:01:57,262 --> 00:01:59,359
+changing one changes the other.
+
+49
+00:02:00,210 --> 00:02:01,516
+Beginner mistake.
+
+50
+00:02:01,986 --> 00:02:04,805
+Mixing up text five and number five.
+
+51
+00:02:05,272 --> 00:02:07,467
+Use type of x to inspect,
+
+52
+00:02:07,633 --> 00:02:09,703
+and int of x to convert.
+
+53
+00:02:11,303 --> 00:02:14,636
+Now let's compare Python's four core containers.
+
+54
+00:02:15,127 --> 00:02:15,696
+List,
+
+55
+00:02:15,863 --> 00:02:16,474
+tuple,
+
+56
+00:02:16,682 --> 00:02:17,502
+dictionary,
+
+57
+00:02:17,669 --> 00:02:18,488
+and set.
+
+58
+00:02:19,326 --> 00:02:20,784
+A list is an ordered,
+
+59
+00:02:20,937 --> 00:02:23,992
+changeable sequence inside square brackets.
+
+60
+00:02:24,476 --> 00:02:26,420
+Great for a batch of tickets.
+
+61
+00:02:27,277 --> 00:02:28,735
+A tuple is ordered,
+
+62
+00:02:28,888 --> 00:02:30,763
+but locked and unchangeable,
+
+63
+00:02:30,943 --> 00:02:32,652
+inside round brackets.
+
+64
+00:02:33,175 --> 00:02:35,925
+Great for fixed coordinates or pairs.
+
+65
+00:02:36,792 --> 00:02:41,528
+A dictionary stores key and value pairs inside curly braces.
+
+66
+00:02:42,018 --> 00:02:44,309
+Think of a labeled filing cabinet.
+
+67
+00:02:44,789 --> 00:02:47,067
+Lookup takes one instant step,
+
+68
+00:02:47,442 --> 00:02:49,372
+even with a million items.
+
+69
+00:02:50,236 --> 00:02:52,820
+A set keeps only unique items.
+
+70
+00:02:53,320 --> 00:02:57,653
+Fast for removing duplicates and checking if a value exists.
+
+71
+00:02:58,498 --> 00:03:00,318
+In support-ai,
+
+72
+00:03:00,471 --> 00:03:02,221
+one ticket is a dictionary,
+
+73
+00:03:02,373 --> 00:03:05,429
+and the full dataset is a list of dictionaries.
+
+74
+00:03:07,039 --> 00:03:08,414
+Once you have data,
+
+75
+00:03:08,636 --> 00:03:11,622
+your program makes decisions and repeats work.
+
+76
+00:03:12,449 --> 00:03:13,060
+An if,
+
+77
+00:03:13,226 --> 00:03:13,810
+elif,
+
+78
+00:03:13,935 --> 00:03:17,032
+and else statement acts like a fork in the road.
+
+79
+00:03:17,506 --> 00:03:22,228
+Indentation of four spaces shows what runs inside each branch.
+
+80
+00:03:23,086 --> 00:03:26,267
+A for loop walks through every ticket in a list.
+
+81
+00:03:26,766 --> 00:03:30,599
+A while loop keeps running until a condition turns False.
+
+82
+00:03:31,451 --> 00:03:34,132
+Two built in helpers make loops cleaner.
+
+83
+00:03:34,603 --> 00:03:37,853
+Enumerate gives you both the index and the item.
+
+84
+00:03:38,338 --> 00:03:41,227
+Zip walks through two lists side by side.
+
+85
+00:03:42,063 --> 00:03:45,479
+And a list comprehension shrinks a four line loop into
+
+86
+00:03:45,493 --> 00:03:46,813
+one readable line.
+
+87
+00:03:47,287 --> 00:03:51,245
+You can also write dictionary and set comprehensions the same
+
+88
+00:03:51,259 --> 00:03:51,662
+way.
+
+89
+00:03:52,499 --> 00:03:53,804
+Beginner mistake.
+
+90
+00:03:54,276 --> 00:03:56,957
+One equals sign assigns a value.
+
+91
+00:03:57,450 --> 00:04:00,394
+Two equals signs compare two values.
+
+92
+00:04:01,995 --> 00:04:03,911
+When you repeat the same code,
+
+93
+00:04:04,189 --> 00:04:06,064
+wrap it inside a function.
+
+94
+00:04:06,548 --> 00:04:07,742
+Think of a blender.
+
+95
+00:04:08,200 --> 00:04:09,450
+Inputs go in,
+
+96
+00:04:09,630 --> 00:04:10,977
+result comes out.
+
+97
+00:04:11,823 --> 00:04:12,962
+Use def,
+
+98
+00:04:13,156 --> 00:04:14,170
+a clear name,
+
+99
+00:04:14,337 --> 00:04:15,240
+parameters,
+
+100
+00:04:15,434 --> 00:04:16,684
+default values,
+
+101
+00:04:16,837 --> 00:04:17,712
+and return.
+
+102
+00:04:18,556 --> 00:04:19,403
+Type hints,
+
+103
+00:04:19,542 --> 00:04:22,653
+like text : str -> str,
+
+104
+00:04:22,889 --> 00:04:25,625
+document inputs and outputs for humans,
+
+105
+00:04:25,764 --> 00:04:26,486
+editors,
+
+106
+00:04:26,653 --> 00:04:27,820
+and Pydantic.
+
+107
+00:04:28,657 --> 00:04:30,393
+For flexible functions,
+
+108
+00:04:30,588 --> 00:04:34,796
+*args collects extra positional values into a tuple,
+
+109
+00:04:34,963 --> 00:04:39,866
+and **kwargs collects extra named values into a dictionary.
+
+110
+00:04:40,713 --> 00:04:44,074
+Python looks up variable names in four scopes,
+
+111
+00:04:44,213 --> 00:04:45,769
+called LEGB.
+
+112
+00:04:46,241 --> 00:04:46,963
+Local,
+
+113
+00:04:47,143 --> 00:04:48,046
+Enclosing,
+
+114
+00:04:48,157 --> 00:04:48,782
+Global,
+
+115
+00:04:48,921 --> 00:04:49,893
+and Built in.
+
+116
+00:04:50,740 --> 00:04:52,046
+Beginner mistake.
+
+117
+00:04:52,517 --> 00:04:54,670
+Confusing print and return.
+
+118
+00:04:55,136 --> 00:04:57,261
+Print shows text on screen.
+
+119
+00:04:57,737 --> 00:05:00,820
+Return sends the value back to your program.

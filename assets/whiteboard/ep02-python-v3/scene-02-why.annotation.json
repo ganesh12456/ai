@@ -1,0 +1,139 @@
+{
+  "sceneId": "scene-02-why",
+  "canvas": {
+    "width": 1344,
+    "height": 756
+  },
+  "storyBasis": "Ep02 Python v3 — why (35.0s–66.8s)",
+  "sceneDurationMs": 33361,
+  "elements": [
+    {
+      "id": "movie_director",
+      "label": "Movie Director",
+      "sequence": 1,
+      "narrativeRole": "Why is Python the number one language for AI engineering? Think of a movie director.",
+      "subtitle": "Why is Python the number one language for AI engineering? Think of a movie director.",
+      "type": "diagram",
+      "region": {
+        "x": 109,
+        "y": 272,
+        "width": 231,
+        "height": 211
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 1600,
+        "durationMs": 7452,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          109,
+          377
+        ],
+        "end": [
+          340,
+          377
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "python_commands",
+      "label": "Clear Instructions",
+      "sequence": 2,
+      "narrativeRole": "Python gives clear, readable instructions while fast crews do the heavy work.",
+      "subtitle": "Python gives clear, readable instructions while fast crews do the heavy work.",
+      "type": "diagram",
+      "region": {
+        "x": 430,
+        "y": 277,
+        "width": 242,
+        "height": 199
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 9302,
+        "durationMs": 7452,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          430,
+          376
+        ],
+        "end": [
+          672,
+          376
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "fast_engines",
+      "label": "Fast Engines",
+      "sequence": 3,
+      "narrativeRole": "C and C++ inside NumPy and pandas, GPU kernels inside PyTorch, and Rust inside uv and Pydantic.",
+      "subtitle": "C and C++ inside NumPy and pandas, GPU kernels inside PyTorch, and Rust inside uv and Pydantic.",
+      "type": "diagram",
+      "region": {
+        "x": 771,
+        "y": 208,
+        "width": 148,
+        "height": 341
+      },
+      "reveal": {
+        "direction": "bottom_to_top",
+        "startMs": 17004,
+        "durationMs": 7452,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          771,
+          378
+        ],
+        "end": [
+          919,
+          378
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "speed_rule",
+      "label": "Speed Rule",
+      "sequence": 4,
+      "narrativeRole": "Python is fast because it commands fast engines.",
+      "subtitle": "Python is fast because it commands fast engines.",
+      "type": "diagram",
+      "region": {
+        "x": 1032,
+        "y": 275,
+        "width": 202,
+        "height": 198
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 24706,
+        "durationMs": 7452,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          1032,
+          374
+        ],
+        "end": [
+          1234,
+          374
+        ],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

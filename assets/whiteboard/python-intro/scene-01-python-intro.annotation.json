@@ -1,0 +1,93 @@
+{
+  "sceneId": "scene-01",
+  "canvas": { "width": 1344, "height": 756 },
+  "storyBasis": "A visual explainer showing how Python turns simple programmer ideas into clean readable logic, provides a huge toolbox of libraries, and powers modern AI and real-world launches.",
+  "sceneDurationMs": 26800,
+  "elements": [
+    {
+      "id": "programmer_idea",
+      "label": "Programmer & Idea",
+      "sequence": 1,
+      "narrativeRole": "Opening setup: every great software idea starts with a programmer and a problem to solve",
+      "subtitle": "Every great software idea starts simply, with a programmer and a problem to solve.",
+      "type": "character",
+      "region": { "x": 80, "y": 230, "width": 246, "height": 298 },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 300,
+        "durationMs": 5500,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": { "start": [203, 240], "end": [203, 518], "easing": "easeInOut" }
+    },
+    {
+      "id": "python_snakes",
+      "label": "Python Emblem",
+      "sequence": 2,
+      "narrativeRole": "Introduces Python as the language turning ideas into working code",
+      "subtitle": "Python turns those ideas into clean, readable logic that flows step by step like plain English.",
+      "type": "symbol",
+      "region": { "x": 374, "y": 268, "width": 173, "height": 242 },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 6200,
+        "durationMs": 3200,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": { "start": [384, 389], "end": [537, 389], "easing": "easeInOut" }
+    },
+    {
+      "id": "logic_flowchart",
+      "label": "Readable Logic Flow",
+      "sequence": 3,
+      "narrativeRole": "Shows Python code flowing step by step like plain English",
+      "subtitle": "Python turns those ideas into clean, readable logic that flows step by step like plain English.",
+      "type": "diagram",
+      "region": { "x": 548, "y": 264, "width": 98, "height": 232 },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 9550,
+        "durationMs": 2950,
+        "maskPaddingPx": 10,
+        "protectedRegions": []
+      },
+      "handPath": { "start": [597, 274], "end": [597, 486], "easing": "easeInOut" }
+    },
+    {
+      "id": "libraries_toolbox",
+      "label": "Libraries Toolbox",
+      "sequence": 4,
+      "narrativeRole": "Represents Python's ecosystem of libraries for automation, data analysis, and apps",
+      "subtitle": "Its massive toolbox of libraries lets you automate tasks, analyze data, and build apps fast.",
+      "type": "object",
+      "region": { "x": 694, "y": 238, "width": 260, "height": 280 },
+      "reveal": {
+        "direction": "bottom_to_top",
+        "startMs": 12900,
+        "durationMs": 6600,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": { "start": [824, 508], "end": [824, 248], "easing": "easeInOut" }
+    },
+    {
+      "id": "ai_rocket",
+      "label": "AI & Rocket Launch",
+      "sequence": 5,
+      "narrativeRole": "Payoff: Python powers modern AI and turns simple scripts into real-world launches",
+      "subtitle": "That is why Python powers modern AI and helps turn simple scripts into real-world launches.",
+      "type": "object",
+      "region": { "x": 1000, "y": 248, "width": 264, "height": 260 },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 19900,
+        "durationMs": 5900,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": { "start": [1010, 378], "end": [1254, 378], "easing": "easeInOut" }
+    }
+  ]
+}

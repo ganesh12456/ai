@@ -1,0 +1,58 @@
+{
+  "scene_id": "modules",
+  "duration": 54.388,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "tree",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 480
+        }
+      ],
+      "start": 2.2,
+      "end": 27.583
+    },
+    {
+      "label": "main_guard",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 491,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 27.683,
+      "end": 43.417
+    },
+    {
+      "label": "mistake",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 43.517,
+      "end": 52.788
+    }
+  ]
+}

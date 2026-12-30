@@ -1,0 +1,11066 @@
+{
+  "scenes": [
+    {
+      "id": "intro",
+      "start": 0.5,
+      "end": 33.416
+    },
+    {
+      "id": "why",
+      "start": 35.016,
+      "end": 66.777
+    },
+    {
+      "id": "memory",
+      "start": 68.377,
+      "end": 129.855
+    },
+    {
+      "id": "structures",
+      "start": 131.455,
+      "end": 185.593
+    },
+    {
+      "id": "control",
+      "start": 187.193,
+      "end": 240.551
+    },
+    {
+      "id": "functions",
+      "start": 242.151,
+      "end": 300.929
+    },
+    {
+      "id": "functional",
+      "start": 302.529,
+      "end": 342.578
+    },
+    {
+      "id": "classes",
+      "start": 344.178,
+      "end": 407.568
+    },
+    {
+      "id": "modules",
+      "start": 409.168,
+      "end": 461.956
+    },
+    {
+      "id": "files",
+      "start": 463.556,
+      "end": 516.688
+    },
+    {
+      "id": "advanced_patterns",
+      "start": 518.288,
+      "end": 576.386
+    },
+    {
+      "id": "asyncio",
+      "start": 577.986,
+      "end": 628.297
+    },
+    {
+      "id": "typing_pydantic",
+      "start": 629.897,
+      "end": 675.472
+    },
+    {
+      "id": "venv",
+      "start": 677.072,
+      "end": 730.489
+    },
+    {
+      "id": "pandas",
+      "start": 732.089,
+      "end": 787.527
+    },
+    {
+      "id": "testing",
+      "start": 789.127,
+      "end": 829.323
+    },
+    {
+      "id": "mission",
+      "start": 830.923,
+      "end": 884.913
+    }
+  ],
+  "cues": {
+    "a": 0.307,
+    "b": 7.218,
+    "c": 16.076,
+    "d": 26.526,
+    "w1": 34.824,
+    "w2": 39.746,
+    "w3": 46.314,
+    "w4": 60.844,
+    "v1": 68.185,
+    "v2": 76.898,
+    "v3": 91.335,
+    "v4": 98.174,
+    "v5": 108.254,
+    "v6": 120.17,
+    "d1": 131.263,
+    "d2": 139.286,
+    "d3": 147.237,
+    "d4": 156.752,
+    "d5": 170.196,
+    "d6": 178.458,
+    "c1": 186.999,
+    "c2": 192.409,
+    "c3": 203.046,
+    "c4": 211.411,
+    "c5": 222.023,
+    "c6": 232.459,
+    "f1": 241.955,
+    "f2": 251.783,
+    "f3": 258.516,
+    "f4": 268.617,
+    "f5": 280.673,
+    "f6": 290.7,
+    "fn1": 302.33,
+    "fn2": 311.792,
+    "fn3": 323.368,
+    "fn4": 330.978,
+    "l1": 343.985,
+    "l2": 350.945,
+    "l3": 361.642,
+    "l4": 369.321,
+    "l5": 379.844,
+    "l6": 388.86,
+    "l7": 401.016,
+    "m1": 408.974,
+    "m2": 418.051,
+    "m3": 424.587,
+    "m4": 436.951,
+    "m5": 445.931,
+    "m6": 452.785,
+    "e1": 463.363,
+    "e2": 469.987,
+    "e3": 477.919,
+    "e4": 487.501,
+    "e5": 497.023,
+    "e6": 507.829,
+    "a1": 518.096,
+    "a2": 526.409,
+    "a3": 537.458,
+    "a4": 546.907,
+    "a5": 556.046,
+    "a6": 568.424,
+    "y1": 577.793,
+    "y2": 585.929,
+    "y3": 597.038,
+    "y4": 607.293,
+    "y5": 616.834,
+    "tp1": 629.701,
+    "tp2": 640.241,
+    "tp3": 647.841,
+    "tp4": 654.658,
+    "tp5": 666.714,
+    "n1": 676.878,
+    "n2": 687.352,
+    "n3": 695.52,
+    "n4": 702.493,
+    "n5": 719.564,
+    "p1": 731.894,
+    "p2": 739.91,
+    "p3": 745.148,
+    "p4": 754.848,
+    "p5": 762.641,
+    "p6": 769.47,
+    "p7": 778.849,
+    "t1": 788.949,
+    "t2": 797.627,
+    "t3": 803.99,
+    "t4": 810.914,
+    "t5": 818.87,
+    "q1": 830.727,
+    "q2": 836.941,
+    "q3": 847.684,
+    "q4": 857.896,
+    "q5": 870.239,
+    "q6": 878.306
+  },
+  "words": [
+    {
+      "w": "Welcome",
+      "s": 0.347,
+      "e": 0.985,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 0.999,
+      "e": 1.097,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 1.11,
+      "e": 1.208,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "complete",
+      "s": 1.222,
+      "e": 1.791,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "Python",
+      "s": 1.805,
+      "e": 2.36,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "guide",
+      "s": 2.374,
+      "e": 2.708,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 2.722,
+      "e": 3.041,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "AI",
+      "s": 3.055,
+      "e": 3.513,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "engineering.",
+      "s": 3.527,
+      "e": 4.277,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "Zero",
+      "s": 4.766,
+      "e": 5.321,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 5.335,
+      "e": 5.599,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "advanced.",
+      "s": 5.613,
+      "e": 6.405,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "In",
+      "s": 7.258,
+      "e": 7.494,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "this",
+      "s": 7.508,
+      "e": 7.786,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "video,",
+      "s": 7.8,
+      "e": 8.327,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "we",
+      "s": 8.508,
+      "e": 8.786,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "start",
+      "s": 8.8,
+      "e": 9.258,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "from",
+      "s": 9.272,
+      "e": 9.508,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 9.522,
+      "e": 9.619,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "very",
+      "s": 9.633,
+      "e": 10.008,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "first",
+      "s": 10.022,
+      "e": 10.494,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "line",
+      "s": 10.508,
+      "e": 10.8,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 10.814,
+      "e": 10.98,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "code,",
+      "s": 10.994,
+      "e": 11.452,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 11.73,
+      "e": 12.022,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "climb",
+      "s": 12.036,
+      "e": 12.452,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "all",
+      "s": 12.466,
+      "e": 12.744,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 12.758,
+      "e": 12.897,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "way",
+      "s": 12.911,
+      "e": 13.147,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 13.161,
+      "e": 13.355,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "advanced",
+      "s": 13.369,
+      "e": 13.966,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "production",
+      "s": 13.98,
+      "e": 14.647,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "Python.",
+      "s": 14.661,
+      "e": 15.258,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "Simple",
+      "s": 16.116,
+      "e": 16.741,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "English,",
+      "s": 16.755,
+      "e": 17.324,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "visual",
+      "s": 17.463,
+      "e": 17.991,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "diagrams,",
+      "s": 18.005,
+      "e": 18.81,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 18.949,
+      "e": 19.255,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "real",
+      "s": 19.269,
+      "e": 19.602,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "code",
+      "s": 19.616,
+      "e": 19.921,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "from",
+      "s": 19.935,
+      "e": 20.227,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "our",
+      "s": 20.241,
+      "e": 20.421,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "support-ai",
+      "s": 20.435,
+      "e": 21.796,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "project.",
+      "s": 21.81,
+      "e": 22.449,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "No",
+      "s": 22.928,
+      "e": 23.303,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "blank",
+      "s": 23.317,
+      "e": 23.747,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "screens,",
+      "s": 23.761,
+      "e": 24.386,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 24.553,
+      "e": 24.859,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "no",
+      "s": 24.872,
+      "e": 25.122,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "rush.",
+      "s": 25.136,
+      "e": 25.706,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "We",
+      "s": 26.566,
+      "e": 26.83,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "cover",
+      "s": 26.844,
+      "e": 27.275,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "three",
+      "s": 27.289,
+      "e": 27.622,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "levels.",
+      "s": 27.636,
+      "e": 28.261,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "Basics,",
+      "s": 28.744,
+      "e": 29.564,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "Intermediate,",
+      "s": 29.689,
+      "e": 30.564,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 30.73,
+      "e": 30.994,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "Advanced.",
+      "s": 31.008,
+      "e": 31.786,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "Let's",
+      "s": 32.263,
+      "e": 32.707,
+      "sc": "intro",
+      "br": false
+    },
+    {
+      "w": "begin.",
+      "s": 32.721,
+      "e": 33.263,
+      "sc": "intro",
+      "br": true
+    },
+    {
+      "w": "Why",
+      "s": 34.864,
+      "e": 35.294,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 35.308,
+      "e": 35.503,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "Python",
+      "s": 35.517,
+      "e": 36.031,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 36.044,
+      "e": 36.128,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "number",
+      "s": 36.142,
+      "e": 36.586,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 36.6,
+      "e": 36.878,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "language",
+      "s": 36.892,
+      "e": 37.406,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 37.419,
+      "e": 37.739,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "AI",
+      "s": 37.753,
+      "e": 38.197,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "engineering?",
+      "s": 38.211,
+      "e": 38.961,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "Think",
+      "s": 39.786,
+      "e": 40.148,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 40.161,
+      "e": 40.328,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 40.342,
+      "e": 40.384,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "movie",
+      "s": 40.398,
+      "e": 40.8,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "director.",
+      "s": 40.814,
+      "e": 41.55,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "Python",
+      "s": 42.012,
+      "e": 42.582,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "gives",
+      "s": 42.595,
+      "e": 42.929,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "clear,",
+      "s": 42.943,
+      "e": 43.456,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "readable",
+      "s": 43.707,
+      "e": 44.429,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "instructions.",
+      "s": 44.443,
+      "e": 45.498,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "Under",
+      "s": 46.354,
+      "e": 46.77,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 46.784,
+      "e": 46.881,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "hood,",
+      "s": 46.895,
+      "e": 47.256,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "fast",
+      "s": 47.409,
+      "e": 47.867,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "crews",
+      "s": 47.881,
+      "e": 48.284,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "do",
+      "s": 48.298,
+      "e": 48.437,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 48.451,
+      "e": 48.576,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "heavy",
+      "s": 48.59,
+      "e": 48.951,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "work.",
+      "s": 48.965,
+      "e": 49.423,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "C",
+      "s": 49.907,
+      "e": 50.42,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 50.434,
+      "e": 50.726,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "C++",
+      "s": 50.74,
+      "e": 51.851,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 51.865,
+      "e": 52.379,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "NumPy",
+      "s": 52.393,
+      "e": 53.129,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 53.143,
+      "e": 53.42,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "pandas,",
+      "s": 53.434,
+      "e": 54.17,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "GPU",
+      "s": 54.42,
+      "e": 55.032,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "kernels",
+      "s": 55.045,
+      "e": 55.545,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 55.559,
+      "e": 56.129,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "PyTorch,",
+      "s": 56.143,
+      "e": 57.059,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 57.24,
+      "e": 57.559,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "Rust",
+      "s": 57.573,
+      "e": 57.893,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 57.907,
+      "e": 58.434,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "uv",
+      "s": 58.448,
+      "e": 58.865,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 58.879,
+      "e": 59.157,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "Pydantic.",
+      "s": 59.17,
+      "e": 60.045,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "So",
+      "s": 60.884,
+      "e": 61.245,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "remember",
+      "s": 61.259,
+      "e": 61.829,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "this",
+      "s": 61.843,
+      "e": 62.106,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "rule.",
+      "s": 62.12,
+      "e": 62.523,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "Python",
+      "s": 62.998,
+      "e": 63.582,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 63.596,
+      "e": 63.776,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "fast",
+      "s": 63.79,
+      "e": 64.207,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "because",
+      "s": 64.221,
+      "e": 64.707,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "it",
+      "s": 64.721,
+      "e": 64.873,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "commands",
+      "s": 64.887,
+      "e": 65.443,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "fast",
+      "s": 65.457,
+      "e": 65.929,
+      "sc": "why",
+      "br": false
+    },
+    {
+      "w": "engines.",
+      "s": 65.943,
+      "e": 66.623,
+      "sc": "why",
+      "br": true
+    },
+    {
+      "w": "Every",
+      "s": 68.225,
+      "e": 68.739,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "Python",
+      "s": 68.753,
+      "e": 69.281,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "program",
+      "s": 69.295,
+      "e": 69.836,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "works",
+      "s": 69.85,
+      "e": 70.281,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 70.295,
+      "e": 70.503,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "data.",
+      "s": 70.517,
+      "e": 71.045,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Think",
+      "s": 71.518,
+      "e": 71.879,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 71.893,
+      "e": 72.046,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 72.06,
+      "e": 72.116,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "variable",
+      "s": 72.129,
+      "e": 72.852,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "as",
+      "s": 72.866,
+      "e": 73.116,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 73.129,
+      "e": 73.185,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "name",
+      "s": 73.199,
+      "e": 73.532,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "tag",
+      "s": 73.546,
+      "e": 73.852,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "pointing",
+      "s": 73.866,
+      "e": 74.421,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 74.435,
+      "e": 74.602,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "an",
+      "s": 74.616,
+      "e": 74.754,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "object",
+      "s": 74.768,
+      "e": 75.282,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 75.296,
+      "e": 75.463,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "memory.",
+      "s": 75.477,
+      "e": 76.074,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Five",
+      "s": 76.938,
+      "e": 77.494,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "core",
+      "s": 77.508,
+      "e": 77.758,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "types",
+      "s": 77.771,
+      "e": 78.202,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "cover",
+      "s": 78.216,
+      "e": 78.674,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "almost",
+      "s": 78.688,
+      "e": 79.313,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "everything.",
+      "s": 79.327,
+      "e": 80.105,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "String",
+      "s": 80.586,
+      "e": 81.128,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 81.142,
+      "e": 81.322,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "text,",
+      "s": 81.336,
+      "e": 81.836,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "int",
+      "s": 82.017,
+      "e": 82.517,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 82.531,
+      "e": 82.725,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "whole",
+      "s": 82.739,
+      "e": 83.003,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "numbers,",
+      "s": 83.017,
+      "e": 83.683,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "float",
+      "s": 83.822,
+      "e": 84.211,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 84.225,
+      "e": 84.406,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "decimals",
+      "s": 84.419,
+      "e": 85.044,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "like",
+      "s": 85.058,
+      "e": 85.322,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "zero",
+      "s": 85.336,
+      "e": 85.767,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "point",
+      "s": 85.781,
+      "e": 86.169,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "nine",
+      "s": 86.183,
+      "e": 86.531,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "two,",
+      "s": 86.544,
+      "e": 86.919,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "bool",
+      "s": 87.058,
+      "e": 87.461,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 87.475,
+      "e": 87.683,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "True",
+      "s": 87.697,
+      "e": 88.086,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "or",
+      "s": 88.1,
+      "e": 88.294,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "False,",
+      "s": 88.308,
+      "e": 88.878,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 89.017,
+      "e": 89.308,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "None",
+      "s": 89.322,
+      "e": 89.628,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 89.642,
+      "e": 89.947,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "empty.",
+      "s": 89.961,
+      "e": 90.531,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Now",
+      "s": 91.375,
+      "e": 91.847,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "an",
+      "s": 91.861,
+      "e": 92.07,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "important",
+      "s": 92.083,
+      "e": 92.75,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "intermediate",
+      "s": 92.764,
+      "e": 93.472,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "idea.",
+      "s": 93.486,
+      "e": 94.097,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Mutable",
+      "s": 94.554,
+      "e": 95.248,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "versus",
+      "s": 95.262,
+      "e": 95.831,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "immutable",
+      "s": 95.845,
+      "e": 96.554,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "objects.",
+      "s": 96.568,
+      "e": 97.359,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Immutable",
+      "s": 98.214,
+      "e": 99.034,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "objects,",
+      "s": 99.048,
+      "e": 99.728,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "like",
+      "s": 99.867,
+      "e": 100.159,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "strings,",
+      "s": 100.173,
+      "e": 100.77,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "ints,",
+      "s": 100.923,
+      "e": 101.353,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 101.478,
+      "e": 101.756,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "tuples,",
+      "s": 101.77,
+      "e": 102.423,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "cannot",
+      "s": 102.589,
+      "e": 103.02,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "be",
+      "s": 103.034,
+      "e": 103.187,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "changed",
+      "s": 103.2,
+      "e": 103.728,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 103.742,
+      "e": 103.937,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "place.",
+      "s": 103.95,
+      "e": 104.52,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Updating",
+      "s": 105.0,
+      "e": 105.709,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "creates",
+      "s": 105.722,
+      "e": 106.278,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 106.292,
+      "e": 106.375,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "new",
+      "s": 106.389,
+      "e": 106.736,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "object.",
+      "s": 106.75,
+      "e": 107.431,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Mutable",
+      "s": 108.294,
+      "e": 109.017,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "objects,",
+      "s": 109.031,
+      "e": 109.739,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "like",
+      "s": 109.892,
+      "e": 110.211,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "lists",
+      "s": 110.225,
+      "e": 110.739,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 110.753,
+      "e": 110.933,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "dictionaries,",
+      "s": 110.947,
+      "e": 111.781,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "can",
+      "s": 112.044,
+      "e": 112.281,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "be",
+      "s": 112.294,
+      "e": 112.433,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "changed",
+      "s": 112.447,
+      "e": 112.975,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 112.989,
+      "e": 113.169,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "place.",
+      "s": 113.183,
+      "e": 113.753,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "If",
+      "s": 114.262,
+      "e": 114.539,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "two",
+      "s": 114.553,
+      "e": 114.859,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "variables",
+      "s": 114.873,
+      "e": 115.595,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "point",
+      "s": 115.609,
+      "e": 115.97,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 115.984,
+      "e": 116.067,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 116.081,
+      "e": 116.206,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "same",
+      "s": 116.22,
+      "e": 116.609,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "list,",
+      "s": 116.623,
+      "e": 117.109,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "changing",
+      "s": 117.262,
+      "e": 117.873,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 117.887,
+      "e": 118.137,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "changes",
+      "s": 118.15,
+      "e": 118.762,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 118.775,
+      "e": 118.914,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "other.",
+      "s": 118.928,
+      "e": 119.359,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Beginner",
+      "s": 120.21,
+      "e": 120.835,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "mistake.",
+      "s": 120.849,
+      "e": 121.516,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Mixing",
+      "s": 121.986,
+      "e": 122.555,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "up",
+      "s": 122.569,
+      "e": 122.764,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "text",
+      "s": 122.777,
+      "e": 123.139,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "five",
+      "s": 123.152,
+      "e": 123.666,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 123.68,
+      "e": 123.875,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "number",
+      "s": 123.889,
+      "e": 124.25,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "five.",
+      "s": 124.264,
+      "e": 124.805,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Use",
+      "s": 125.272,
+      "e": 125.675,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "type",
+      "s": 125.689,
+      "e": 126.05,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 126.064,
+      "e": 126.272,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "x",
+      "s": 126.286,
+      "e": 126.592,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 126.606,
+      "e": 126.758,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "inspect,",
+      "s": 126.772,
+      "e": 127.467,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 127.633,
+      "e": 127.897,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "int",
+      "s": 127.911,
+      "e": 128.411,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 128.425,
+      "e": 128.619,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "x",
+      "s": 128.633,
+      "e": 128.939,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 128.953,
+      "e": 129.078,
+      "sc": "memory",
+      "br": false
+    },
+    {
+      "w": "convert.",
+      "s": 129.092,
+      "e": 129.703,
+      "sc": "memory",
+      "br": true
+    },
+    {
+      "w": "Now",
+      "s": 131.303,
+      "e": 131.719,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "let's",
+      "s": 131.733,
+      "e": 132.108,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "compare",
+      "s": 132.122,
+      "e": 132.622,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "Python's",
+      "s": 132.636,
+      "e": 133.205,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "four",
+      "s": 133.219,
+      "e": 133.511,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "core",
+      "s": 133.525,
+      "e": 133.803,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "containers.",
+      "s": 133.817,
+      "e": 134.636,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "List,",
+      "s": 135.127,
+      "e": 135.696,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "tuple,",
+      "s": 135.863,
+      "e": 136.474,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "dictionary,",
+      "s": 136.682,
+      "e": 137.502,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 137.669,
+      "e": 137.96,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "set.",
+      "s": 137.974,
+      "e": 138.488,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 139.326,
+      "e": 139.506,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "list",
+      "s": 139.52,
+      "e": 139.895,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 139.909,
+      "e": 140.048,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "an",
+      "s": 140.062,
+      "e": 140.229,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "ordered,",
+      "s": 140.242,
+      "e": 140.784,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "changeable",
+      "s": 140.937,
+      "e": 141.604,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "sequence",
+      "s": 141.617,
+      "e": 142.256,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 142.27,
+      "e": 142.854,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "square",
+      "s": 142.867,
+      "e": 143.27,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "brackets.",
+      "s": 143.284,
+      "e": 143.992,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "Great",
+      "s": 144.476,
+      "e": 144.934,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 144.948,
+      "e": 145.17,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 145.184,
+      "e": 145.254,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "batch",
+      "s": 145.268,
+      "e": 145.67,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 145.684,
+      "e": 145.837,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "tickets.",
+      "s": 145.851,
+      "e": 146.42,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 147.277,
+      "e": 147.471,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "tuple",
+      "s": 147.485,
+      "e": 147.985,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 147.999,
+      "e": 148.193,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "ordered,",
+      "s": 148.207,
+      "e": 148.735,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "but",
+      "s": 148.888,
+      "e": 149.11,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "locked",
+      "s": 149.124,
+      "e": 149.582,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 149.596,
+      "e": 149.805,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "unchangeable,",
+      "s": 149.818,
+      "e": 150.763,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "inside",
+      "s": 150.943,
+      "e": 151.541,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "round",
+      "s": 151.555,
+      "e": 151.916,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "brackets.",
+      "s": 151.93,
+      "e": 152.652,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "Great",
+      "s": 153.175,
+      "e": 153.634,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 153.647,
+      "e": 153.842,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "fixed",
+      "s": 153.856,
+      "e": 154.245,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "coordinates",
+      "s": 154.259,
+      "e": 155.092,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "or",
+      "s": 155.106,
+      "e": 155.3,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "pairs.",
+      "s": 155.314,
+      "e": 155.925,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 156.792,
+      "e": 156.973,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "dictionary",
+      "s": 156.987,
+      "e": 157.653,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "stores",
+      "s": 157.667,
+      "e": 158.181,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "key",
+      "s": 158.195,
+      "e": 158.556,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 158.57,
+      "e": 158.862,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "value",
+      "s": 158.876,
+      "e": 159.32,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "pairs",
+      "s": 159.334,
+      "e": 159.737,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 159.751,
+      "e": 160.362,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "curly",
+      "s": 160.376,
+      "e": 160.792,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "braces.",
+      "s": 160.806,
+      "e": 161.528,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "Think",
+      "s": 162.018,
+      "e": 162.379,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 162.393,
+      "e": 162.545,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 162.559,
+      "e": 162.601,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "labeled",
+      "s": 162.615,
+      "e": 163.087,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "filing",
+      "s": 163.101,
+      "e": 163.657,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "cabinet.",
+      "s": 163.67,
+      "e": 164.309,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "Lookup",
+      "s": 164.789,
+      "e": 165.317,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "takes",
+      "s": 165.331,
+      "e": 165.734,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 165.747,
+      "e": 166.081,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "instant",
+      "s": 166.095,
+      "e": 166.636,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "step,",
+      "s": 166.65,
+      "e": 167.067,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "even",
+      "s": 167.442,
+      "e": 167.859,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 167.872,
+      "e": 168.025,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 168.039,
+      "e": 168.095,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "million",
+      "s": 168.109,
+      "e": 168.636,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "items.",
+      "s": 168.65,
+      "e": 169.372,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 170.236,
+      "e": 170.403,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "set",
+      "s": 170.417,
+      "e": 170.778,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "keeps",
+      "s": 170.792,
+      "e": 171.222,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "only",
+      "s": 171.236,
+      "e": 171.639,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "unique",
+      "s": 171.653,
+      "e": 172.084,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "items.",
+      "s": 172.097,
+      "e": 172.82,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "Fast",
+      "s": 173.32,
+      "e": 173.861,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 173.875,
+      "e": 174.028,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "removing",
+      "s": 174.042,
+      "e": 174.583,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "duplicates",
+      "s": 174.597,
+      "e": 175.361,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 175.375,
+      "e": 175.57,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "checking",
+      "s": 175.583,
+      "e": 176.028,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "if",
+      "s": 176.042,
+      "e": 176.181,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 176.195,
+      "e": 176.264,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "value",
+      "s": 176.278,
+      "e": 176.833,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "exists.",
+      "s": 176.847,
+      "e": 177.653,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "In",
+      "s": 178.498,
+      "e": 178.748,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "support-ai,",
+      "s": 178.762,
+      "e": 180.318,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "one",
+      "s": 180.471,
+      "e": 180.804,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "ticket",
+      "s": 180.818,
+      "e": 181.193,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 181.207,
+      "e": 181.359,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 181.373,
+      "e": 181.429,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "dictionary,",
+      "s": 181.443,
+      "e": 182.221,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 182.373,
+      "e": 182.623,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 182.637,
+      "e": 182.721,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "full",
+      "s": 182.734,
+      "e": 183.012,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "dataset",
+      "s": 183.026,
+      "e": 183.721,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 183.734,
+      "e": 183.957,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 183.971,
+      "e": 184.026,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "list",
+      "s": 184.04,
+      "e": 184.373,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 184.387,
+      "e": 184.54,
+      "sc": "structures",
+      "br": false
+    },
+    {
+      "w": "dictionaries.",
+      "s": 184.554,
+      "e": 185.429,
+      "sc": "structures",
+      "br": true
+    },
+    {
+      "w": "Once",
+      "s": 187.039,
+      "e": 187.566,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "you",
+      "s": 187.58,
+      "e": 187.691,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "have",
+      "s": 187.705,
+      "e": 187.9,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "data,",
+      "s": 187.914,
+      "e": 188.414,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "your",
+      "s": 188.636,
+      "e": 188.844,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "program",
+      "s": 188.858,
+      "e": 189.386,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "makes",
+      "s": 189.4,
+      "e": 189.747,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "decisions",
+      "s": 189.761,
+      "e": 190.441,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 190.455,
+      "e": 190.65,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "repeats",
+      "s": 190.664,
+      "e": 191.164,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "work.",
+      "s": 191.177,
+      "e": 191.622,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "An",
+      "s": 192.449,
+      "e": 192.699,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "if,",
+      "s": 192.712,
+      "e": 193.06,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "elif,",
+      "s": 193.226,
+      "e": 193.81,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 193.935,
+      "e": 194.226,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "else",
+      "s": 194.24,
+      "e": 194.546,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "statement",
+      "s": 194.56,
+      "e": 195.212,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "acts",
+      "s": 195.226,
+      "e": 195.615,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "like",
+      "s": 195.629,
+      "e": 195.865,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 195.879,
+      "e": 195.935,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "fork",
+      "s": 195.949,
+      "e": 196.324,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 196.337,
+      "e": 196.462,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 196.476,
+      "e": 196.56,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "road.",
+      "s": 196.574,
+      "e": 197.032,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "Indentation",
+      "s": 197.506,
+      "e": 198.353,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 198.367,
+      "e": 198.506,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "four",
+      "s": 198.52,
+      "e": 198.826,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "spaces",
+      "s": 198.839,
+      "e": 199.409,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "shows",
+      "s": 199.423,
+      "e": 199.881,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "what",
+      "s": 199.895,
+      "e": 200.214,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "runs",
+      "s": 200.228,
+      "e": 200.631,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 200.645,
+      "e": 201.256,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "each",
+      "s": 201.27,
+      "e": 201.548,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "branch.",
+      "s": 201.562,
+      "e": 202.228,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 203.086,
+      "e": 203.336,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 203.35,
+      "e": 203.53,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "loop",
+      "s": 203.544,
+      "e": 203.892,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "walks",
+      "s": 203.905,
+      "e": 204.308,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "through",
+      "s": 204.322,
+      "e": 204.614,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "every",
+      "s": 204.628,
+      "e": 205.058,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "ticket",
+      "s": 205.072,
+      "e": 205.503,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 205.517,
+      "e": 205.697,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 205.711,
+      "e": 205.767,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "list.",
+      "s": 205.78,
+      "e": 206.267,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 206.766,
+      "e": 207.016,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "while",
+      "s": 207.03,
+      "e": 207.335,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "loop",
+      "s": 207.349,
+      "e": 207.669,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "keeps",
+      "s": 207.682,
+      "e": 208.113,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "running",
+      "s": 208.127,
+      "e": 208.502,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "until",
+      "s": 208.516,
+      "e": 208.891,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 208.905,
+      "e": 208.96,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "condition",
+      "s": 208.974,
+      "e": 209.585,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "turns",
+      "s": 209.599,
+      "e": 209.988,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "False.",
+      "s": 210.002,
+      "e": 210.599,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "Two",
+      "s": 211.451,
+      "e": 211.645,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "built",
+      "s": 211.659,
+      "e": 212.034,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 212.048,
+      "e": 212.187,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "helpers",
+      "s": 212.201,
+      "e": 212.84,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "make",
+      "s": 212.854,
+      "e": 213.145,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "loops",
+      "s": 213.159,
+      "e": 213.548,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "cleaner.",
+      "s": 213.562,
+      "e": 214.132,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "Enumerate",
+      "s": 214.603,
+      "e": 215.339,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "gives",
+      "s": 215.353,
+      "e": 215.7,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "you",
+      "s": 215.714,
+      "e": 215.853,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "both",
+      "s": 215.867,
+      "e": 216.2,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 216.214,
+      "e": 216.381,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "index",
+      "s": 216.395,
+      "e": 216.923,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 216.936,
+      "e": 217.117,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 217.131,
+      "e": 217.27,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "item.",
+      "s": 217.284,
+      "e": 217.853,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "Zip",
+      "s": 218.338,
+      "e": 218.741,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "walks",
+      "s": 218.755,
+      "e": 219.158,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "through",
+      "s": 219.172,
+      "e": 219.422,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "two",
+      "s": 219.436,
+      "e": 219.574,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "lists",
+      "s": 219.588,
+      "e": 220.075,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "side",
+      "s": 220.088,
+      "e": 220.45,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "by",
+      "s": 220.463,
+      "e": 220.7,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "side.",
+      "s": 220.713,
+      "e": 221.227,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "And",
+      "s": 222.063,
+      "e": 222.368,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 222.382,
+      "e": 222.424,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "list",
+      "s": 222.438,
+      "e": 222.785,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "comprehension",
+      "s": 222.799,
+      "e": 223.618,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "shrinks",
+      "s": 223.632,
+      "e": 224.035,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 224.049,
+      "e": 224.104,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "four",
+      "s": 224.118,
+      "e": 224.479,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "line",
+      "s": 224.493,
+      "e": 224.827,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "loop",
+      "s": 224.841,
+      "e": 225.16,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "into",
+      "s": 225.174,
+      "e": 225.479,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 225.493,
+      "e": 225.854,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "readable",
+      "s": 225.868,
+      "e": 226.341,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "line.",
+      "s": 226.354,
+      "e": 226.813,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "You",
+      "s": 227.287,
+      "e": 227.537,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "can",
+      "s": 227.55,
+      "e": 227.731,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "also",
+      "s": 227.745,
+      "e": 228.064,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "write",
+      "s": 228.078,
+      "e": 228.37,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "dictionary",
+      "s": 228.384,
+      "e": 229.106,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 229.12,
+      "e": 229.398,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "set",
+      "s": 229.412,
+      "e": 229.703,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "comprehensions",
+      "s": 229.717,
+      "e": 230.689,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 230.703,
+      "e": 230.828,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "same",
+      "s": 230.842,
+      "e": 231.245,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "way.",
+      "s": 231.259,
+      "e": 231.662,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "Beginner",
+      "s": 232.499,
+      "e": 233.124,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "mistake.",
+      "s": 233.138,
+      "e": 233.804,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "One",
+      "s": 234.276,
+      "e": 234.762,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "equals",
+      "s": 234.776,
+      "e": 235.276,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "sign",
+      "s": 235.29,
+      "e": 235.693,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "assigns",
+      "s": 235.707,
+      "e": 236.276,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 236.29,
+      "e": 236.359,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "value.",
+      "s": 236.373,
+      "e": 236.957,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "Two",
+      "s": 237.45,
+      "e": 237.755,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "equals",
+      "s": 237.769,
+      "e": 238.339,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "signs",
+      "s": 238.353,
+      "e": 238.866,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "compare",
+      "s": 238.88,
+      "e": 239.436,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "two",
+      "s": 239.45,
+      "e": 239.63,
+      "sc": "control",
+      "br": false
+    },
+    {
+      "w": "values.",
+      "s": 239.644,
+      "e": 240.394,
+      "sc": "control",
+      "br": true
+    },
+    {
+      "w": "When",
+      "s": 241.995,
+      "e": 242.259,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "you",
+      "s": 242.273,
+      "e": 242.398,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "repeat",
+      "s": 242.411,
+      "e": 242.911,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 242.925,
+      "e": 243.064,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "same",
+      "s": 243.078,
+      "e": 243.453,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "code,",
+      "s": 243.467,
+      "e": 243.911,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "wrap",
+      "s": 244.189,
+      "e": 244.564,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "it",
+      "s": 244.578,
+      "e": 244.731,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 244.745,
+      "e": 245.286,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 245.3,
+      "e": 245.356,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "function.",
+      "s": 245.37,
+      "e": 246.064,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Think",
+      "s": 246.548,
+      "e": 246.895,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 246.909,
+      "e": 247.061,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 247.075,
+      "e": 247.131,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "blender.",
+      "s": 247.145,
+      "e": 247.742,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Inputs",
+      "s": 248.2,
+      "e": 248.769,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "go",
+      "s": 248.783,
+      "e": 249.061,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "in,",
+      "s": 249.075,
+      "e": 249.45,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "result",
+      "s": 249.63,
+      "e": 250.2,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "comes",
+      "s": 250.213,
+      "e": 250.547,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "out.",
+      "s": 250.561,
+      "e": 250.977,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Use",
+      "s": 251.823,
+      "e": 252.267,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "def,",
+      "s": 252.281,
+      "e": 252.962,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "a",
+      "s": 253.156,
+      "e": 253.295,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "clear",
+      "s": 253.309,
+      "e": 253.726,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "name,",
+      "s": 253.74,
+      "e": 254.17,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "parameters,",
+      "s": 254.337,
+      "e": 255.24,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "default",
+      "s": 255.434,
+      "e": 256.017,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "values,",
+      "s": 256.031,
+      "e": 256.684,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 256.837,
+      "e": 257.115,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "return.",
+      "s": 257.128,
+      "e": 257.712,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Type",
+      "s": 258.556,
+      "e": 258.959,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "hints,",
+      "s": 258.973,
+      "e": 259.403,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "like",
+      "s": 259.542,
+      "e": 259.848,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "text",
+      "s": 259.861,
+      "e": 260.292,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": ": str -> str,",
+      "s": 260.306,
+      "e": 262.653,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "document",
+      "s": 262.889,
+      "e": 263.584,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "inputs",
+      "s": 263.598,
+      "e": 264.098,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 264.111,
+      "e": 264.292,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "outputs",
+      "s": 264.306,
+      "e": 264.834,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 264.848,
+      "e": 265.014,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "humans,",
+      "s": 265.028,
+      "e": 265.625,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "editors,",
+      "s": 265.764,
+      "e": 266.486,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 266.653,
+      "e": 266.931,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "Pydantic.",
+      "s": 266.945,
+      "e": 267.82,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "For",
+      "s": 268.657,
+      "e": 268.949,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "flexible",
+      "s": 268.963,
+      "e": 269.602,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "functions,",
+      "s": 269.616,
+      "e": 270.393,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "*args",
+      "s": 270.588,
+      "e": 271.449,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "collects",
+      "s": 271.463,
+      "e": 272.018,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "extra",
+      "s": 272.032,
+      "e": 272.504,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "positional",
+      "s": 272.518,
+      "e": 273.185,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "values",
+      "s": 273.199,
+      "e": 273.741,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "into",
+      "s": 273.754,
+      "e": 274.06,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 274.074,
+      "e": 274.129,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "tuple,",
+      "s": 274.143,
+      "e": 274.796,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 274.963,
+      "e": 275.282,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "**kwargs",
+      "s": 275.296,
+      "e": 276.546,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "collects",
+      "s": 276.56,
+      "e": 277.116,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "extra",
+      "s": 277.129,
+      "e": 277.643,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "named",
+      "s": 277.657,
+      "e": 278.046,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "values",
+      "s": 278.06,
+      "e": 278.657,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "into",
+      "s": 278.671,
+      "e": 279.004,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 279.018,
+      "e": 279.074,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "dictionary.",
+      "s": 279.088,
+      "e": 279.866,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Python",
+      "s": 280.713,
+      "e": 281.31,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "looks",
+      "s": 281.324,
+      "e": 281.672,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "up",
+      "s": 281.685,
+      "e": 281.88,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "variable",
+      "s": 281.894,
+      "e": 282.533,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "names",
+      "s": 282.547,
+      "e": 282.935,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 282.949,
+      "e": 283.102,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "four",
+      "s": 283.116,
+      "e": 283.449,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "scopes,",
+      "s": 283.463,
+      "e": 284.074,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "called",
+      "s": 284.213,
+      "e": 284.658,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "LEGB.",
+      "s": 284.672,
+      "e": 285.769,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Local,",
+      "s": 286.241,
+      "e": 286.963,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Enclosing,",
+      "s": 287.143,
+      "e": 288.046,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Global,",
+      "s": 288.157,
+      "e": 288.782,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 288.921,
+      "e": 289.199,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "Built",
+      "s": 289.213,
+      "e": 289.56,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "in.",
+      "s": 289.574,
+      "e": 289.893,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Beginner",
+      "s": 290.74,
+      "e": 291.365,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "mistake.",
+      "s": 291.379,
+      "e": 292.046,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Confusing",
+      "s": 292.517,
+      "e": 293.364,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "print",
+      "s": 293.378,
+      "e": 293.822,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 293.836,
+      "e": 294.045,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "return.",
+      "s": 294.058,
+      "e": 294.67,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Print",
+      "s": 295.136,
+      "e": 295.538,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "shows",
+      "s": 295.552,
+      "e": 296.011,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "text",
+      "s": 296.025,
+      "e": 296.455,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "on",
+      "s": 296.469,
+      "e": 296.65,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "screen.",
+      "s": 296.663,
+      "e": 297.261,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Return",
+      "s": 297.737,
+      "e": 298.334,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "sends",
+      "s": 298.348,
+      "e": 298.793,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 298.806,
+      "e": 298.931,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "value",
+      "s": 298.945,
+      "e": 299.404,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "back",
+      "s": 299.418,
+      "e": 299.751,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 299.765,
+      "e": 299.89,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "your",
+      "s": 299.904,
+      "e": 300.084,
+      "sc": "functions",
+      "br": false
+    },
+    {
+      "w": "program.",
+      "s": 300.098,
+      "e": 300.82,
+      "sc": "functions",
+      "br": true
+    },
+    {
+      "w": "Now",
+      "s": 302.37,
+      "e": 302.787,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 302.8,
+      "e": 302.87,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "clean",
+      "s": 302.884,
+      "e": 303.3,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "bridge",
+      "s": 303.314,
+      "e": 303.62,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "from",
+      "s": 303.634,
+      "e": 303.884,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "basics",
+      "s": 303.898,
+      "e": 304.453,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 304.467,
+      "e": 304.648,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "intermediate.",
+      "s": 304.662,
+      "e": 305.564,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "Functions",
+      "s": 306.069,
+      "e": 306.819,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "are",
+      "s": 306.833,
+      "e": 307.041,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "objects",
+      "s": 307.055,
+      "e": 307.638,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "too.",
+      "s": 307.652,
+      "e": 308.069,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "You",
+      "s": 308.544,
+      "e": 308.821,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "can",
+      "s": 308.835,
+      "e": 309.044,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "pass",
+      "s": 309.057,
+      "e": 309.446,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "them",
+      "s": 309.46,
+      "e": 309.738,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "around",
+      "s": 309.752,
+      "e": 310.224,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "like",
+      "s": 310.238,
+      "e": 310.502,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "data.",
+      "s": 310.516,
+      "e": 310.988,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 311.832,
+      "e": 311.999,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "lambda",
+      "s": 312.012,
+      "e": 312.568,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 312.582,
+      "e": 312.735,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 312.749,
+      "e": 312.818,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "small,",
+      "s": 312.832,
+      "e": 313.429,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "unnamed",
+      "s": 313.665,
+      "e": 314.193,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 314.207,
+      "e": 314.485,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "line",
+      "s": 314.499,
+      "e": 314.79,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "function.",
+      "s": 314.804,
+      "e": 315.471,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "Perfect",
+      "s": 315.95,
+      "e": 316.547,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 316.561,
+      "e": 316.728,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "quick",
+      "s": 316.742,
+      "e": 317.005,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "sorting,",
+      "s": 317.019,
+      "e": 317.63,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "like",
+      "s": 317.811,
+      "e": 318.103,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "sorting",
+      "s": 318.117,
+      "e": 318.617,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "tickets",
+      "s": 318.63,
+      "e": 319.061,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "by",
+      "s": 319.075,
+      "e": 319.283,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "confidence",
+      "s": 319.297,
+      "e": 320.103,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "score",
+      "s": 320.117,
+      "e": 320.505,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 320.519,
+      "e": 320.672,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "sorted",
+      "s": 320.686,
+      "e": 321.242,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 321.255,
+      "e": 321.478,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 321.492,
+      "e": 321.547,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "key",
+      "s": 321.561,
+      "e": 321.839,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "function.",
+      "s": 321.853,
+      "e": 322.561,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "Map",
+      "s": 323.408,
+      "e": 323.825,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "transforms",
+      "s": 323.839,
+      "e": 324.7,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "every",
+      "s": 324.714,
+      "e": 325.144,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "item",
+      "s": 325.158,
+      "e": 325.616,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 325.63,
+      "e": 325.755,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 325.769,
+      "e": 325.811,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "list.",
+      "s": 325.825,
+      "e": 326.353,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "Filter",
+      "s": 326.845,
+      "e": 327.401,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "keeps",
+      "s": 327.415,
+      "e": 327.832,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "only",
+      "s": 327.845,
+      "e": 328.276,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "items",
+      "s": 328.29,
+      "e": 328.887,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "that",
+      "s": 328.901,
+      "e": 329.179,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "match",
+      "s": 329.193,
+      "e": 329.526,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 329.54,
+      "e": 329.595,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "test.",
+      "s": 329.609,
+      "e": 330.165,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 331.018,
+      "e": 331.185,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "closure",
+      "s": 331.199,
+      "e": 331.852,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 331.866,
+      "e": 332.004,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "an",
+      "s": 332.018,
+      "e": 332.171,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "inner",
+      "s": 332.185,
+      "e": 332.435,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "function",
+      "s": 332.449,
+      "e": 333.046,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "that",
+      "s": 333.06,
+      "e": 333.296,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "remembers",
+      "s": 333.31,
+      "e": 333.991,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "variables",
+      "s": 334.005,
+      "e": 334.713,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "from",
+      "s": 334.727,
+      "e": 335.005,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "its",
+      "s": 335.018,
+      "e": 335.213,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "outer",
+      "s": 335.227,
+      "e": 335.56,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "function,",
+      "s": 335.574,
+      "e": 336.268,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "even",
+      "s": 336.477,
+      "e": 336.824,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "after",
+      "s": 336.838,
+      "e": 337.213,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 337.227,
+      "e": 337.366,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "outer",
+      "s": 337.38,
+      "e": 337.782,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "function",
+      "s": 337.796,
+      "e": 338.338,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "finishes.",
+      "s": 338.352,
+      "e": 339.116,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "That",
+      "s": 339.598,
+      "e": 340.014,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "idea",
+      "s": 340.028,
+      "e": 340.459,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "powers",
+      "s": 340.473,
+      "e": 341.014,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "decorators",
+      "s": 341.028,
+      "e": 341.847,
+      "sc": "functional",
+      "br": false
+    },
+    {
+      "w": "next.",
+      "s": 341.861,
+      "e": 342.431,
+      "sc": "functional",
+      "br": true
+    },
+    {
+      "w": "Now",
+      "s": 344.025,
+      "e": 344.386,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "classes",
+      "s": 344.4,
+      "e": 345.038,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 345.052,
+      "e": 345.205,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "object",
+      "s": 345.219,
+      "e": 345.747,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "oriented",
+      "s": 345.761,
+      "e": 346.344,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "programming.",
+      "s": 346.358,
+      "e": 347.219,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "Think",
+      "s": 347.703,
+      "e": 348.036,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 348.05,
+      "e": 348.189,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 348.203,
+      "e": 348.244,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "cookie",
+      "s": 348.258,
+      "e": 348.647,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "cutter",
+      "s": 348.661,
+      "e": 349.161,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 349.175,
+      "e": 349.328,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 349.342,
+      "e": 349.425,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "cookies.",
+      "s": 349.439,
+      "e": 350.133,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "The",
+      "s": 350.985,
+      "e": 351.194,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "class",
+      "s": 351.207,
+      "e": 351.68,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 351.694,
+      "e": 351.86,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 351.874,
+      "e": 351.971,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "blueprint.",
+      "s": 351.985,
+      "e": 352.749,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "Each",
+      "s": 353.252,
+      "e": 353.641,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "object",
+      "s": 353.655,
+      "e": 354.21,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "stamped",
+      "s": 354.224,
+      "e": 354.683,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "from",
+      "s": 354.697,
+      "e": 354.988,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "it",
+      "s": 355.002,
+      "e": 355.141,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "has",
+      "s": 355.155,
+      "e": 355.433,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "its",
+      "s": 355.447,
+      "e": 355.655,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "own",
+      "s": 355.669,
+      "e": 355.919,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "data,",
+      "s": 355.933,
+      "e": 356.46,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "called",
+      "s": 356.71,
+      "e": 357.113,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "attributes,",
+      "s": 357.127,
+      "e": 357.96,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 358.085,
+      "e": 358.335,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "its",
+      "s": 358.349,
+      "e": 358.585,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "own",
+      "s": 358.599,
+      "e": 358.863,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "actions,",
+      "s": 358.877,
+      "e": 359.544,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "called",
+      "s": 359.724,
+      "e": 360.113,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "methods.",
+      "s": 360.127,
+      "e": 360.822,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "__init__",
+      "s": 361.682,
+      "e": 363.057,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "sets",
+      "s": 363.071,
+      "e": 363.488,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "up",
+      "s": 363.502,
+      "e": 363.71,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "each",
+      "s": 363.724,
+      "e": 364.002,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "new",
+      "s": 364.015,
+      "e": 364.321,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "object.",
+      "s": 364.335,
+      "e": 365.015,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "Self",
+      "s": 365.52,
+      "e": 366.062,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "means",
+      "s": 366.076,
+      "e": 366.479,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "this",
+      "s": 366.493,
+      "e": 366.784,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "exact",
+      "s": 366.798,
+      "e": 367.326,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "ticket",
+      "s": 367.34,
+      "e": 367.743,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "right",
+      "s": 367.756,
+      "e": 368.104,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "here.",
+      "s": 368.118,
+      "e": 368.534,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "With",
+      "s": 369.361,
+      "e": 369.653,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "inheritance,",
+      "s": 369.667,
+      "e": 370.57,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "a",
+      "s": 370.778,
+      "e": 370.917,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "child",
+      "s": 370.931,
+      "e": 371.417,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "class",
+      "s": 371.431,
+      "e": 371.889,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "reuses",
+      "s": 371.903,
+      "e": 372.611,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 372.625,
+      "e": 372.806,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "extends",
+      "s": 372.82,
+      "e": 373.486,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 373.5,
+      "e": 373.597,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "parent",
+      "s": 373.611,
+      "e": 374.097,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "class.",
+      "s": 374.111,
+      "e": 374.736,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "For",
+      "s": 375.24,
+      "e": 375.573,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "example,",
+      "s": 375.587,
+      "e": 376.407,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "UrgentTicket",
+      "s": 376.615,
+      "e": 377.462,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "inherits",
+      "s": 377.476,
+      "e": 378.198,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "from",
+      "s": 378.212,
+      "e": 378.476,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "Ticket.",
+      "s": 378.49,
+      "e": 379.018,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "Even",
+      "s": 379.884,
+      "e": 380.329,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "cleaner,",
+      "s": 380.342,
+      "e": 380.954,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "use",
+      "s": 381.162,
+      "e": 381.551,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "@dataclass.",
+      "s": 381.565,
+      "e": 382.787,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "Python",
+      "s": 383.266,
+      "e": 383.808,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "writes",
+      "s": 383.821,
+      "e": 384.21,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "__init__",
+      "s": 384.224,
+      "e": 385.53,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 385.544,
+      "e": 385.794,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "nice",
+      "s": 385.808,
+      "e": 386.155,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "printing",
+      "s": 386.169,
+      "e": 386.71,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 386.724,
+      "e": 386.891,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "you",
+      "s": 386.905,
+      "e": 387.099,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "automatically.",
+      "s": 387.113,
+      "e": 388.058,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "Every",
+      "s": 388.9,
+      "e": 389.483,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "AI",
+      "s": 389.497,
+      "e": 389.941,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "library",
+      "s": 389.955,
+      "e": 390.538,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "uses",
+      "s": 390.552,
+      "e": 390.969,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "classes.",
+      "s": 390.983,
+      "e": 391.747,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "Pydantic",
+      "s": 392.233,
+      "e": 392.996,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "schemas,",
+      "s": 393.01,
+      "e": 393.76,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "scikit-learn",
+      "s": 393.913,
+      "e": 394.719,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "models,",
+      "s": 394.733,
+      "e": 395.358,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "PyTorch",
+      "s": 395.524,
+      "e": 396.399,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "nn.Module,",
+      "s": 396.413,
+      "e": 397.871,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 398.052,
+      "e": 398.344,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "FastAPI",
+      "s": 398.358,
+      "e": 399.594,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "apps.",
+      "s": 399.608,
+      "e": 400.191,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "Beginner",
+      "s": 401.056,
+      "e": 401.681,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "mistake.",
+      "s": 401.695,
+      "e": 402.361,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "Forgetting",
+      "s": 402.843,
+      "e": 403.552,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "self.",
+      "s": 403.565,
+      "e": 404.302,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "when",
+      "s": 404.315,
+      "e": 404.552,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "saving",
+      "s": 404.565,
+      "e": 405.065,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "an",
+      "s": 405.079,
+      "e": 405.246,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "attribute",
+      "s": 405.26,
+      "e": 405.899,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 405.913,
+      "e": 406.538,
+      "sc": "classes",
+      "br": false
+    },
+    {
+      "w": "init.",
+      "s": 406.552,
+      "e": 407.413,
+      "sc": "classes",
+      "br": true
+    },
+    {
+      "w": "Never",
+      "s": 409.014,
+      "e": 409.458,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "put",
+      "s": 409.472,
+      "e": 409.667,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 409.681,
+      "e": 409.75,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "whole",
+      "s": 409.764,
+      "e": 410.139,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "AI",
+      "s": 410.153,
+      "e": 410.583,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "system",
+      "s": 410.597,
+      "e": 411.194,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 411.208,
+      "e": 411.431,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 411.444,
+      "e": 411.75,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "giant",
+      "s": 411.764,
+      "e": 412.153,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "file.",
+      "s": 412.167,
+      "e": 412.694,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "Split",
+      "s": 413.183,
+      "e": 413.725,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "code",
+      "s": 413.738,
+      "e": 414.044,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "into",
+      "s": 414.058,
+      "e": 414.35,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "modules",
+      "s": 414.363,
+      "e": 414.988,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "like",
+      "s": 415.002,
+      "e": 415.308,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "labeled",
+      "s": 415.322,
+      "e": 415.78,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "drawers",
+      "s": 415.794,
+      "e": 416.294,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 416.308,
+      "e": 416.461,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 416.475,
+      "e": 416.586,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "workshop.",
+      "s": 416.6,
+      "e": 417.336,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "Every",
+      "s": 418.091,
+      "e": 418.591,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": ".py",
+      "s": 418.605,
+      "e": 419.354,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "file",
+      "s": 419.368,
+      "e": 419.799,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 419.813,
+      "e": 419.993,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 420.007,
+      "e": 420.063,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "module.",
+      "s": 420.077,
+      "e": 420.702,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 421.173,
+      "e": 421.353,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "folder",
+      "s": 421.367,
+      "e": 421.937,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 421.951,
+      "e": 422.131,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "modules",
+      "s": 422.145,
+      "e": 422.756,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 422.77,
+      "e": 422.964,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 422.978,
+      "e": 423.048,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "package.",
+      "s": 423.062,
+      "e": 423.77,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "In",
+      "s": 424.627,
+      "e": 424.891,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "our",
+      "s": 424.905,
+      "e": 425.03,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "roadmap",
+      "s": 425.044,
+      "e": 425.641,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "layout,",
+      "s": 425.655,
+      "e": 426.266,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "src/router",
+      "s": 426.516,
+      "e": 428.169,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "classifies,",
+      "s": 428.182,
+      "e": 429.169,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "src/retrieval",
+      "s": 429.391,
+      "e": 431.252,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "searches,",
+      "s": 431.266,
+      "e": 431.96,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 432.155,
+      "e": 432.474,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "src/api",
+      "s": 432.488,
+      "e": 434.335,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "serves",
+      "s": 434.349,
+      "e": 434.835,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "FastAPI.",
+      "s": 434.849,
+      "e": 436.141,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "Use",
+      "s": 436.991,
+      "e": 437.421,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "import",
+      "s": 437.435,
+      "e": 437.908,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 437.921,
+      "e": 438.033,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "bring",
+      "s": 438.046,
+      "e": 438.338,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 438.352,
+      "e": 438.491,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "tools.",
+      "s": 438.505,
+      "e": 439.102,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "And",
+      "s": 439.575,
+      "e": 439.894,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "put",
+      "s": 439.908,
+      "e": 440.158,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "your",
+      "s": 440.172,
+      "e": 440.311,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "script",
+      "s": 440.325,
+      "e": 440.811,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "entry",
+      "s": 440.825,
+      "e": 441.255,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "point",
+      "s": 441.269,
+      "e": 441.658,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 441.672,
+      "e": 442.2,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "if",
+      "s": 442.214,
+      "e": 442.366,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "__name__",
+      "s": 442.38,
+      "e": 443.172,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "==",
+      "s": 443.186,
+      "e": 444.269,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "__main__.",
+      "s": 444.283,
+      "e": 445.116,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "That",
+      "s": 445.971,
+      "e": 446.388,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "way,",
+      "s": 446.402,
+      "e": 446.805,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "importing",
+      "s": 447.027,
+      "e": 447.666,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 447.68,
+      "e": 447.735,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "helper",
+      "s": 447.749,
+      "e": 448.18,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "function",
+      "s": 448.194,
+      "e": 448.763,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "never",
+      "s": 448.777,
+      "e": 449.208,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "accidentally",
+      "s": 449.221,
+      "e": 450.041,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "triggers",
+      "s": 450.055,
+      "e": 450.624,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "your",
+      "s": 450.638,
+      "e": 450.805,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "whole",
+      "s": 450.819,
+      "e": 451.138,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "pipeline.",
+      "s": 451.152,
+      "e": 451.971,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "Beginner",
+      "s": 452.825,
+      "e": 453.45,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "mistake.",
+      "s": 453.464,
+      "e": 454.13,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "Never",
+      "s": 454.598,
+      "e": 455.07,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "name",
+      "s": 455.084,
+      "e": 455.389,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "your",
+      "s": 455.403,
+      "e": 455.584,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "file",
+      "s": 455.598,
+      "e": 456.014,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "json.py",
+      "s": 456.028,
+      "e": 457.445,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "or",
+      "s": 457.459,
+      "e": 457.737,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "pandas.py.",
+      "s": 457.751,
+      "e": 459.376,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "It",
+      "s": 459.859,
+      "e": 460.109,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "hides",
+      "s": 460.123,
+      "e": 460.582,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 460.596,
+      "e": 460.721,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "real",
+      "s": 460.734,
+      "e": 461.082,
+      "sc": "modules",
+      "br": false
+    },
+    {
+      "w": "library.",
+      "s": 461.096,
+      "e": 461.804,
+      "sc": "modules",
+      "br": true
+    },
+    {
+      "w": "Real",
+      "s": 463.403,
+      "e": 463.931,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "AI",
+      "s": 463.945,
+      "e": 464.292,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "systems",
+      "s": 464.306,
+      "e": 464.903,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "read",
+      "s": 464.917,
+      "e": 465.195,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "files,",
+      "s": 465.209,
+      "e": 465.792,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "speak",
+      "s": 465.973,
+      "e": 466.417,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "JSON,",
+      "s": 466.431,
+      "e": 466.986,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 467.111,
+      "e": 467.375,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "handle",
+      "s": 467.389,
+      "e": 467.848,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "failures",
+      "s": 467.861,
+      "e": 468.5,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "cleanly.",
+      "s": 468.514,
+      "e": 469.181,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "Use",
+      "s": 470.027,
+      "e": 470.499,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "pathlib.Path",
+      "s": 470.513,
+      "e": 471.777,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "so",
+      "s": 471.791,
+      "e": 472.055,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "paths",
+      "s": 472.069,
+      "e": 472.527,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "work",
+      "s": 472.541,
+      "e": 472.874,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "on",
+      "s": 472.888,
+      "e": 473.083,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "Windows,",
+      "s": 473.097,
+      "e": 473.777,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "Mac,",
+      "s": 473.985,
+      "e": 474.527,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 474.763,
+      "e": 475.013,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "Linux",
+      "s": 475.027,
+      "e": 475.513,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "without",
+      "s": 475.527,
+      "e": 476.055,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "slash",
+      "s": 476.069,
+      "e": 476.555,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "bugs.",
+      "s": 476.569,
+      "e": 477.097,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "Always",
+      "s": 477.959,
+      "e": 478.625,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "open",
+      "s": 478.639,
+      "e": 479.014,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "files",
+      "s": 479.028,
+      "e": 479.556,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 479.57,
+      "e": 479.764,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 479.778,
+      "e": 479.903,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 479.917,
+      "e": 480.112,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "block.",
+      "s": 480.125,
+      "e": 480.695,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "It",
+      "s": 481.179,
+      "e": 481.443,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "acts",
+      "s": 481.457,
+      "e": 481.846,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "as",
+      "s": 481.859,
+      "e": 482.026,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 482.04,
+      "e": 482.096,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "context",
+      "s": 482.109,
+      "e": 482.734,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "manager",
+      "s": 482.748,
+      "e": 483.429,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 483.443,
+      "e": 483.679,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "closes",
+      "s": 483.693,
+      "e": 484.193,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 484.207,
+      "e": 484.318,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "file",
+      "s": 484.332,
+      "e": 484.804,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "even",
+      "s": 484.818,
+      "e": 485.221,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "if",
+      "s": 485.234,
+      "e": 485.415,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "an",
+      "s": 485.429,
+      "e": 485.596,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "error",
+      "s": 485.609,
+      "e": 485.943,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "happens.",
+      "s": 485.957,
+      "e": 486.679,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "json.loads",
+      "s": 487.541,
+      "e": 488.888,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "turns",
+      "s": 488.902,
+      "e": 489.374,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "JSON",
+      "s": 489.388,
+      "e": 489.763,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "text",
+      "s": 489.777,
+      "e": 490.235,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "into",
+      "s": 490.249,
+      "e": 490.568,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 490.582,
+      "e": 490.638,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "Python",
+      "s": 490.652,
+      "e": 491.193,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "dict.",
+      "s": 491.207,
+      "e": 491.638,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "json.dumps",
+      "s": 492.133,
+      "e": 493.522,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "turns",
+      "s": 493.535,
+      "e": 493.966,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 493.98,
+      "e": 494.049,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "dict",
+      "s": 494.063,
+      "e": 494.396,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "back",
+      "s": 494.41,
+      "e": 494.827,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "into",
+      "s": 494.841,
+      "e": 495.16,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "JSON",
+      "s": 495.174,
+      "e": 495.591,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "text.",
+      "s": 495.605,
+      "e": 496.202,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "Handle",
+      "s": 497.063,
+      "e": 497.563,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "problems",
+      "s": 497.577,
+      "e": 498.16,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "safely",
+      "s": 498.174,
+      "e": 498.702,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 498.716,
+      "e": 498.924,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "try,",
+      "s": 498.938,
+      "e": 499.438,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "except,",
+      "s": 499.577,
+      "e": 500.272,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "else,",
+      "s": 500.494,
+      "e": 501.022,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 501.147,
+      "e": 501.41,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "finally.",
+      "s": 501.424,
+      "e": 502.133,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "Catch",
+      "s": 502.606,
+      "e": 503.037,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "specific",
+      "s": 503.051,
+      "e": 503.773,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "errors",
+      "s": 503.787,
+      "e": 504.231,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "like",
+      "s": 504.245,
+      "e": 504.551,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "FileNotFoundError",
+      "s": 504.565,
+      "e": 505.981,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "or",
+      "s": 505.995,
+      "e": 506.204,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "ValueError.",
+      "s": 506.218,
+      "e": 507.023,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "Beginner",
+      "s": 507.869,
+      "e": 508.494,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "mistake.",
+      "s": 508.508,
+      "e": 509.175,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "Never",
+      "s": 509.645,
+      "e": 510.089,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "write",
+      "s": 510.103,
+      "e": 510.45,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 510.464,
+      "e": 510.534,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "bare",
+      "s": 510.548,
+      "e": 510.936,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "except",
+      "s": 510.95,
+      "e": 511.423,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "pass.",
+      "s": 511.436,
+      "e": 511.992,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "Always",
+      "s": 512.482,
+      "e": 513.148,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "log",
+      "s": 513.162,
+      "e": 513.482,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 513.496,
+      "e": 513.69,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "error",
+      "s": 513.704,
+      "e": 514.023,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "so",
+      "s": 514.037,
+      "e": 514.343,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "bugs",
+      "s": 514.357,
+      "e": 514.829,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "never",
+      "s": 514.843,
+      "e": 515.246,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "hide",
+      "s": 515.26,
+      "e": 515.635,
+      "sc": "files",
+      "br": false
+    },
+    {
+      "w": "silently.",
+      "s": 515.648,
+      "e": 516.537,
+      "sc": "files",
+      "br": true
+    },
+    {
+      "w": "Now",
+      "s": 518.136,
+      "e": 518.581,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "let's",
+      "s": 518.594,
+      "e": 518.956,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "step",
+      "s": 518.969,
+      "e": 519.289,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "into",
+      "s": 519.303,
+      "e": 519.678,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "intermediate",
+      "s": 519.692,
+      "e": 520.456,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 520.469,
+      "e": 520.706,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "advanced",
+      "s": 520.719,
+      "e": 521.303,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "Python",
+      "s": 521.317,
+      "e": 521.831,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "patterns",
+      "s": 521.844,
+      "e": 522.469,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "that",
+      "s": 522.483,
+      "e": 522.761,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "real",
+      "s": 522.775,
+      "e": 523.178,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "AI",
+      "s": 523.192,
+      "e": 523.719,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "engineers",
+      "s": 523.733,
+      "e": 524.469,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "use",
+      "s": 524.483,
+      "e": 524.817,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "every",
+      "s": 524.831,
+      "e": 525.219,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "day.",
+      "s": 525.233,
+      "e": 525.594,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "First,",
+      "s": 526.449,
+      "e": 527.115,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "generators.",
+      "s": 527.268,
+      "e": 528.185,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 528.652,
+      "e": 528.833,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "normal",
+      "s": 528.846,
+      "e": 529.333,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "function",
+      "s": 529.346,
+      "e": 529.93,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "builds",
+      "s": 529.944,
+      "e": 530.291,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 530.305,
+      "e": 530.444,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "entire",
+      "s": 530.458,
+      "e": 530.999,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "list",
+      "s": 531.013,
+      "e": 531.36,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 531.374,
+      "e": 531.555,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "memory",
+      "s": 531.569,
+      "e": 532.069,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "at",
+      "s": 532.083,
+      "e": 532.291,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "once.",
+      "s": 532.305,
+      "e": 532.902,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "If",
+      "s": 533.389,
+      "e": 533.68,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "you",
+      "s": 533.694,
+      "e": 533.861,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "have",
+      "s": 533.875,
+      "e": 534.111,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 534.125,
+      "e": 534.416,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "million",
+      "s": 534.43,
+      "e": 534.805,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "tickets,",
+      "s": 534.819,
+      "e": 535.375,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "RAM",
+      "s": 535.569,
+      "e": 535.889,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "runs",
+      "s": 535.903,
+      "e": 536.236,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "out.",
+      "s": 536.25,
+      "e": 536.653,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 537.498,
+      "e": 537.692,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "generator",
+      "s": 537.706,
+      "e": 538.414,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "uses",
+      "s": 538.428,
+      "e": 538.928,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "yield",
+      "s": 538.942,
+      "e": 539.289,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 539.303,
+      "e": 539.414,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "produce",
+      "s": 539.428,
+      "e": 539.928,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 539.942,
+      "e": 540.248,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "ticket",
+      "s": 540.262,
+      "e": 540.65,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "at",
+      "s": 540.664,
+      "e": 540.845,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 540.859,
+      "e": 540.914,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "time,",
+      "s": 540.928,
+      "e": 541.4,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "only",
+      "s": 541.567,
+      "e": 542.012,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "when",
+      "s": 542.025,
+      "e": 542.317,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "asked.",
+      "s": 542.331,
+      "e": 542.859,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "Huge",
+      "s": 543.342,
+      "e": 543.815,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "datasets",
+      "s": 543.829,
+      "e": 544.606,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "fit",
+      "s": 544.62,
+      "e": 544.87,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 544.884,
+      "e": 545.037,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "tiny",
+      "s": 545.051,
+      "e": 545.467,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "memory.",
+      "s": 545.481,
+      "e": 546.092,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "Second,",
+      "s": 546.947,
+      "e": 547.656,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "decorators.",
+      "s": 547.808,
+      "e": 548.822,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 549.298,
+      "e": 549.492,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "decorator",
+      "s": 549.506,
+      "e": 550.242,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "wraps",
+      "s": 550.256,
+      "e": 550.631,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 550.645,
+      "e": 550.701,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "function",
+      "s": 550.715,
+      "e": 551.367,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 551.381,
+      "e": 551.534,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "add",
+      "s": 551.548,
+      "e": 551.853,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "extra",
+      "s": 551.867,
+      "e": 552.312,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "behavior",
+      "s": 552.326,
+      "e": 553.117,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "without",
+      "s": 553.131,
+      "e": 553.673,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "changing",
+      "s": 553.687,
+      "e": 554.242,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "its",
+      "s": 554.256,
+      "e": 554.451,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "core",
+      "s": 554.465,
+      "e": 554.77,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "code.",
+      "s": 554.784,
+      "e": 555.228,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "For",
+      "s": 556.086,
+      "e": 556.405,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "example,",
+      "s": 556.419,
+      "e": 557.211,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "a",
+      "s": 557.363,
+      "e": 557.488,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "timer",
+      "s": 557.502,
+      "e": 558.002,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "decorator",
+      "s": 558.016,
+      "e": 558.586,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "measures",
+      "s": 558.599,
+      "e": 559.141,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "latency",
+      "s": 559.155,
+      "e": 559.863,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "on",
+      "s": 559.877,
+      "e": 560.169,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "every",
+      "s": 560.183,
+      "e": 560.683,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "LLM",
+      "s": 560.697,
+      "e": 561.502,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "call,",
+      "s": 561.516,
+      "e": 561.988,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 562.238,
+      "e": 562.516,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 562.53,
+      "e": 562.572,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "retry",
+      "s": 562.586,
+      "e": 563.169,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "decorator",
+      "s": 563.183,
+      "e": 563.961,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "automatically",
+      "s": 563.974,
+      "e": 564.836,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "retries",
+      "s": 564.849,
+      "e": 565.502,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "when",
+      "s": 565.516,
+      "e": 565.724,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "an",
+      "s": 565.738,
+      "e": 565.961,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "API",
+      "s": 565.974,
+      "e": 566.697,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "times",
+      "s": 566.711,
+      "e": 567.169,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "out.",
+      "s": 567.183,
+      "e": 567.613,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "In",
+      "s": 568.464,
+      "e": 568.728,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "FastAPI",
+      "s": 568.742,
+      "e": 569.881,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 569.895,
+      "e": 570.061,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "pytest,",
+      "s": 570.075,
+      "e": 570.77,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "decorators",
+      "s": 570.936,
+      "e": 571.839,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "like",
+      "s": 571.853,
+      "e": 572.131,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "@app.get",
+      "s": 572.145,
+      "e": 573.297,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 573.311,
+      "e": 573.52,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "@pytest.fixture",
+      "s": 573.534,
+      "e": 575.242,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "are",
+      "s": 575.256,
+      "e": 575.478,
+      "sc": "advanced_patterns",
+      "br": false
+    },
+    {
+      "w": "everywhere.",
+      "s": 575.492,
+      "e": 576.256,
+      "sc": "advanced_patterns",
+      "br": true
+    },
+    {
+      "w": "Now",
+      "s": 577.833,
+      "e": 578.291,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "advanced",
+      "s": 578.305,
+      "e": 578.971,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "concurrency.",
+      "s": 578.985,
+      "e": 579.902,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "Why",
+      "s": 580.38,
+      "e": 580.797,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "do",
+      "s": 580.81,
+      "e": 581.116,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "AI",
+      "s": 581.13,
+      "e": 581.755,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "apps",
+      "s": 581.769,
+      "e": 582.13,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "feel",
+      "s": 582.144,
+      "e": 582.463,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "slow",
+      "s": 582.477,
+      "e": 582.894,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "if",
+      "s": 582.908,
+      "e": 583.102,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "you",
+      "s": 583.116,
+      "e": 583.227,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "run",
+      "s": 583.241,
+      "e": 583.56,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "requests",
+      "s": 583.574,
+      "e": 584.185,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 584.199,
+      "e": 584.505,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "by",
+      "s": 584.519,
+      "e": 584.727,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "one?",
+      "s": 584.741,
+      "e": 585.116,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "Imagine",
+      "s": 585.969,
+      "e": 586.608,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "calling",
+      "s": 586.621,
+      "e": 587.08,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "an",
+      "s": 587.094,
+      "e": 587.246,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "LLM",
+      "s": 587.26,
+      "e": 587.996,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "API",
+      "s": 588.01,
+      "e": 588.51,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "five",
+      "s": 588.524,
+      "e": 588.927,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "times,",
+      "s": 588.941,
+      "e": 589.483,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 589.677,
+      "e": 589.955,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "each",
+      "s": 589.969,
+      "e": 590.233,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "call",
+      "s": 590.246,
+      "e": 590.566,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "takes",
+      "s": 590.58,
+      "e": 590.983,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "two",
+      "s": 590.996,
+      "e": 591.135,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "seconds.",
+      "s": 591.149,
+      "e": 591.844,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "One",
+      "s": 592.32,
+      "e": 592.723,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "after",
+      "s": 592.737,
+      "e": 593.154,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "another,",
+      "s": 593.168,
+      "e": 593.779,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "that",
+      "s": 593.959,
+      "e": 594.195,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "takes",
+      "s": 594.209,
+      "e": 594.584,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "ten",
+      "s": 594.598,
+      "e": 594.918,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "seconds",
+      "s": 594.931,
+      "e": 595.459,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 595.473,
+      "e": 595.64,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "waiting.",
+      "s": 595.654,
+      "e": 596.237,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "With",
+      "s": 597.078,
+      "e": 597.355,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "asyncio,",
+      "s": 597.369,
+      "e": 598.119,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "async",
+      "s": 598.355,
+      "e": 598.842,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "def",
+      "s": 598.855,
+      "e": 599.397,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "creates",
+      "s": 599.411,
+      "e": 599.911,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 599.925,
+      "e": 599.994,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "coroutine,",
+      "s": 600.008,
+      "e": 600.717,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 600.883,
+      "e": 601.147,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "await",
+      "s": 601.161,
+      "e": 601.522,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "pauses",
+      "s": 601.536,
+      "e": 602.119,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "while",
+      "s": 602.133,
+      "e": 602.467,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 602.48,
+      "e": 602.592,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "network",
+      "s": 602.605,
+      "e": 603.189,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "responds",
+      "s": 603.203,
+      "e": 603.883,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "so",
+      "s": 603.897,
+      "e": 604.175,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "Python",
+      "s": 604.189,
+      "e": 604.758,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "can",
+      "s": 604.772,
+      "e": 605.008,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "start",
+      "s": 605.022,
+      "e": 605.467,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 605.48,
+      "e": 605.605,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "next",
+      "s": 605.619,
+      "e": 606.036,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "call.",
+      "s": 606.05,
+      "e": 606.48,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "asyncio.gather()",
+      "s": 607.333,
+      "e": 608.916,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "runs",
+      "s": 608.93,
+      "e": 609.347,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "all",
+      "s": 609.361,
+      "e": 609.625,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "five",
+      "s": 609.638,
+      "e": 610.069,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "calls",
+      "s": 610.083,
+      "e": 610.486,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "at",
+      "s": 610.5,
+      "e": 610.666,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 610.68,
+      "e": 610.777,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "same",
+      "s": 610.791,
+      "e": 611.152,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "time.",
+      "s": 611.166,
+      "e": 611.638,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "Total",
+      "s": 612.114,
+      "e": 612.587,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "wait",
+      "s": 612.601,
+      "e": 612.851,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "drops",
+      "s": 612.864,
+      "e": 613.351,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "from",
+      "s": 613.364,
+      "e": 613.656,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "ten",
+      "s": 613.67,
+      "e": 614.017,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "seconds",
+      "s": 614.031,
+      "e": 614.587,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 614.601,
+      "e": 614.753,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "about",
+      "s": 614.767,
+      "e": 615.17,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "two",
+      "s": 615.184,
+      "e": 615.295,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "seconds.",
+      "s": 615.309,
+      "e": 616.017,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "Remember",
+      "s": 616.874,
+      "e": 617.541,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 617.555,
+      "e": 617.652,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "rule.",
+      "s": 617.666,
+      "e": 618.138,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "Use",
+      "s": 618.612,
+      "e": 619.029,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "asyncio",
+      "s": 619.043,
+      "e": 619.765,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "or",
+      "s": 619.779,
+      "e": 619.987,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "threads",
+      "s": 620.001,
+      "e": 620.501,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 620.515,
+      "e": 620.765,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "I/O",
+      "s": 620.779,
+      "e": 621.182,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "bound",
+      "s": 621.196,
+      "e": 621.585,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "waiting,",
+      "s": 621.599,
+      "e": 622.14,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "like",
+      "s": 622.293,
+      "e": 622.668,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "APIs",
+      "s": 622.682,
+      "e": 623.349,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 623.362,
+      "e": 623.557,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "databases.",
+      "s": 623.571,
+      "e": 624.515,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "Use",
+      "s": 625.001,
+      "e": 625.39,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "multiprocessing",
+      "s": 625.404,
+      "e": 626.432,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 626.446,
+      "e": 626.626,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "heavy",
+      "s": 626.64,
+      "e": 626.973,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "CPU",
+      "s": 626.987,
+      "e": 627.668,
+      "sc": "asyncio",
+      "br": false
+    },
+    {
+      "w": "math.",
+      "s": 627.682,
+      "e": 628.154,
+      "sc": "asyncio",
+      "br": true
+    },
+    {
+      "w": "In",
+      "s": 629.741,
+      "e": 630.005,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "production",
+      "s": 630.019,
+      "e": 630.755,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "AI,",
+      "s": 630.769,
+      "e": 631.38,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "LLMs",
+      "s": 631.547,
+      "e": 632.116,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "sometimes",
+      "s": 632.13,
+      "e": 632.811,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "return",
+      "s": 632.825,
+      "e": 633.297,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "broken",
+      "s": 633.311,
+      "e": 633.755,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "JSON",
+      "s": 633.769,
+      "e": 634.283,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "or",
+      "s": 634.297,
+      "e": 634.533,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "missing",
+      "s": 634.547,
+      "e": 634.978,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "fields.",
+      "s": 634.991,
+      "e": 635.575,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "That",
+      "s": 636.062,
+      "e": 636.451,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 636.465,
+      "e": 636.632,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "where",
+      "s": 636.646,
+      "e": 636.923,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "advanced",
+      "s": 636.937,
+      "e": 637.493,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "typing",
+      "s": 637.507,
+      "e": 638.021,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 638.035,
+      "e": 638.243,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "Pydantic",
+      "s": 638.257,
+      "e": 638.937,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "shine.",
+      "s": 638.951,
+      "e": 639.451,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "Type",
+      "s": 640.281,
+      "e": 640.67,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "hints",
+      "s": 640.684,
+      "e": 640.976,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "grow",
+      "s": 640.99,
+      "e": 641.323,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "up",
+      "s": 641.337,
+      "e": 641.559,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 641.573,
+      "e": 641.74,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "list",
+      "s": 641.753,
+      "e": 642.045,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 642.059,
+      "e": 642.253,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "str,",
+      "s": 642.267,
+      "e": 642.99,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "dict",
+      "s": 643.212,
+      "e": 643.517,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 643.531,
+      "e": 643.74,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "str",
+      "s": 643.753,
+      "e": 644.448,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 644.462,
+      "e": 644.698,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "Any,",
+      "s": 644.712,
+      "e": 645.17,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "Optional,",
+      "s": 645.351,
+      "e": 646.017,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 646.156,
+      "e": 646.462,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "Union.",
+      "s": 646.476,
+      "e": 647.031,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 647.881,
+      "e": 648.062,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "Pydantic",
+      "s": 648.076,
+      "e": 648.881,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "BaseModel",
+      "s": 648.895,
+      "e": 649.617,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "checks",
+      "s": 649.631,
+      "e": 650.062,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "real",
+      "s": 650.076,
+      "e": 650.423,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "data",
+      "s": 650.437,
+      "e": 650.854,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "at",
+      "s": 650.868,
+      "e": 651.131,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "runtime,",
+      "s": 651.145,
+      "e": 651.854,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "not",
+      "s": 652.02,
+      "e": 652.381,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "just",
+      "s": 652.395,
+      "e": 652.798,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 652.812,
+      "e": 652.937,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "your",
+      "s": 652.951,
+      "e": 653.256,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "editor.",
+      "s": 653.27,
+      "e": 653.854,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "If",
+      "s": 654.698,
+      "e": 654.934,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 654.948,
+      "e": 655.17,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "LLM",
+      "s": 655.184,
+      "e": 656.157,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "returns",
+      "s": 656.17,
+      "e": 656.698,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 656.712,
+      "e": 656.795,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "string",
+      "s": 656.809,
+      "e": 657.24,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "instead",
+      "s": 657.254,
+      "e": 657.698,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 657.712,
+      "e": 657.865,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 657.879,
+      "e": 657.92,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "float",
+      "s": 657.934,
+      "e": 658.351,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 658.365,
+      "e": 658.559,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "confidence,",
+      "s": 658.573,
+      "e": 659.434,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "or",
+      "s": 659.615,
+      "e": 659.837,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "forgets",
+      "s": 659.851,
+      "e": 660.407,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "cited",
+      "s": 660.42,
+      "e": 660.934,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "ids,",
+      "s": 660.948,
+      "e": 661.532,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "Pydantic",
+      "s": 661.851,
+      "e": 662.587,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "rejects",
+      "s": 662.601,
+      "e": 663.17,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "it",
+      "s": 663.184,
+      "e": 663.407,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "immediately",
+      "s": 663.42,
+      "e": 664.226,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 664.24,
+      "e": 664.448,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 664.462,
+      "e": 664.518,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "clear",
+      "s": 664.532,
+      "e": 665.032,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "error",
+      "s": 665.045,
+      "e": 665.323,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "message.",
+      "s": 665.337,
+      "e": 665.907,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "Combine",
+      "s": 666.754,
+      "e": 667.379,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "Pydantic",
+      "s": 667.393,
+      "e": 668.143,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 668.157,
+      "e": 668.365,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "FastAPI",
+      "s": 668.379,
+      "e": 669.601,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 669.615,
+      "e": 669.865,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "structured",
+      "s": 669.879,
+      "e": 670.573,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "LLM",
+      "s": 670.587,
+      "e": 671.393,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "outputs,",
+      "s": 671.407,
+      "e": 672.087,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 672.254,
+      "e": 672.504,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "your",
+      "s": 672.518,
+      "e": 672.782,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "API",
+      "s": 672.796,
+      "e": 673.337,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "contract",
+      "s": 673.351,
+      "e": 673.976,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "stays",
+      "s": 673.99,
+      "e": 674.434,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "rock",
+      "s": 674.448,
+      "e": 674.74,
+      "sc": "typing_pydantic",
+      "br": false
+    },
+    {
+      "w": "solid.",
+      "s": 674.754,
+      "e": 675.337,
+      "sc": "typing_pydantic",
+      "br": true
+    },
+    {
+      "w": "Now",
+      "s": 676.918,
+      "e": 677.335,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "virtual",
+      "s": 677.348,
+      "e": 677.876,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "environments",
+      "s": 677.89,
+      "e": 678.779,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 678.793,
+      "e": 678.987,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "uv.",
+      "s": 679.001,
+      "e": 679.543,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "Imagine",
+      "s": 680.011,
+      "e": 680.72,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "cooking",
+      "s": 680.734,
+      "e": 681.15,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "two",
+      "s": 681.164,
+      "e": 681.261,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "dishes",
+      "s": 681.275,
+      "e": 681.761,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 681.775,
+      "e": 681.914,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 681.928,
+      "e": 682.025,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "same",
+      "s": 682.039,
+      "e": 682.428,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "pot.",
+      "s": 682.442,
+      "e": 682.956,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "One",
+      "s": 683.445,
+      "e": 683.889,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "needs",
+      "s": 683.903,
+      "e": 684.25,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "sugar,",
+      "s": 684.264,
+      "e": 684.778,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "the",
+      "s": 685.014,
+      "e": 685.222,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "other",
+      "s": 685.236,
+      "e": 685.57,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "needs",
+      "s": 685.583,
+      "e": 685.945,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "salt.",
+      "s": 685.958,
+      "e": 686.528,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "If",
+      "s": 687.392,
+      "e": 687.683,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "you",
+      "s": 687.697,
+      "e": 687.933,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "install",
+      "s": 687.947,
+      "e": 688.545,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "packages",
+      "s": 688.558,
+      "e": 689.225,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "globally,",
+      "s": 689.239,
+      "e": 689.906,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "Project",
+      "s": 690.072,
+      "e": 690.628,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "A",
+      "s": 690.642,
+      "e": 690.906,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 690.92,
+      "e": 691.17,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "Project",
+      "s": 691.183,
+      "e": 691.67,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "B",
+      "s": 691.683,
+      "e": 691.85,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "break",
+      "s": 691.864,
+      "e": 692.322,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "each",
+      "s": 692.336,
+      "e": 692.628,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "other",
+      "s": 692.642,
+      "e": 693.086,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 693.1,
+      "e": 693.308,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "version",
+      "s": 693.322,
+      "e": 693.822,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "conflicts.",
+      "s": 693.836,
+      "e": 694.711,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "A",
+      "s": 695.56,
+      "e": 695.769,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": ".venv",
+      "s": 695.783,
+      "e": 697.088,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "folder",
+      "s": 697.102,
+      "e": 697.658,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "isolates",
+      "s": 697.672,
+      "e": 698.38,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "each",
+      "s": 698.394,
+      "e": 698.672,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "project",
+      "s": 698.685,
+      "e": 699.199,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 699.213,
+      "e": 699.408,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "its",
+      "s": 699.422,
+      "e": 699.63,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "own",
+      "s": 699.644,
+      "e": 699.908,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "Python",
+      "s": 699.922,
+      "e": 700.56,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 700.574,
+      "e": 700.866,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "packages.",
+      "s": 700.88,
+      "e": 701.672,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "uv",
+      "s": 702.533,
+      "e": 702.991,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "handles",
+      "s": 703.005,
+      "e": 703.491,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "everything",
+      "s": 703.505,
+      "e": 704.13,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "in",
+      "s": 704.144,
+      "e": 704.297,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "three",
+      "s": 704.311,
+      "e": 704.616,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "fast",
+      "s": 704.63,
+      "e": 705.06,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "commands.",
+      "s": 705.074,
+      "e": 705.811,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "uv init",
+      "s": 706.29,
+      "e": 707.679,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "creates",
+      "s": 707.693,
+      "e": 708.221,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "pyproject.toml.",
+      "s": 708.235,
+      "e": 709.749,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "uv add",
+      "s": 710.219,
+      "e": 711.038,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "installs",
+      "s": 711.052,
+      "e": 711.691,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "packages",
+      "s": 711.705,
+      "e": 712.483,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 712.497,
+      "e": 712.719,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "writes",
+      "s": 712.733,
+      "e": 713.149,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "uv.lock.",
+      "s": 713.163,
+      "e": 714.302,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "uv run",
+      "s": 714.765,
+      "e": 715.682,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "executes",
+      "s": 715.696,
+      "e": 716.404,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 716.418,
+      "e": 717.001,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 717.015,
+      "e": 717.112,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "project",
+      "s": 717.126,
+      "e": 717.696,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "automatically.",
+      "s": 717.71,
+      "e": 718.751,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "Beginner",
+      "s": 719.604,
+      "e": 720.229,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "mistake.",
+      "s": 720.243,
+      "e": 720.909,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "Never",
+      "s": 721.378,
+      "e": 721.865,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "commit",
+      "s": 721.878,
+      "e": 722.24,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": ".venv",
+      "s": 722.253,
+      "e": 723.517,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 723.531,
+      "e": 723.656,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "Git.",
+      "s": 723.67,
+      "e": 724.115,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "Add",
+      "s": 724.609,
+      "e": 724.928,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "it",
+      "s": 724.942,
+      "e": 725.081,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 725.095,
+      "e": 725.22,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": ".gitignore",
+      "s": 725.234,
+      "e": 726.303,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 726.317,
+      "e": 726.525,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "commit",
+      "s": 726.539,
+      "e": 727.039,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "only",
+      "s": 727.053,
+      "e": 727.442,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "pyproject.toml",
+      "s": 727.456,
+      "e": 728.956,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 728.97,
+      "e": 729.206,
+      "sc": "venv",
+      "br": false
+    },
+    {
+      "w": "uv.lock.",
+      "s": 729.22,
+      "e": 730.359,
+      "sc": "venv",
+      "br": true
+    },
+    {
+      "w": "Now",
+      "s": 731.934,
+      "e": 732.365,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "let's",
+      "s": 732.378,
+      "e": 732.767,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "clean",
+      "s": 732.781,
+      "e": 733.156,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "tickets.csv",
+      "s": 733.17,
+      "e": 734.656,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "using",
+      "s": 734.67,
+      "e": 735.156,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "pandas,",
+      "s": 735.17,
+      "e": 735.906,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "our",
+      "s": 736.17,
+      "e": 736.378,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "programmable",
+      "s": 736.392,
+      "e": 737.267,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "Excel",
+      "s": 737.281,
+      "e": 737.809,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "inside",
+      "s": 737.823,
+      "e": 738.434,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "Python.",
+      "s": 738.448,
+      "e": 739.087,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "Step",
+      "s": 739.95,
+      "e": 740.464,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "one,",
+      "s": 740.478,
+      "e": 740.95,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "load",
+      "s": 741.089,
+      "e": 741.492,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 741.506,
+      "e": 741.673,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "pd.read_csv.",
+      "s": 741.687,
+      "e": 744.325,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "Step",
+      "s": 745.188,
+      "e": 745.702,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "two,",
+      "s": 745.716,
+      "e": 746.105,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "inspect",
+      "s": 746.285,
+      "e": 746.91,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 746.924,
+      "e": 747.118,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "df.head,",
+      "s": 747.132,
+      "e": 748.313,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "df.info,",
+      "s": 748.507,
+      "e": 749.91,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 750.077,
+      "e": 750.355,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "df.isna().sum()",
+      "s": 750.368,
+      "e": 752.257,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 752.271,
+      "e": 752.396,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "spot",
+      "s": 752.41,
+      "e": 752.882,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "missing",
+      "s": 752.896,
+      "e": 753.313,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "values.",
+      "s": 753.327,
+      "e": 754.021,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "Step",
+      "s": 754.888,
+      "e": 755.402,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "three,",
+      "s": 755.415,
+      "e": 755.874,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "remove",
+      "s": 756.026,
+      "e": 756.485,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "duplicate",
+      "s": 756.499,
+      "e": 757.068,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "tickets",
+      "s": 757.082,
+      "e": 757.582,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 757.596,
+      "e": 757.79,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "df =",
+      "s": 757.804,
+      "e": 758.957,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "df.drop_duplicates().",
+      "s": 758.971,
+      "e": 761.804,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "Step",
+      "s": 762.681,
+      "e": 763.167,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "four,",
+      "s": 763.181,
+      "e": 763.667,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "fill",
+      "s": 763.806,
+      "e": 764.056,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "missing",
+      "s": 764.07,
+      "e": 764.501,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "categories",
+      "s": 764.515,
+      "e": 765.223,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 765.237,
+      "e": 765.39,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "fillna",
+      "s": 765.403,
+      "e": 765.945,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 765.959,
+      "e": 766.251,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "trim",
+      "s": 766.265,
+      "e": 766.487,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "spaces",
+      "s": 766.501,
+      "e": 767.112,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 767.126,
+      "e": 767.376,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": ".str.strip().",
+      "s": 767.39,
+      "e": 768.778,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "Step",
+      "s": 769.51,
+      "e": 770.01,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "five,",
+      "s": 770.024,
+      "e": 770.58,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "count",
+      "s": 770.871,
+      "e": 771.246,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "categories",
+      "s": 771.26,
+      "e": 772.038,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 772.052,
+      "e": 772.246,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "value_counts",
+      "s": 772.26,
+      "e": 773.899,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "or",
+      "s": 773.913,
+      "e": 774.094,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "groupby,",
+      "s": 774.107,
+      "e": 774.774,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 775.01,
+      "e": 775.274,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "export",
+      "s": 775.288,
+      "e": 775.871,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 775.885,
+      "e": 775.996,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "clean",
+      "s": 776.01,
+      "e": 776.413,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "table",
+      "s": 776.427,
+      "e": 776.857,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 776.871,
+      "e": 777.121,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "SQLite.",
+      "s": 777.135,
+      "e": 778.038,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "Beginner",
+      "s": 778.889,
+      "e": 779.514,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "mistake.",
+      "s": 779.528,
+      "e": 780.195,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "Most",
+      "s": 780.664,
+      "e": 781.234,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "pandas",
+      "s": 781.247,
+      "e": 781.859,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "methods",
+      "s": 781.872,
+      "e": 782.372,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "return",
+      "s": 782.386,
+      "e": 782.9,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 782.914,
+      "e": 783.011,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "new",
+      "s": 783.025,
+      "e": 783.275,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "DataFrame.",
+      "s": 783.289,
+      "e": 784.122,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "Always",
+      "s": 784.602,
+      "e": 785.269,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "reassign",
+      "s": 785.283,
+      "e": 785.936,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 785.95,
+      "e": 786.13,
+      "sc": "pandas",
+      "br": false
+    },
+    {
+      "w": "df =.",
+      "s": 786.144,
+      "e": 787.366,
+      "sc": "pandas",
+      "br": true
+    },
+    {
+      "w": "Finally,",
+      "s": 788.989,
+      "e": 789.836,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "automated",
+      "s": 790.003,
+      "e": 790.698,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "testing",
+      "s": 790.711,
+      "e": 791.267,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 791.281,
+      "e": 791.461,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "pytest.",
+      "s": 791.475,
+      "e": 792.212,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "Think",
+      "s": 792.702,
+      "e": 793.035,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 793.049,
+      "e": 793.188,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 793.202,
+      "e": 793.271,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "smoke",
+      "s": 793.285,
+      "e": 793.702,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "detector",
+      "s": 793.716,
+      "e": 794.327,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "that",
+      "s": 794.341,
+      "e": 794.646,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "rings",
+      "s": 794.66,
+      "e": 794.993,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 795.007,
+      "e": 795.132,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "second",
+      "s": 795.146,
+      "e": 795.646,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "something",
+      "s": 795.66,
+      "e": 796.16,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "breaks.",
+      "s": 796.174,
+      "e": 796.813,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "Every",
+      "s": 797.667,
+      "e": 798.153,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "test",
+      "s": 798.167,
+      "e": 798.57,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "function",
+      "s": 798.584,
+      "e": 799.153,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "starts",
+      "s": 799.167,
+      "e": 799.681,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 799.695,
+      "e": 799.89,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "test_",
+      "s": 799.903,
+      "e": 801.001,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 801.014,
+      "e": 801.237,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "checks",
+      "s": 801.251,
+      "e": 801.598,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "results",
+      "s": 801.612,
+      "e": 802.167,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "using",
+      "s": 802.181,
+      "e": 802.626,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "assert.",
+      "s": 802.639,
+      "e": 803.167,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "Use",
+      "s": 804.03,
+      "e": 804.502,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "@pytest.fixture",
+      "s": 804.516,
+      "e": 806.266,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 806.28,
+      "e": 806.419,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "reuse",
+      "s": 806.433,
+      "e": 806.961,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "clean",
+      "s": 806.975,
+      "e": 807.391,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "sample",
+      "s": 807.405,
+      "e": 807.933,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "tickets",
+      "s": 807.947,
+      "e": 808.489,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "across",
+      "s": 808.502,
+      "e": 809.127,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "many",
+      "s": 809.141,
+      "e": 809.489,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "tests.",
+      "s": 809.502,
+      "e": 810.1,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "Test",
+      "s": 810.954,
+      "e": 811.385,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "both",
+      "s": 811.399,
+      "e": 811.76,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 811.774,
+      "e": 811.899,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "happy",
+      "s": 811.913,
+      "e": 812.288,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "path",
+      "s": 812.302,
+      "e": 812.718,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 812.732,
+      "e": 812.899,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "edge",
+      "s": 812.913,
+      "e": 813.107,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "cases,",
+      "s": 813.121,
+      "e": 813.774,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "like",
+      "s": 813.927,
+      "e": 814.274,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "empty",
+      "s": 814.288,
+      "e": 814.649,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "strings,",
+      "s": 814.663,
+      "e": 815.26,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "missing",
+      "s": 815.427,
+      "e": 815.899,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "fields,",
+      "s": 815.913,
+      "e": 816.468,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 816.621,
+      "e": 816.871,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "invalid",
+      "s": 816.885,
+      "e": 817.427,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "types.",
+      "s": 817.441,
+      "e": 818.066,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "Run",
+      "s": 818.91,
+      "e": 819.369,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "uv run",
+      "s": 819.382,
+      "e": 820.049,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "pytest.",
+      "s": 820.063,
+      "e": 820.757,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "Exit",
+      "s": 821.247,
+      "e": 821.775,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "code",
+      "s": 821.789,
+      "e": 822.094,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "zero",
+      "s": 822.108,
+      "e": 822.511,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "means",
+      "s": 822.525,
+      "e": 822.983,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "all",
+      "s": 822.997,
+      "e": 823.275,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "tests",
+      "s": 823.289,
+      "e": 823.747,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "passed.",
+      "s": 823.761,
+      "e": 824.303,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "Exit",
+      "s": 824.785,
+      "e": 825.327,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "code",
+      "s": 825.341,
+      "e": 825.674,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 825.688,
+      "e": 826.007,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "tells",
+      "s": 826.021,
+      "e": 826.396,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "GitHub",
+      "s": 826.41,
+      "e": 826.91,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "Actions",
+      "s": 826.924,
+      "e": 827.521,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 827.535,
+      "e": 827.66,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "block",
+      "s": 827.674,
+      "e": 828.035,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 828.049,
+      "e": 828.105,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "broken",
+      "s": 828.119,
+      "e": 828.563,
+      "sc": "testing",
+      "br": false
+    },
+    {
+      "w": "release.",
+      "s": 828.577,
+      "e": 829.16,
+      "sc": "testing",
+      "br": true
+    },
+    {
+      "w": "Here",
+      "s": 830.767,
+      "e": 831.281,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "is",
+      "s": 831.295,
+      "e": 831.461,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "your",
+      "s": 831.475,
+      "e": 831.642,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "complete",
+      "s": 831.656,
+      "e": 832.211,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "Zero",
+      "s": 832.225,
+      "e": 832.642,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "to",
+      "s": 832.656,
+      "e": 832.85,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "Advanced",
+      "s": 832.864,
+      "e": 833.489,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "Python",
+      "s": 833.503,
+      "e": 834.003,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "mission",
+      "s": 834.017,
+      "e": 834.461,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 834.475,
+      "e": 834.656,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "support-ai.",
+      "s": 834.67,
+      "e": 836.128,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "Foundations:",
+      "s": 836.981,
+      "e": 838.092,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "set",
+      "s": 838.272,
+      "e": 838.647,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "up",
+      "s": 838.661,
+      "e": 838.814,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "uv init,",
+      "s": 838.828,
+      "e": 840.189,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "add",
+      "s": 840.439,
+      "e": 840.703,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "pandas,",
+      "s": 840.717,
+      "e": 841.495,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "pytest,",
+      "s": 841.661,
+      "e": 842.356,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 842.495,
+      "e": 842.745,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "pydantic,",
+      "s": 842.758,
+      "e": 843.633,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 843.786,
+      "e": 844.078,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "build",
+      "s": 844.092,
+      "e": 844.383,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "your",
+      "s": 844.397,
+      "e": 844.564,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "Ticket",
+      "s": 844.578,
+      "e": 844.939,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "dataclass",
+      "s": 844.953,
+      "e": 845.745,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 845.758,
+      "e": 845.953,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "type",
+      "s": 845.967,
+      "e": 846.328,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "hints.",
+      "s": 846.342,
+      "e": 846.87,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "Intermediate:",
+      "s": 847.724,
+      "e": 848.668,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "write",
+      "s": 848.904,
+      "e": 849.335,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 849.349,
+      "e": 849.418,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "pandas",
+      "s": 849.432,
+      "e": 850.057,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "cleaner,",
+      "s": 850.071,
+      "e": 850.64,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "safe",
+      "s": 850.793,
+      "e": 851.252,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "pathlib",
+      "s": 851.265,
+      "e": 851.904,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 851.918,
+      "e": 852.168,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "JSON",
+      "s": 852.182,
+      "e": 852.515,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "loader,",
+      "s": 852.529,
+      "e": 853.099,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "try",
+      "s": 853.363,
+      "e": 853.752,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "except",
+      "s": 853.765,
+      "e": 854.321,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "logging,",
+      "s": 854.335,
+      "e": 854.918,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 855.071,
+      "e": 855.321,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 855.335,
+      "e": 855.377,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "lazy",
+      "s": 855.39,
+      "e": 855.904,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "yield",
+      "s": 855.918,
+      "e": 856.252,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "generator.",
+      "s": 856.265,
+      "e": 857.099,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "Advanced:",
+      "s": 857.936,
+      "e": 858.797,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "add",
+      "s": 859.075,
+      "e": 859.38,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "a",
+      "s": 859.394,
+      "e": 859.45,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "retry",
+      "s": 859.464,
+      "e": 860.047,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "decorator,",
+      "s": 860.061,
+      "e": 860.867,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "validate",
+      "s": 861.075,
+      "e": 861.811,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "LLM",
+      "s": 861.825,
+      "e": 862.7,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "output",
+      "s": 862.714,
+      "e": 863.242,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 863.256,
+      "e": 863.464,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "Pydantic,",
+      "s": 863.478,
+      "e": 864.394,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "call",
+      "s": 864.519,
+      "e": 864.853,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "two",
+      "s": 864.867,
+      "e": 864.992,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "mock",
+      "s": 865.006,
+      "e": 865.367,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "endpoints",
+      "s": 865.381,
+      "e": 866.033,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "with",
+      "s": 866.047,
+      "e": 866.269,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "asyncio.gather(),",
+      "s": 866.283,
+      "e": 867.436,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 867.603,
+      "e": 867.894,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "pass",
+      "s": 867.908,
+      "e": 868.255,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "pytest",
+      "s": 868.269,
+      "e": 868.853,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "checks.",
+      "s": 868.867,
+      "e": 869.422,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "Complete",
+      "s": 870.279,
+      "e": 870.89,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "this",
+      "s": 870.904,
+      "e": 871.14,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "checklist,",
+      "s": 871.154,
+      "e": 871.849,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 872.016,
+      "e": 872.252,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "you",
+      "s": 872.266,
+      "e": 872.39,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "are",
+      "s": 872.404,
+      "e": 872.502,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "fully",
+      "s": 872.516,
+      "e": 872.863,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "ready",
+      "s": 872.877,
+      "e": 873.265,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "for",
+      "s": 873.279,
+      "e": 873.46,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "Stage",
+      "s": 873.474,
+      "e": 873.877,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "zero",
+      "s": 873.89,
+      "e": 874.377,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "and",
+      "s": 874.39,
+      "e": 874.654,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "Stage",
+      "s": 874.668,
+      "e": 875.071,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "one",
+      "s": 875.085,
+      "e": 875.321,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "of",
+      "s": 875.335,
+      "e": 875.432,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "the",
+      "s": 875.446,
+      "e": 875.668,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "AI",
+      "s": 875.682,
+      "e": 876.279,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "Engineer",
+      "s": 876.293,
+      "e": 876.932,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "Roadmap.",
+      "s": 876.946,
+      "e": 877.599,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "Next",
+      "s": 878.346,
+      "e": 878.902,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "episode:",
+      "s": 878.916,
+      "e": 879.61,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "Git",
+      "s": 879.846,
+      "e": 880.138,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "commits,",
+      "s": 880.152,
+      "e": 880.721,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "branches,",
+      "s": 880.846,
+      "e": 881.638,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "and",
+      "s": 881.805,
+      "e": 882.138,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "pull",
+      "s": 882.152,
+      "e": 882.416,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "requests.",
+      "s": 882.43,
+      "e": 883.263,
+      "sc": "mission",
+      "br": true
+    },
+    {
+      "w": "See",
+      "s": 883.776,
+      "e": 884.109,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "you",
+      "s": 884.123,
+      "e": 884.304,
+      "sc": "mission",
+      "br": false
+    },
+    {
+      "w": "there.",
+      "s": 884.318,
+      "e": 884.804,
+      "sc": "mission",
+      "br": true
+    }
+  ],
+  "duration": 886.913
+}

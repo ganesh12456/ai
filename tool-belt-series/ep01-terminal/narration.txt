@@ -1,0 +1,144 @@
+## intro
+[[a]]Welcome to the Tool Belt series. Episode one. The terminal.
+[[b]]In this video, we start from zero. You do not need to know anything.
+[[c]]For every idea, we answer four questions. Why do I need it? What does it look like in real life? How does it work? And what mistakes do beginners make?
+[[d]]Open your laptop, and type along with me. Let's begin.
+
+## why
+[[w1]]First question. Why should an AI engineer use a black window with text, when we already have nice apps with buttons?
+[[w2]]Think about a restaurant. [[w3]]An app with buttons is like a menu with pictures. You can only order what is printed on the menu.
+[[w4]]The terminal is like walking into the kitchen and talking to the chef directly. You can ask for anything, in any combination.
+[[w5]]For AI work, this matters for three reasons.
+[[w6]]One. The servers where AI models run have no screen and no mouse. Only a terminal.
+[[w7]]Two. Most AI tools, like git, U V, docker and pytest, are made for the terminal first.
+[[w8]]Three. A command can be saved and repeated. A mouse click cannot. So the terminal is how we automate work.
+[[w9]]Remember this sentence. Buttons are for using a computer. The terminal is for controlling it.
+
+## shell
+[[s1]]Two words confuse every beginner. Terminal, and shell.
+[[s2]]The terminal is only the window. It shows text and takes your typing. Like a phone.
+[[s3]]The shell is the program inside, that understands your commands. Like the person you talk to on the phone.
+[[s4]]There are different shells. Bash, zee shell, and PowerShell are the common ones.
+[[s5]]On Windows, you have three choices. [[s6]]PowerShell is built in, but its commands are different from most tutorials. [[s7]]Git Bash comes free with Git, and speaks the same language as Linux. [[s8]]W S L gives you a real Linux inside Windows.
+[[s9]]For this course, use Git Bash or W S L. Then every command in this video will work exactly as shown.
+
+## prompt
+[[p1]]When you open the terminal, you see a line of text, and a blinking cursor. This line is called the prompt.
+[[p2]]The prompt is the shell saying, I am ready. Tell me what to do.
+[[p3]]The first part is your user name, and your computer name. [[p4]]The next part is very important. It is the folder you are in right now.
+[[p5]]The dollar sign marks the end of the prompt. Your command goes after it.
+[[p6]]Let's try. Type echo hello, and press enter. [[p7]]The shell runs it, prints hello, and shows a new prompt. Ready for the next command.
+[[p8]]Beginner mistake. In tutorials, you will see the dollar sign before commands. Do not type the dollar sign. It only means, type this in the terminal.
+
+## tree
+[[r1]]To move around in the terminal, you need a picture of your files in your head. That picture is a tree.
+[[r2]]At the very top is the root. On Linux and Mac, the root is a single slash.
+[[r3]]Inside the root are folders, and inside them, more folders, like branches.
+[[r4]]Your personal folder is called home. It has a short name, the tilde symbol. [[r5]]When you see tilde slash support dash ai, it means the support dash ai folder inside your home.
+[[r6]]On Windows, there is no single root. Each drive has its own tree, like C drive and D drive.
+[[r7]]In Git Bash, drives become folders at the top. C drive becomes slash c, and D drive becomes slash d.
+[[r8]]So your Windows path, D colon backslash projects, is written as slash d slash projects in Git Bash. Notice the slashes also turn forward.
+
+## move
+[[m1]]Now let's walk around the tree. Three commands do almost everything.
+[[m2]]P W D means print working directory. It answers the question, where am I?
+[[m3]]L S means list. It shows what is inside the current folder.
+[[m4]]Add dash l to see details, like size and date. [[m5]]Add dash a to also see hidden files. Hidden files start with a dot, like dot env, or dot git.
+[[m6]]C D means change directory. C D data moves you into the data folder. Watch the prompt change.
+[[m7]]C D dot dot moves you up one level, to the parent folder.
+[[m8]]C D alone, or C D tilde, takes you home from anywhere.
+[[m9]]Two keys will save you hours. [[m10]]The tab key completes names for you. Type the first few letters, press tab, and the shell finishes the word. [[m11]]The up arrow brings back your last command, so you never retype it.
+[[m12]]Beginner mistake. If the terminal says, no such file or directory, you are usually in the wrong folder. Run P W D and L S first. Always check where you are.
+
+## paths
+[[a1]]A path is the address of a file. There are two kinds.
+[[a2]]Think of giving directions. [[a3]]An absolute path is the full address, starting from the country. It works from anywhere. In the terminal, it starts with a slash.
+[[a4]]A relative path is directions from where you stand. Like, second door on the left. It only works from your current place.
+[[a5]]Two special names help with relative paths. A single dot means this folder. Two dots mean the parent folder.
+[[a6]]So dot dot slash data means, go up one level, then into data.
+[[a7]]Now a very common problem. [[a8]]Your folder name is ai project videos. It has spaces.
+[[a9]]The shell splits words at spaces. So C D ai project videos looks like three separate arguments, and it fails.
+[[a10]]The fix is quotes. Put the whole path inside quotes, and the shell treats it as one name.
+[[a11]]Better habit for new projects. Use dashes or underscores instead of spaces. Like ai dash project.
+
+## files
+[[f1]]Now let's create and organise files, without the mouse.
+[[f2]]Make dir creates a folder. [[f3]]Make dir dash p creates a whole chain of folders at once, like data slash raw.
+[[f4]]Touch creates an empty file. Like touch notes dot t x t.
+[[f5]]C P copies a file. You give it the source first, then the destination.
+[[f6]]M V moves a file. M V is also how you rename a file. Moving a file to a new name in the same folder is a rename.
+[[f7]]R M removes a file. [[f8]]And R M dash r removes a folder, with everything inside it.
+[[f9]]Now the warning. [[f10]]R M does not use the recycle bin. There is no undo. The file is gone forever.
+[[f11]]So, before you delete, run L S to see exactly what will be deleted. And be extra careful with star, which means every file.
+
+## anatomy
+[[n1]]You have now seen many commands. Notice that every command has the same shape.
+[[n2]]Think of a sentence. First the verb, the action. [[n3]]Then the options, how to do it. [[n4]]Then the objects, what to do it on.
+[[n5]]In the terminal, the verb is the command name. [[n6]]The options are called flags. They start with a dash. [[n7]]The objects are called arguments.
+[[n8]]Flags come in two styles. A short flag is one dash and one letter, like dash a. [[n9]]A long flag is two dashes and a full word, like dash dash all. Both often mean the same thing.
+[[n10]]Short flags can be joined. Dash l a is the same as dash l, dash a.
+[[n11]]Some flags need a value. Like git commit, dash m, and then the message in quotes.
+[[n12]]You never need to remember every flag. Add dash dash help to almost any command, and it explains itself.
+
+## read
+[[e1]]As an AI engineer, you will look inside data files all the time. You can do it without opening any app.
+[[e2]]Cat prints the whole file. Good for small files.
+[[e3]]But a data file can have a million lines. Printing all of it floods your screen.
+[[e4]]Head shows only the first lines. Head dash n five shows the first five. [[e5]]This is the first thing to do with any new dataset. Look at the header and a few rows.
+[[e6]]Tail shows the last lines. [[e7]]Tail dash f keeps watching a file, and shows new lines as they are added. This is how you watch a log file while your app runs.
+[[e8]]W C dash l counts the lines. For a C S V file, that is roughly the number of rows.
+[[e9]]Grep searches. It prints only the lines that contain a word. [[e10]]Grep refund tickets dot csv shows every ticket that mentions refund.
+[[e11]]Add dash i to ignore upper and lower case. [[e12]]Add dash r to search inside every file in a folder. This is how you find where something is used in a big codebase.
+
+## redirect
+[[d1]]Every command has an input and an output. Normally, the output goes to your screen. But you can send it somewhere else.
+[[d2]]The greater than sign sends output into a file. [[d3]]Grep refund, then greater than refunds dot csv, saves the results in a new file.
+[[d4]]Careful. One greater than sign replaces the file completely. [[d5]]Two greater than signs add to the end of the file instead. Use two when you want to keep the old content.
+[[d6]]The pipe symbol is the most powerful idea in the terminal. It sends the output of one command, directly into the next command.
+[[d7]]Think of a factory line. [[d8]]Each worker does one small job, and passes the result to the next worker.
+[[d9]]Cat reads the tickets. [[d10]]Grep keeps only the refund lines. [[d11]]W C counts them. [[d12]]One line of text, and you get the answer. Three.
+[[d13]]Small tools, connected with pipes. That is the terminal way of thinking.
+
+## exit
+[[x1]]How does the computer know if a command worked? Every command returns a hidden number when it finishes. It is called the exit code.
+[[x2]]Zero means success. [[x3]]Any other number means something went wrong.
+[[x4]]You can see the last exit code with echo dollar question mark.
+[[x5]]Why care? Because automation depends on it. [[x6]]When your tests fail, pytest returns one. Your C I pipeline sees the one, and blocks the bad code from being released.
+[[x7]]You can also use exit codes to chain commands.
+[[x8]]And and means, run the next command only if the first one succeeded. [[x9]]Like, run the tests, and and, then push to Git. If the tests fail, nothing is pushed.
+[[x10]]Or or means the opposite. Run the next command only if the first one failed. Useful for printing a warning.
+
+## env
+[[v1]]Now, environment variables. They sound scary, but the idea is simple.
+[[v2]]An environment variable is a named value that the shell keeps for you, and gives to every program you start.
+[[v3]]Think of a sticky note on your desk. Every worker who comes to your desk can read it.
+[[v4]]Dollar HOME holds the path to your home folder. Echo dollar HOME prints it.
+[[v5]]You can create your own with export. [[v6]]Like, export A P I key equals your secret key.
+[[v7]]This is how AI apps get their secret keys. [[v8]]Your Python code reads the key from the environment. So the key never appears in your code, and never goes to GitHub.
+[[v9]]The most important variable is PATH. [[v10]]PATH is a list of folders, separated by colons.
+[[v11]]When you type python, the shell searches these folders from left to right, and runs the first python it finds.
+[[v12]]If the wrong python runs, ask the shell which one it found. Type which python. It prints the exact location.
+
+## run
+[[u1]]The terminal is also where you run your own programs.
+[[u2]]Python, space, the file name, runs a Python script. [[u3]]In our projects, we use U V run instead, so the right environment is used automatically.
+[[u4]]Some programs finish quickly. Others keep running. A web server is one of those.
+[[u5]]When you start your Fast A P I app with you vee corn, it does not give you the prompt back. It keeps running, and waits for requests.
+[[u6]]It listens on an address called localhost, port eight thousand. [[u7]]Localhost means this computer. The port is like a door number. Many programs can run, each behind its own door.
+[[u8]]Open that address in your browser, and you are talking to your own server.
+[[u9]]To stop a running program, press Control C. [[u10]]This is the emergency brake. Use it whenever something is stuck, or running forever.
+[[u11]]Beginner mistake. If you see, address already in use, an old server is still running on that port. Find that terminal and press Control C.
+
+## script
+[[k1]]Last idea. If you type the same commands again and again, save them in a file. This is called a shell script.
+[[k2]]A script is just a text file of commands, one per line. By habit, its name ends with dot S H.
+[[k3]]The first line is special. Hash bang, slash bin slash bash. It tells the computer which shell should run this file.
+[[k4]]Here is a setup script for our project. It makes the folders, installs the packages, and runs the tests.
+[[k5]]Run it with bash, space, the file name. [[k6]]Now one command does five steps. Every time. Exactly the same way.
+[[k7]]This is the seed of automation. Later, your C I pipeline is basically a script that runs on a server.
+
+## mission
+[[q1]]Time to practise. Here is your mission. Do it without looking at this video.
+[[q2]]One. Open Git Bash, and go to your projects folder. [[q3]]Two. Create the support dash ai folder, with data, src and tests inside. [[q4]]Three. Create an empty tickets dot csv file inside data. [[q5]]Four. Write three lines into it using echo and two greater than signs. [[q6]]Five. Count the lines with W C dash l. [[q7]]Six. Find one ticket with grep. [[q8]]Seven. Print the exit code of your last command. [[q9]]Eight. Delete a test file safely, after checking it with L S.
+[[q10]]If you can do all eight in under fifteen minutes, you have passed the terminal part of stage zero.
+[[q11]]In the next episode, we go fully into Python. Functions, classes, and environments. See you there.

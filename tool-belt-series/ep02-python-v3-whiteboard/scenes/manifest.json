@@ -1,0 +1,189 @@
+[
+  {
+    "index": 1,
+    "id": "intro",
+    "stem": "01_intro",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\01_intro.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\01_intro.plan.json",
+    "slot_start": 0.0,
+    "slot_end": 35.016,
+    "duration": 35.016,
+    "regions": 5
+  },
+  {
+    "index": 2,
+    "id": "why",
+    "stem": "02_why",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\02_why.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\02_why.plan.json",
+    "slot_start": 35.016,
+    "slot_end": 68.377,
+    "duration": 33.361,
+    "regions": 6
+  },
+  {
+    "index": 3,
+    "id": "memory",
+    "stem": "03_memory",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\03_memory.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\03_memory.plan.json",
+    "slot_start": 68.377,
+    "slot_end": 131.455,
+    "duration": 63.078,
+    "regions": 6
+  },
+  {
+    "index": 4,
+    "id": "structures",
+    "stem": "04_structures",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\04_structures.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\04_structures.plan.json",
+    "slot_start": 131.455,
+    "slot_end": 187.193,
+    "duration": 55.738,
+    "regions": 6
+  },
+  {
+    "index": 5,
+    "id": "control",
+    "stem": "05_control",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\05_control.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\05_control.plan.json",
+    "slot_start": 187.193,
+    "slot_end": 242.151,
+    "duration": 54.958,
+    "regions": 5
+  },
+  {
+    "index": 6,
+    "id": "functions",
+    "stem": "06_functions",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\06_functions.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\06_functions.plan.json",
+    "slot_start": 242.151,
+    "slot_end": 302.529,
+    "duration": 60.378,
+    "regions": 5
+  },
+  {
+    "index": 7,
+    "id": "functional",
+    "stem": "07_functional",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\07_functional.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\07_functional.plan.json",
+    "slot_start": 302.529,
+    "slot_end": 344.178,
+    "duration": 41.649,
+    "regions": 5
+  },
+  {
+    "index": 8,
+    "id": "classes",
+    "stem": "08_classes",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\08_classes.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\08_classes.plan.json",
+    "slot_start": 344.178,
+    "slot_end": 409.168,
+    "duration": 64.99,
+    "regions": 5
+  },
+  {
+    "index": 9,
+    "id": "modules",
+    "stem": "09_modules",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\09_modules.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\09_modules.plan.json",
+    "slot_start": 409.168,
+    "slot_end": 463.556,
+    "duration": 54.388,
+    "regions": 4
+  },
+  {
+    "index": 10,
+    "id": "files",
+    "stem": "10_files",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\10_files.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\10_files.plan.json",
+    "slot_start": 463.556,
+    "slot_end": 518.288,
+    "duration": 54.732,
+    "regions": 5
+  },
+  {
+    "index": 11,
+    "id": "advanced_patterns",
+    "stem": "11_advanced_patterns",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\11_advanced_patterns.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\11_advanced_patterns.plan.json",
+    "slot_start": 518.288,
+    "slot_end": 577.986,
+    "duration": 59.698,
+    "regions": 4
+  },
+  {
+    "index": 12,
+    "id": "asyncio",
+    "stem": "12_asyncio",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\12_asyncio.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\12_asyncio.plan.json",
+    "slot_start": 577.986,
+    "slot_end": 629.897,
+    "duration": 51.911,
+    "regions": 5
+  },
+  {
+    "index": 13,
+    "id": "typing_pydantic",
+    "stem": "13_typing_pydantic",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\13_typing_pydantic.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\13_typing_pydantic.plan.json",
+    "slot_start": 629.897,
+    "slot_end": 677.072,
+    "duration": 47.175,
+    "regions": 4
+  },
+  {
+    "index": 14,
+    "id": "venv",
+    "stem": "14_venv",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\14_venv.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\14_venv.plan.json",
+    "slot_start": 677.072,
+    "slot_end": 732.089,
+    "duration": 55.017,
+    "regions": 5
+  },
+  {
+    "index": 15,
+    "id": "pandas",
+    "stem": "15_pandas",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\15_pandas.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\15_pandas.plan.json",
+    "slot_start": 732.089,
+    "slot_end": 789.127,
+    "duration": 57.038,
+    "regions": 8
+  },
+  {
+    "index": 16,
+    "id": "testing",
+    "stem": "16_testing",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\16_testing.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\16_testing.plan.json",
+    "slot_start": 789.127,
+    "slot_end": 830.923,
+    "duration": 41.796,
+    "regions": 5
+  },
+  {
+    "index": 17,
+    "id": "mission",
+    "stem": "17_mission",
+    "image": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\17_mission.png",
+    "plan": "D:\\ai project vedios\\ai engineer\\tool-belt-series\\ep02-python-v3-whiteboard\\scenes\\17_mission.plan.json",
+    "slot_start": 830.923,
+    "slot_end": 886.913,
+    "duration": 55.99,
+    "regions": 5
+  }
+]

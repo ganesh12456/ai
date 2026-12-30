@@ -1,0 +1,71 @@
+{
+  "scene_id": "classes",
+  "duration": 64.99,
+  "element_plan": [
+    {
+      "label": "header",
+      "boxes": [
+        {
+          "ymin": 14,
+          "xmin": 12,
+          "ymax": 128,
+          "xmax": 988
+        }
+      ],
+      "start": 0.0,
+      "end": 2.2
+    },
+    {
+      "label": "blueprint",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 22,
+          "ymax": 464,
+          "xmax": 492
+        }
+      ],
+      "start": 2.2,
+      "end": 24.943
+    },
+    {
+      "label": "inherit",
+      "boxes": [
+        {
+          "ymin": 478,
+          "xmin": 22,
+          "ymax": 797,
+          "xmax": 492
+        }
+      ],
+      "start": 25.043,
+      "end": 35.466
+    },
+    {
+      "label": "dataclass",
+      "boxes": [
+        {
+          "ymin": 139,
+          "xmin": 503,
+          "ymax": 797,
+          "xmax": 978
+        }
+      ],
+      "start": 35.566,
+      "end": 56.638
+    },
+    {
+      "label": "mistake",
+      "boxes": [
+        {
+          "ymin": 811,
+          "xmin": 22,
+          "ymax": 967,
+          "xmax": 978
+        }
+      ],
+      "start": 56.738,
+      "end": 63.39
+    }
+  ]
+}

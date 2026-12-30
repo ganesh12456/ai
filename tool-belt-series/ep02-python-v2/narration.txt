@@ -1,0 +1,127 @@
+## intro
+[[a]]Welcome to the complete Python guide for AI engineering. Zero to advanced.
+[[b]]In this video, we start from the very first line of code, and climb all the way to advanced production Python.
+[[c]]Simple English, visual diagrams, and real code from our support dash ai project. No blank screens, and no rush.
+[[d]]We cover three levels. Basics, Intermediate, and Advanced. Let's begin.
+
+## why
+[[w1]]Why is Python the number one language for AI engineering?
+[[w2]]Think of a movie director. Python gives clear, readable instructions.
+[[w3]]Under the hood, fast crews do the heavy work. C and C plus plus inside NumPy and pandas, G P U kernels inside PyTorch, and Rust inside U V and Pydantic.
+[[w4]]So remember this rule. Python is fast because it commands fast engines.
+
+## memory
+[[v1]]Every Python program works with data. Think of a variable as a name tag pointing to an object in memory.
+[[v2]]Five core types cover almost everything. String for text, int for whole numbers, float for decimals like zero point nine two, bool for True or False, and None for empty.
+[[v3]]Now an important intermediate idea. Mutable versus immutable objects.
+[[v4]]Immutable objects, like strings, ints, and tuples, cannot be changed in place. Updating creates a new object.
+[[v5]]Mutable objects, like lists and dictionaries, can be changed in place. If two variables point to the same list, changing one changes the other.
+[[v6]]Beginner mistake. Mixing up text five and number five. Use type of x to inspect, and int of x to convert.
+
+## structures
+[[d1]]Now let's compare Python's four core containers. List, tuple, dictionary, and set.
+[[d2]]A list is an ordered, changeable sequence inside square brackets. Great for a batch of tickets.
+[[d3]]A tuple is ordered, but locked and unchangeable, inside round brackets. Great for fixed coordinates or pairs.
+[[d4]]A dictionary stores key and value pairs inside curly braces. Think of a labeled filing cabinet. Lookup takes one instant step, even with a million items.
+[[d5]]A set keeps only unique items. Fast for removing duplicates and checking if a value exists.
+[[d6]]In support dash ai, one ticket is a dictionary, and the full dataset is a list of dictionaries.
+
+## control
+[[c1]]Once you have data, your program makes decisions and repeats work.
+[[c2]]An if, elif, and else statement acts like a fork in the road. Indentation of four spaces shows what runs inside each branch.
+[[c3]]A for loop walks through every ticket in a list. A while loop keeps running until a condition turns False.
+[[c4]]Two built in helpers make loops cleaner. Enumerate gives you both the index and the item. Zip walks through two lists side by side.
+[[c5]]And a list comprehension shrinks a four line loop into one readable line. You can also write dictionary and set comprehensions the same way.
+[[c6]]Beginner mistake. One equals sign assigns a value. Two equals signs compare two values.
+
+## functions
+[[f1]]When you repeat the same code, wrap it inside a function. Think of a blender. Inputs go in, result comes out.
+[[f2]]Use def, a clear name, parameters, default values, and return.
+[[f3]]Type hints, like text colon str arrow str, document inputs and outputs for humans, editors, and Pydantic.
+[[f4]]For flexible functions, star args collects extra positional values into a tuple, and double star kwargs collects extra named values into a dictionary.
+[[f5]]Python looks up variable names in four scopes, called L E G B. Local, Enclosing, Global, and Built in.
+[[f6]]Beginner mistake. Confusing print and return. Print shows text on screen. Return sends the value back to your program.
+
+## functional
+[[fn1]]Now a clean bridge from basics to intermediate. Functions are objects too. You can pass them around like data.
+[[fn2]]A lambda is a small, unnamed one line function. Perfect for quick sorting, like sorting tickets by confidence score with sorted and a key function.
+[[fn3]]Map transforms every item in a list. Filter keeps only items that match a test.
+[[fn4]]A closure is an inner function that remembers variables from its outer function, even after the outer function finishes. That idea powers decorators next.
+
+## classes
+[[l1]]Now classes and object oriented programming. Think of a cookie cutter and the cookies.
+[[l2]]The class is the blueprint. Each object stamped from it has its own data, called attributes, and its own actions, called methods.
+[[l3]]Dunder init sets up each new object. Self means this exact ticket right here.
+[[l4]]With inheritance, a child class reuses and extends a parent class. For example, UrgentTicket inherits from Ticket.
+[[l5]]Even cleaner, use at dataclass. Python writes dunder init and nice printing for you automatically.
+[[l6]]Every AI library uses classes. Pydantic schemas, scikit learn models, PyTorch n n dot Module, and Fast A P I apps.
+[[l7]]Beginner mistake. Forgetting self dot when saving an attribute inside init.
+
+## modules
+[[m1]]Never put a whole AI system in one giant file. Split code into modules like labeled drawers in a workshop.
+[[m2]]Every dot py file is a module. A folder of modules is a package.
+[[m3]]In our roadmap layout, src slash router classifies, src slash retrieval searches, and src slash api serves Fast A P I.
+[[m4]]Use import to bring in tools. And put your script entry point inside if dunder name equals equals dunder main.
+[[m5]]That way, importing a helper function never accidentally triggers your whole pipeline.
+[[m6]]Beginner mistake. Never name your file json dot py or pandas dot py. It hides the real library.
+
+## files
+[[e1]]Real AI systems read files, speak JSON, and handle failures cleanly.
+[[e2]]Use pathlib dot Path so paths work on Windows, Mac, and Linux without slash bugs.
+[[e3]]Always open files with the with block. It acts as a context manager and closes the file even if an error happens.
+[[e4]]Json dot loads turns JSON text into a Python dict. Json dot dumps turns a dict back into JSON text.
+[[e5]]Handle problems safely with try, except, else, and finally. Catch specific errors like FileNotFoundError or ValueError.
+[[e6]]Beginner mistake. Never write a bare except pass. Always log the error so bugs never hide silently.
+
+## advanced_patterns
+[[a1]]Now let's step into intermediate and advanced Python patterns that real AI engineers use every day.
+[[a2]]First, generators. A normal function builds the entire list in memory at once. If you have one million tickets, RAM runs out.
+[[a3]]A generator uses yield to produce one ticket at a time, only when asked. Huge datasets fit in tiny memory.
+[[a4]]Second, decorators. A decorator wraps a function to add extra behavior without changing its core code.
+[[a5]]For example, a timer decorator measures latency on every L L M call, and a retry decorator automatically retries when an A P I times out.
+[[a6]]In Fast A P I and pytest, decorators like at app dot get and at pytest dot fixture are everywhere.
+
+## asyncio
+[[y1]]Now advanced concurrency. Why do AI apps feel slow if you run requests one by one?
+[[y2]]Imagine calling an L L M API five times, and each call takes two seconds. One after another, that takes ten seconds of waiting.
+[[y3]]With asyncio, async def creates a coroutine, and await pauses while the network responds so Python can start the next call.
+[[y4]]Asyncio dot gather runs all five calls at the same time. Total wait drops from ten seconds to about two seconds.
+[[y5]]Remember the rule. Use asyncio or threads for I O bound waiting, like APIs and databases. Use multiprocessing for heavy C P U math.
+
+## typing_pydantic
+[[tp1]]In production AI, LLMs sometimes return broken JSON or missing fields. That is where advanced typing and Pydantic shine.
+[[tp2]]Type hints grow up with list of str, dict of str and Any, Optional, and Union.
+[[tp3]]A Pydantic BaseModel checks real data at runtime, not just in your editor.
+[[tp4]]If the L L M returns a string instead of a float for confidence, or forgets cited ids, Pydantic rejects it immediately with a clear error message.
+[[tp5]]Combine Pydantic with Fast A P I and structured L L M outputs, and your API contract stays rock solid.
+
+## venv
+[[n1]]Now virtual environments and U V. Imagine cooking two dishes in the same pot. One needs sugar, the other needs salt.
+[[n2]]If you install packages globally, Project A and Project B break each other with version conflicts.
+[[n3]]A dot V E N V folder isolates each project with its own Python and packages.
+[[n4]]U V handles everything in three fast commands. U V init creates pyproject dot toml. U V add installs packages and writes U V dot lock. U V run executes inside the project automatically.
+[[n5]]Beginner mistake. Never commit dot V E N V to Git. Add it to dot gitignore and commit only pyproject dot toml and U V dot lock.
+
+## pandas
+[[p1]]Now let's clean tickets dot csv using pandas, our programmable Excel inside Python.
+[[p2]]Step one, load with P D dot read underscore csv.
+[[p3]]Step two, inspect with D F dot head, D F dot info, and D F dot isna dot sum to spot missing values.
+[[p4]]Step three, remove duplicate tickets with D F equals D F dot drop underscore duplicates.
+[[p5]]Step four, fill missing categories with fillna and trim spaces with str dot strip.
+[[p6]]Step five, count categories with value underscore counts or groupby, and export the clean table to SQLite.
+[[p7]]Beginner mistake. Most pandas methods return a new DataFrame. Always reassign with D F equals.
+
+## testing
+[[t1]]Finally, automated testing with pytest. Think of a smoke detector that rings the second something breaks.
+[[t2]]Every test function starts with test underscore and checks results using assert.
+[[t3]]Use at pytest dot fixture to reuse clean sample tickets across many tests.
+[[t4]]Test both the happy path and edge cases, like empty strings, missing fields, and invalid types.
+[[t5]]Run U V run pytest. Exit code zero means all tests passed. Exit code one tells GitHub Actions to block a broken release.
+
+## mission
+[[q1]]Here is your complete Zero to Advanced Python mission for support dash ai.
+[[q2]]Foundations: set up U V init, add pandas, pytest, and pydantic, and build your Ticket dataclass with type hints.
+[[q3]]Intermediate: write a pandas cleaner, safe pathlib and JSON loader, try except logging, and a lazy yield generator.
+[[q4]]Advanced: add a retry decorator, validate L L M output with Pydantic, call two mock endpoints with asyncio gather, and pass pytest checks.
+[[q5]]Complete this checklist, and you are fully ready for Stage zero and Stage one of the AI Engineer Roadmap.
+[[q6]]Next episode: Git commits, branches, and pull requests. See you there.
